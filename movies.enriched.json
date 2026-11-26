@@ -1,38 +1,92 @@
 [
   {
-    "id": "weekendartificiale",
-    "url": "https://cinemabristol.it/weekendartificiale.htm",
-    "title": "UN WEEKEND ARTIFICIALE",
-    "director": "Leonardo Pieraccioni",
+    "id": "nottefragole",
+    "url": "https://cinemabristol.it/nottefragole.htm",
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "director": "Alessandro Genovesi",
     "schedule": {
-      "Gio.": [],
-      "Ven.": [],
+      "Gio.": [
+        "18,50",
+        "21,15"
+      ],
+      "Ven.": [
+        "18,50",
+        "21,15"
+      ],
       "Sab.": [
-        "16,30"
+        "14,30",
+        "17,45",
+        "19,30",
+        "21,15"
       ],
       "Dom": [
-        "14,45"
+        "16,15",
+        "18,00",
+        "19,40",
+        "21,15"
       ],
-      "Lun.": [],
-      "Mar.": [],
+      "Lun.": [
+        "21,15"
+      ],
+      "Mar.": [
+        "closed"
+      ],
       "Mer.": [
         "closed"
       ]
     },
-    "poster": "image10461.png",
-    "description": "Follows a very messy weekend of suspicion, emotions and twists, before feelings and real life send everyone into a tailspin.",
+    "poster": "image7271.png",
+    "description": "An entertaining comedy in which forced cohabitations, unresolved feelings and new encounters will give life to hilarious and unpredictable situations, without moments of reflection and humanity.",
     "wikipedia": {
-      "title": "Un weekend artificiale",
-      "url": "https://it.wikipedia.org/wiki/Un%20weekend%20artificiale"
+      "title": "La notte delle fragole",
+      "url": "https://it.wikipedia.org/wiki/La%20notte%20delle%20fragole"
     },
     "omdb": {
-      "imdbID": "tt43441451",
+      "imdbID": "tt43339389",
       "imdbRating": null,
       "year": "2026",
-      "plot": "Follows a very messy weekend of suspicion, emotions and twists, before feelings and real life send everyone into a tailspin."
+      "plot": "An entertaining comedy in which forced cohabitations, unresolved feelings and new encounters will give life to hilarious and unpredictable situations, without moments of reflection and humanity."
     },
     "confidence": {
       "omdbScore": 90,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "hexe",
+    "url": "https://cinemabristol.it/hexe.htm",
+    "title": "HEXE - IL REGNO DELLE STREGHE",
+    "director": "Jason Hand",
+    "schedule": {
+      "Gio.": [],
+      "Ven.": [
+        "18,40"
+      ],
+      "Sab.": [
+        "14,30",
+        "16,30"
+      ],
+      "Dom": [
+        "14,30",
+        "16,30"
+      ],
+      "Lun.": [],
+      "Mar.": [
+        "closed"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image5571.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Hexe - Il regno delle streghe",
+      "url": "https://it.wikipedia.org/wiki/Hexe%20-%20Il%20regno%20delle%20streghe"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
       "wikipediaFound": true
     }
   },
@@ -42,33 +96,21 @@
     "title": "IL RUMORE DELLE COSE NUOVE",
     "director": "Paolo Genovese�",
     "schedule": {
-      "Gio.": [
-        "21,00"
-      ],
-      "Ven.": [
-        "21,00"
-      ],
+      "Gio.": [],
+      "Ven.": [],
       "Sab.": [
-        "18,40",
-        "21,00"
+        "17,50"
       ],
       "Dom": [
-        "16,30",
-        "18,40",
-        "21,00"
+        "21,30"
       ],
-      "Lun.": [
-        "21,00"
-      ],
-      "Mar.": [
-        "18,40",
-        "21,00"
-      ],
+      "Lun.": [],
+      "Mar.": [],
       "Mer.": [
         "closed"
       ]
     },
-    "poster": "image8701.png",
+    "poster": "image10351.png",
     "description": "The illicit satisfaction of curiosity drags the lives of seven people into a vortex that envelops, traps and brings them into conflict with one another. Every remnant of normality is eroded by the disruptive force of secrets, some...",
     "wikipedia": {
       "title": "Il rumore delle cose nuove",
@@ -86,37 +128,134 @@
     }
   },
   {
+    "id": "andatacosi",
+    "url": "https://cinemabristol.it/andatacosi.htm",
+    "title": "E� ANDATA COSI�",
+    "director": "Gianni Zanasi",
+    "schedule": {
+      "Gio.": [
+        "18,45",
+        "21,15"
+      ],
+      "Ven.": [
+        "21,15"
+      ],
+      "Sab.": [
+        "18,45",
+        "21,15"
+      ],
+      "Dom": [
+        "16,30",
+        "18,45",
+        "21,15"
+      ],
+      "Lun.": [
+        "21,15"
+      ],
+      "Mar.": [
+        "closed"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image11241.png",
+    "description": null,
+    "wikipedia": {
+      "title": "È andata così (film)",
+      "url": "https://it.wikipedia.org/wiki/%C3%88%20andata%20cos%C3%AC%20(film)"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 10,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "callemalaga",
+    "url": "https://cinemabristol.it/callemalaga.htm",
+    "title": "CALLE MALAGA",
+    "director": "Maryan Touzani",
+    "schedule": {
+      "Gio.": [
+        "21,00"
+      ],
+      "Ven.": [
+        "18,30"
+      ],
+      "Lun.": [
+        "21,00"
+      ]
+    },
+    "poster": "image11441.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Calle Málaga",
+      "url": "https://it.wikipedia.org/wiki/Calle%20M%C3%A1laga"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 25,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "scrooge",
+    "url": "https://cinemabristol.it/scrooge.htm",
+    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
+    "director": "Ti West�",
+    "schedule": {
+      "Gio.": [],
+      "Ven.": [
+        "21,15"
+      ],
+      "Sab.": [
+        "21,15"
+      ],
+      "Dom": [
+        "14,30"
+      ],
+      "Lun.": [],
+      "Mar.": [],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image5121.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Scrooge e gli spiriti del Natale",
+      "url": "https://it.wikipedia.org/wiki/Scrooge%20e%20gli%20spiriti%20del%20Natale"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
+      "wikipediaFound": true
+    }
+  },
+  {
     "id": "sedomaninontorno",
     "url": "https://cinemabristol.it/sedomaninontorno.htm",
     "title": "SE DOMANI NON TORNO",
     "director": "Paola Randi",
     "schedule": {
       "Gio.": [],
-      "Ven.": [
-        "18,40",
-        "21,00"
-      ],
+      "Ven.": [],
       "Sab.": [
-        "18,40",
-        "21,00"
+        "16,00"
       ],
       "Dom": [
-        "16,30",
-        "18,40",
-        "21,00"
+        "18,15"
       ],
-      "Lun.": [
-        "21,00"
-      ],
+      "Lun.": [],
       "Mar.": [
-        "18,40",
-        "21,00"
+        "closed"
       ],
       "Mer.": [
         "closed"
       ]
     },
-    "poster": "image8931.png",
+    "poster": "image8631.png",
     "description": "It follows the tragic story of Giulia Cecchettin, starting from the private pain of her father, Gino Cecchettin, and culminating in a cinematic story that stems from the book of the victim's father, entitled: Dear Giulia.",
     "wikipedia": {
       "title": "Se domani non torno",
@@ -130,112 +269,6 @@
     },
     "confidence": {
       "omdbScore": 90,
-      "wikipediaFound": true
-    }
-  },
-  {
-    "id": "gattocappello",
-    "url": "https://cinemabristol.it/gattocappello.htm",
-    "title": "IL GATTO COL CAPPELLO",
-    "director": "Alessandro Carloni e Erica Rivinoja",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [],
-      "Sab.": [
-        "16,30"
-      ],
-      "Dom": [
-        "14,30"
-      ],
-      "Lun.": [],
-      "Mar.": [],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "image9641.png",
-    "description": null,
-    "wikipedia": {
-      "title": "Il gatto col cappello (film)",
-      "url": "https://it.wikipedia.org/wiki/Il%20gatto%20col%20cappello%20(film)"
-    },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 0,
-      "wikipediaFound": true
-    }
-  },
-  {
-    "id": "scrooge",
-    "url": "https://cinemabristol.it/scrooge.htm",
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "director": "Ti West�",
-    "schedule": {
-      "Gio.": [
-        "21,00"
-      ],
-      "Ven.": [
-        "18,40",
-        "21,00"
-      ],
-      "Sab.": [
-        "16,30",
-        "18,40",
-        "21,00"
-      ],
-      "Dom": [
-        "14,30",
-        "16,30",
-        "18,40",
-        "21,00"
-      ],
-      "Lun.": [
-        "21,00"
-      ],
-      "Mar.": [
-        "18,40"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "image8621.png",
-    "description": null,
-    "wikipedia": {
-      "title": "Scrooge e gli spiriti del Natale",
-      "url": "https://it.wikipedia.org/wiki/Scrooge%20e%20gli%20spiriti%20del%20Natale"
-    },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 0,
-      "wikipediaFound": true
-    }
-  },
-  {
-    "id": "palestina36",
-    "url": "https://cinemabristol.it/palestina36.htm",
-    "title": "PALESTINA 36 - QUANDO TUTTO EBBE INIZIO",
-    "director": "Annemarie Jacir",
-    "schedule": {
-      "Gio.": [
-        "21,00"
-      ],
-      "Ven.": [
-        "18,30"
-      ],
-      "Mar.": [
-        "21,00"
-      ]
-    },
-    "poster": "image5031.png",
-    "description": null,
-    "wikipedia": {
-      "title": "Palestina 36 - Quando tutto ebbe inizio",
-      "url": "https://it.wikipedia.org/wiki/Palestina%2036%20-%20Quando%20tutto%20ebbe%20inizio"
-    },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 0,
       "wikipediaFound": true
     }
   }
