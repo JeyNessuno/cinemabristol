@@ -1,126 +1,35 @@
 [
   {
-    "id": "nottefragole",
-    "url": "https://cinemabristol.it/nottefragole.htm",
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "director": "Alessandro Genovesi",
-    "schedule": {
-      "Gio.": [
-        "18,50",
-        "21,15"
-      ],
-      "Ven.": [
-        "18,50",
-        "21,15"
-      ],
-      "Sab.": [
-        "14,30",
-        "17,45",
-        "19,30",
-        "21,15"
-      ],
-      "Dom": [
-        "16,15",
-        "18,00",
-        "19,40",
-        "21,15"
-      ],
-      "Lun.": [
-        "21,15"
-      ],
-      "Mar.": [
-        "closed"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "image7271.png",
-    "description": "An entertaining comedy in which forced cohabitations, unresolved feelings and new encounters will give life to hilarious and unpredictable situations, without moments of reflection and humanity.",
-    "wikipedia": {
-      "title": "La notte delle fragole",
-      "url": "https://it.wikipedia.org/wiki/La%20notte%20delle%20fragole"
-    },
-    "omdb": {
-      "imdbID": "tt43339389",
-      "imdbRating": null,
-      "year": "2026",
-      "plot": "An entertaining comedy in which forced cohabitations, unresolved feelings and new encounters will give life to hilarious and unpredictable situations, without moments of reflection and humanity."
-    },
-    "confidence": {
-      "omdbScore": 90,
-      "wikipediaFound": true
-    }
-  },
-  {
-    "id": "hexe",
-    "url": "https://cinemabristol.it/hexe.htm",
-    "title": "HEXE - IL REGNO DELLE STREGHE",
-    "director": "Jason Hand",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [
-        "18,40"
-      ],
-      "Sab.": [
-        "14,30",
-        "16,30"
-      ],
-      "Dom": [
-        "14,30",
-        "16,30"
-      ],
-      "Lun.": [],
-      "Mar.": [
-        "closed"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "image5571.png",
-    "description": null,
-    "wikipedia": {
-      "title": "Hexe - Il regno delle streghe",
-      "url": "https://it.wikipedia.org/wiki/Hexe%20-%20Il%20regno%20delle%20streghe"
-    },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 0,
-      "wikipediaFound": true
-    }
-  },
-  {
-    "id": "rumorecosenuove",
-    "url": "https://cinemabristol.it/rumorecosenuove.htm",
-    "title": "IL RUMORE DELLE COSE NUOVE",
-    "director": "Paolo Genovese�",
+    "id": "sedomaninontorno",
+    "url": "https://cinemabristol.it/sedomaninontorno.htm",
+    "title": "SE DOMANI NON TORNO",
+    "director": "Paola Randi",
     "schedule": {
       "Gio.": [],
       "Ven.": [],
-      "Sab.": [
-        "17,50"
-      ],
+      "Sab.": [],
       "Dom": [
-        "21,30"
+        "18,40"
       ],
       "Lun.": [],
-      "Mar.": [],
+      "Mar.": [
+        "18,40"
+      ],
       "Mer.": [
         "closed"
       ]
     },
-    "poster": "image10351.png",
-    "description": "The illicit satisfaction of curiosity drags the lives of seven people into a vortex that envelops, traps and brings them into conflict with one another. Every remnant of normality is eroded by the disruptive force of secrets, some...",
+    "poster": "image10261.png",
+    "description": "It follows the tragic story of Giulia Cecchettin, starting from the private pain of her father, Gino Cecchettin, and culminating in a cinematic story that stems from the book of the victim's father, entitled: Dear Giulia.",
     "wikipedia": {
-      "title": "Il rumore delle cose nuove",
-      "url": "https://it.wikipedia.org/wiki/Il%20rumore%20delle%20cose%20nuove"
+      "title": "Se domani non torno",
+      "url": "https://it.wikipedia.org/wiki/Se%20domani%20non%20torno"
     },
     "omdb": {
-      "imdbID": "tt38281377",
+      "imdbID": "tt38984314",
       "imdbRating": null,
       "year": "2026",
-      "plot": "The illicit satisfaction of curiosity drags the lives of seven people into a vortex that envelops, traps and brings them into conflict with one another. Every remnant of normality is eroded by the disruptive force of secrets, some..."
+      "plot": "It follows the tragic story of Giulia Cecchettin, starting from the private pain of her father, Gino Cecchettin, and culminating in a cinematic story that stems from the book of the victim's father, entitled: Dear Giulia."
     },
     "confidence": {
       "omdbScore": 90,
@@ -133,33 +42,31 @@
     "title": "E� ANDATA COSI�",
     "director": "Gianni Zanasi",
     "schedule": {
-      "Gio.": [
-        "18,45",
-        "21,15"
-      ],
+      "Gio.": [],
       "Ven.": [
         "21,15"
       ],
       "Sab.": [
-        "18,45",
+        "16,15",
         "21,15"
       ],
       "Dom": [
-        "16,30",
-        "18,45",
-        "21,15"
+        "14,30",
+        "18,40"
       ],
       "Lun.": [
+        "16,15",
         "21,15"
       ],
       "Mar.": [
-        "closed"
+        "14,30",
+        "18,40"
       ],
       "Mer.": [
         "closed"
       ]
     },
-    "poster": "image11241.png",
+    "poster": "image12451.png",
     "description": null,
     "wikipedia": {
       "title": "È andata così (film)",
@@ -172,60 +79,38 @@
     }
   },
   {
-    "id": "callemalaga",
-    "url": "https://cinemabristol.it/callemalaga.htm",
-    "title": "CALLE MALAGA",
-    "director": "Maryan Touzani",
+    "id": "hexe",
+    "url": "https://cinemabristol.it/hexe.htm",
+    "title": "HEXE - IL REGNO DELLE STREGHE",
+    "director": "Jason Hand",
     "schedule": {
       "Gio.": [
-        "21,00"
+        "closed"
       ],
-      "Ven.": [
-        "18,30"
-      ],
-      "Lun.": [
-        "21,00"
-      ]
-    },
-    "poster": "image11441.png",
-    "description": null,
-    "wikipedia": {
-      "title": "Calle Málaga",
-      "url": "https://it.wikipedia.org/wiki/Calle%20M%C3%A1laga"
-    },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 25,
-      "wikipediaFound": true
-    }
-  },
-  {
-    "id": "scrooge",
-    "url": "https://cinemabristol.it/scrooge.htm",
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "director": "Ti West�",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [
-        "21,15"
-      ],
+      "Ven.": [],
       "Sab.": [
-        "21,15"
+        "14,30",
+        "16,30"
       ],
       "Dom": [
-        "14,30"
+        "16,30"
       ],
-      "Lun.": [],
-      "Mar.": [],
+      "Lun.": [
+        "14,30",
+        "16,30"
+      ],
+      "Mar.": [
+        "16,30"
+      ],
       "Mer.": [
         "closed"
       ]
     },
-    "poster": "image5121.png",
+    "poster": "image12471.png",
     "description": null,
     "wikipedia": {
-      "title": "Scrooge e gli spiriti del Natale",
-      "url": "https://it.wikipedia.org/wiki/Scrooge%20e%20gli%20spiriti%20del%20Natale"
+      "title": "Hexe - Il regno delle streghe",
+      "url": "https://it.wikipedia.org/wiki/Hexe%20-%20Il%20regno%20delle%20streghe"
     },
     "omdb": null,
     "confidence": {
@@ -234,38 +119,202 @@
     }
   },
   {
-    "id": "sedomaninontorno",
-    "url": "https://cinemabristol.it/sedomaninontorno.htm",
-    "title": "SE DOMANI NON TORNO",
-    "director": "Paola Randi",
+    "id": "fotter",
+    "url": "https://cinemabristol.it/fotter.htm",
+    "title": "TI PRESENTO I FOTTER",
+    "director": "John Hamburg�",
     "schedule": {
-      "Gio.": [],
+      "Gio.": [
+        "closed"
+      ],
       "Ven.": [],
       "Sab.": [
-        "16,00"
+        "18,40"
       ],
       "Dom": [
-        "18,15"
+        "14,30"
       ],
-      "Lun.": [],
+      "Lun.": [
+        "18,40"
+      ],
       "Mar.": [
-        "closed"
+        "14,30"
       ],
       "Mer.": [
         "closed"
       ]
     },
-    "poster": "image8631.png",
-    "description": "It follows the tragic story of Giulia Cecchettin, starting from the private pain of her father, Gino Cecchettin, and culminating in a cinematic story that stems from the book of the victim's father, entitled: Dear Giulia.",
+    "poster": "image12511.png",
+    "description": null,
     "wikipedia": {
-      "title": "Se domani non torno",
-      "url": "https://it.wikipedia.org/wiki/Se%20domani%20non%20torno"
+      "title": "Ti presento i Fotter",
+      "url": "https://it.wikipedia.org/wiki/Ti%20presento%20i%20Fotter"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "silenzioaltri",
+    "url": "https://cinemabristol.it/silenzioaltri.htm",
+    "title": "IL SILENZIO DEGLI ALTRI",
+    "director": "Eva Libertad",
+    "schedule": {
+      "Gio.": [],
+      "Ven.": [
+        "18,30"
+      ],
+      "Mar.": [
+        "21,00"
+      ]
+    },
+    "poster": "image12551.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Il silenzio degli altri",
+      "url": "https://it.wikipedia.org/wiki/Il%20silenzio%20degli%20altri"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "succederaquestanotte",
+    "url": "https://cinemabristol.it/succederaquestanotte.htm",
+    "title": "SUCCEDERA� QUESTA NOTTE",
+    "director": "Nanni Moretti�",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [
+        "18,40",
+        "21,15"
+      ],
+      "Sab.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Dom": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Lun.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Mar.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image12591.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Succederà questa notte",
+      "url": "https://it.wikipedia.org/wiki/Succeder%C3%A0%20questa%20notte"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "hungergames",
+    "url": "https://cinemabristol.it/hungergames.htm",
+    "title": "HUNGER GAMES - L�ALBA SULLA MIETITURA",
+    "director": "Francis Lawrence�",
+    "schedule": {
+      "Gio.": [],
+      "Ven.": [
+        "21,00"
+      ],
+      "Sab.": [
+        "21,00"
+      ],
+      "Dom": [
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "21,00"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image12611.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Hunger Games - L'alba sulla mietitura",
+      "url": "https://it.wikipedia.org/wiki/Hunger%20Games%20-%20L'alba%20sulla%20mietitura"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "nottefragole",
+    "url": "https://cinemabristol.it/nottefragole.htm",
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "director": "Alessandro Genovesi",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [
+        "18,40"
+      ],
+      "Sab.": [
+        "14,30",
+        "18,40"
+      ],
+      "Dom": [
+        "16,40",
+        "21,15"
+      ],
+      "Lun.": [
+        "14,30",
+        "18,40"
+      ],
+      "Mar.": [
+        "16,40"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image7771.png",
+    "description": "An entertaining comedy in which forced cohabitations, unresolved feelings and new encounters will give life to hilarious and unpredictable situations, without moments of reflection and humanity.",
+    "wikipedia": {
+      "title": "La notte delle fragole",
+      "url": "https://it.wikipedia.org/wiki/La%20notte%20delle%20fragole"
     },
     "omdb": {
-      "imdbID": "tt38984314",
+      "imdbID": "tt43339389",
       "imdbRating": null,
       "year": "2026",
-      "plot": "It follows the tragic story of Giulia Cecchettin, starting from the private pain of her father, Gino Cecchettin, and culminating in a cinematic story that stems from the book of the victim's father, entitled: Dear Giulia."
+      "plot": "An entertaining comedy in which forced cohabitations, unresolved feelings and new encounters will give life to hilarious and unpredictable situations, without moments of reflection and humanity."
     },
     "confidence": {
       "omdbScore": 90,

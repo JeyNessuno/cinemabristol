@@ -1,169 +1,5 @@
 [
   {
-    "id": "nottefragole",
-    "url": "https://cinemabristol.it/nottefragole.htm",
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "director": "Alessandro Genovesi",
-    "schedule": {
-      "Gio.": [
-        "18,50",
-        "21,15"
-      ],
-      "Ven.": [
-        "18,50",
-        "21,15"
-      ],
-      "Sab.": [
-        "14,30",
-        "17,45",
-        "19,30",
-        "21,15"
-      ],
-      "Dom": [
-        "16,15",
-        "18,00",
-        "19,40",
-        "21,15"
-      ],
-      "Lun.": [
-        "21,15"
-      ],
-      "Mar.": [
-        "closed"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image7271.png"
-  },
-  {
-    "id": "hexe",
-    "url": "https://cinemabristol.it/hexe.htm",
-    "title": "HEXE - IL REGNO DELLE STREGHE",
-    "director": "Jason Hand",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [
-        "18,40"
-      ],
-      "Sab.": [
-        "14,30",
-        "16,30"
-      ],
-      "Dom": [
-        "14,30",
-        "16,30"
-      ],
-      "Lun.": [],
-      "Mar.": [
-        "closed"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image5571.png"
-  },
-  {
-    "id": "rumorecosenuove",
-    "url": "https://cinemabristol.it/rumorecosenuove.htm",
-    "title": "IL RUMORE DELLE COSE NUOVE",
-    "director": "Paolo Genovese�",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [],
-      "Sab.": [
-        "17,50"
-      ],
-      "Dom": [
-        "21,30"
-      ],
-      "Lun.": [],
-      "Mar.": [],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image10351.png"
-  },
-  {
-    "id": "andatacosi",
-    "url": "https://cinemabristol.it/andatacosi.htm",
-    "title": "E� ANDATA COSI�",
-    "director": "Gianni Zanasi",
-    "schedule": {
-      "Gio.": [
-        "18,45",
-        "21,15"
-      ],
-      "Ven.": [
-        "21,15"
-      ],
-      "Sab.": [
-        "18,45",
-        "21,15"
-      ],
-      "Dom": [
-        "16,30",
-        "18,45",
-        "21,15"
-      ],
-      "Lun.": [
-        "21,15"
-      ],
-      "Mar.": [
-        "closed"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image11241.png"
-  },
-  {
-    "id": "callemalaga",
-    "url": "https://cinemabristol.it/callemalaga.htm",
-    "title": "CALLE MALAGA",
-    "director": "Maryan Touzani",
-    "schedule": {
-      "Gio.": [
-        "21,00"
-      ],
-      "Ven.": [
-        "18,30"
-      ],
-      "Lun.": [
-        "21,00"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image11441.png"
-  },
-  {
-    "id": "scrooge",
-    "url": "https://cinemabristol.it/scrooge.htm",
-    "title": "SCROOGE E GLI SPIRITI DEL NATALE",
-    "director": "Ti West�",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [
-        "21,15"
-      ],
-      "Sab.": [
-        "21,15"
-      ],
-      "Dom": [
-        "14,30"
-      ],
-      "Lun.": [],
-      "Mar.": [],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image5121.png"
-  },
-  {
     "id": "sedomaninontorno",
     "url": "https://cinemabristol.it/sedomaninontorno.htm",
     "title": "SE DOMANI NON TORNO",
@@ -171,20 +7,228 @@
     "schedule": {
       "Gio.": [],
       "Ven.": [],
-      "Sab.": [
-        "16,00"
-      ],
+      "Sab.": [],
       "Dom": [
-        "18,15"
+        "18,40"
       ],
       "Lun.": [],
       "Mar.": [
-        "closed"
+        "18,40"
       ],
       "Mer.": [
         "closed"
       ]
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image8631.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image10261.png"
+  },
+  {
+    "id": "andatacosi",
+    "url": "https://cinemabristol.it/andatacosi.htm",
+    "title": "E� ANDATA COSI�",
+    "director": "Gianni Zanasi",
+    "schedule": {
+      "Gio.": [],
+      "Ven.": [
+        "21,15"
+      ],
+      "Sab.": [
+        "16,15",
+        "21,15"
+      ],
+      "Dom": [
+        "14,30",
+        "18,40"
+      ],
+      "Lun.": [
+        "16,15",
+        "21,15"
+      ],
+      "Mar.": [
+        "14,30",
+        "18,40"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12451.png"
+  },
+  {
+    "id": "hexe",
+    "url": "https://cinemabristol.it/hexe.htm",
+    "title": "HEXE - IL REGNO DELLE STREGHE",
+    "director": "Jason Hand",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [],
+      "Sab.": [
+        "14,30",
+        "16,30"
+      ],
+      "Dom": [
+        "16,30"
+      ],
+      "Lun.": [
+        "14,30",
+        "16,30"
+      ],
+      "Mar.": [
+        "16,30"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12471.png"
+  },
+  {
+    "id": "fotter",
+    "url": "https://cinemabristol.it/fotter.htm",
+    "title": "TI PRESENTO I FOTTER",
+    "director": "John Hamburg�",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [],
+      "Sab.": [
+        "18,40"
+      ],
+      "Dom": [
+        "14,30"
+      ],
+      "Lun.": [
+        "18,40"
+      ],
+      "Mar.": [
+        "14,30"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12511.png"
+  },
+  {
+    "id": "silenzioaltri",
+    "url": "https://cinemabristol.it/silenzioaltri.htm",
+    "title": "IL SILENZIO DEGLI ALTRI",
+    "director": "Eva Libertad",
+    "schedule": {
+      "Gio.": [],
+      "Ven.": [
+        "18,30"
+      ],
+      "Mar.": [
+        "21,00"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12551.png"
+  },
+  {
+    "id": "succederaquestanotte",
+    "url": "https://cinemabristol.it/succederaquestanotte.htm",
+    "title": "SUCCEDERA� QUESTA NOTTE",
+    "director": "Nanni Moretti�",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [
+        "18,40",
+        "21,15"
+      ],
+      "Sab.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Dom": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Lun.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Mar.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12591.png"
+  },
+  {
+    "id": "hungergames",
+    "url": "https://cinemabristol.it/hungergames.htm",
+    "title": "HUNGER GAMES - L�ALBA SULLA MIETITURA",
+    "director": "Francis Lawrence�",
+    "schedule": {
+      "Gio.": [],
+      "Ven.": [
+        "21,00"
+      ],
+      "Sab.": [
+        "21,00"
+      ],
+      "Dom": [
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "21,00"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12611.png"
+  },
+  {
+    "id": "nottefragole",
+    "url": "https://cinemabristol.it/nottefragole.htm",
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "director": "Alessandro Genovesi",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [
+        "18,40"
+      ],
+      "Sab.": [
+        "14,30",
+        "18,40"
+      ],
+      "Dom": [
+        "16,40",
+        "21,15"
+      ],
+      "Lun.": [
+        "14,30",
+        "18,40"
+      ],
+      "Mar.": [
+        "16,40"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image7771.png"
   }
 ]
