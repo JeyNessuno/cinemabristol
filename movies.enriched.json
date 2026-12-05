@@ -1,67 +1,17 @@
 [
   {
-    "id": "toystory",
-    "title": "TOY STORY 5",
-    "director": "Andrew Stanton",
+    "id": "sedomaninontorno",
+    "url": "https://cinemabristol.it/sedomaninontorno.htm",
+    "title": "SE DOMANI NON TORNO",
+    "director": "Paola Randi",
     "schedule": {
-      "Gio.": [
-        "18,40",
-        "21,00"
-      ],
-      "Ven.": [
-        "18,40",
-        "21,00"
-      ],
-      "Sab.": [
-        "18,40",
-        "21,00"
-      ],
+      "Gio.": [],
+      "Ven.": [],
+      "Sab.": [],
       "Dom": [
-        "15,00",
-        "16,50",
-        "18,50",
-        "21,00"
-      ],
-      "Lun.": [
-        "21,00"
-      ],
-      "Mar.": [
-        "18,40",
-        "21,00"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "image6991.png",
-    "wikipedia": "https://it.wikipedia.org/wiki/Toy%20Story%205",
-    "imdbRating": null,
-    "rottenTomatoes": null
-  },
-  {
-    "id": "fuze",
-    "url": "http://www.cinemabristol.it/fuze.htm",
-    "title": "FUZE - CONTO ALLA ROVESCIA",
-    "director": "David Mackenzie",
-    "schedule": {
-      "Gio.": [
         "18,40"
       ],
-      "Ven.": [
-        "21,15"
-      ],
-      "Sab.": [
-        "18,40",
-        "21,15"
-      ],
-      "Dom": [
-        "15,00",
-        "16,40",
-        "21,15"
-      ],
-      "Lun.": [
-        "21,15"
-      ],
+      "Lun.": [],
       "Mar.": [
         "18,40"
       ],
@@ -69,55 +19,150 @@
         "closed"
       ]
     },
-    "poster": "image6961.png",
-    "wikipedia": "https://it.wikipedia.org/wiki/Theo%20James",
-    "imdbRating": null,
-    "rottenTomatoes": null
+    "poster": "image10261.png",
+    "description": "It follows the tragic story of Giulia Cecchettin, starting from the private pain of her father, Gino Cecchettin, and culminating in a cinematic story that stems from the book of the victim's father, entitled: Dear Giulia.",
+    "wikipedia": {
+      "title": "Se domani non torno",
+      "url": "https://it.wikipedia.org/wiki/Se%20domani%20non%20torno"
+    },
+    "omdb": {
+      "imdbID": "tt38984314",
+      "imdbRating": null,
+      "year": "2026",
+      "plot": "It follows the tragic story of Giulia Cecchettin, starting from the private pain of her father, Gino Cecchettin, and culminating in a cinematic story that stems from the book of the victim's father, entitled: Dear Giulia."
+    },
+    "confidence": {
+      "omdbScore": 90,
+      "wikipediaFound": true
+    }
   },
   {
-    "id": "disclosure",
-    "url": "http://www.cinemabristol.it/disclosure.htm",
-    "title": "DISCLOSURE DAY",
-    "director": "Steven Spielberg",
+    "id": "andatacosi",
+    "url": "https://cinemabristol.it/andatacosi.htm",
+    "title": "E� ANDATA COSI�",
+    "director": "Gianni Zanasi",
     "schedule": {
-      "Gio.": [
-        "18,30",
-        "21,15"
-      ],
+      "Gio.": [],
       "Ven.": [
-        "18,30",
         "21,15"
       ],
       "Sab.": [
-        "18,30",
+        "16,15",
         "21,15"
       ],
       "Dom": [
-        "15,30",
-        "18,30",
-        "21,15"
+        "14,30",
+        "18,40"
       ],
       "Lun.": [
+        "16,15",
         "21,15"
       ],
       "Mar.": [
-        "18,30",
-        "21,15"
+        "14,30",
+        "18,40"
       ],
       "Mer.": [
         "closed"
       ]
     },
-    "poster": "image6681.png",
-    "wikipedia": "https://it.wikipedia.org/wiki/Disclosure%20Day",
-    "imdbRating": null,
-    "rottenTomatoes": null
+    "poster": "image12451.png",
+    "description": null,
+    "wikipedia": {
+      "title": "È andata così (film)",
+      "url": "https://it.wikipedia.org/wiki/%C3%88%20andata%20cos%C3%AC%20(film)"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 10,
+      "wikipediaFound": true
+    }
   },
   {
-    "id": "ladynazca",
-    "title": "LADY NAZCA - LA SIGNORA DELLE LINEE",
-    "director": "Damien Dorsaz",
+    "id": "hexe",
+    "url": "https://cinemabristol.it/hexe.htm",
+    "title": "HEXE - IL REGNO DELLE STREGHE",
+    "director": "Jason Hand",
     "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [],
+      "Sab.": [
+        "14,30",
+        "16,30"
+      ],
+      "Dom": [
+        "16,30"
+      ],
+      "Lun.": [
+        "14,30",
+        "16,30"
+      ],
+      "Mar.": [
+        "16,30"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image12471.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Hexe - Il regno delle streghe",
+      "url": "https://it.wikipedia.org/wiki/Hexe%20-%20Il%20regno%20delle%20streghe"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "fotter",
+    "url": "https://cinemabristol.it/fotter.htm",
+    "title": "TI PRESENTO I FOTTER",
+    "director": "John Hamburg�",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [],
+      "Sab.": [
+        "18,40"
+      ],
+      "Dom": [
+        "14,30"
+      ],
+      "Lun.": [
+        "18,40"
+      ],
+      "Mar.": [
+        "14,30"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image12511.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Ti presento i Fotter",
+      "url": "https://it.wikipedia.org/wiki/Ti%20presento%20i%20Fotter"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "silenzioaltri",
+    "url": "https://cinemabristol.it/silenzioaltri.htm",
+    "title": "IL SILENZIO DEGLI ALTRI",
+    "director": "Eva Libertad",
+    "schedule": {
+      "Gio.": [],
       "Ven.": [
         "18,30"
       ],
@@ -125,9 +170,155 @@
         "21,00"
       ]
     },
-    "poster": "image6481.png",
-    "wikipedia": "https://it.wikipedia.org/wiki/Devrim%20Lingnau",
-    "imdbRating": null,
-    "rottenTomatoes": null
+    "poster": "image12551.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Il silenzio degli altri",
+      "url": "https://it.wikipedia.org/wiki/Il%20silenzio%20degli%20altri"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "succederaquestanotte",
+    "url": "https://cinemabristol.it/succederaquestanotte.htm",
+    "title": "SUCCEDERA� QUESTA NOTTE",
+    "director": "Nanni Moretti�",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [
+        "18,40",
+        "21,15"
+      ],
+      "Sab.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Dom": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Lun.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Mar.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image12591.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Succederà questa notte",
+      "url": "https://it.wikipedia.org/wiki/Succeder%C3%A0%20questa%20notte"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "hungergames",
+    "url": "https://cinemabristol.it/hungergames.htm",
+    "title": "HUNGER GAMES - L�ALBA SULLA MIETITURA",
+    "director": "Francis Lawrence�",
+    "schedule": {
+      "Gio.": [],
+      "Ven.": [
+        "21,00"
+      ],
+      "Sab.": [
+        "21,00"
+      ],
+      "Dom": [
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "21,00"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image12611.png",
+    "description": null,
+    "wikipedia": {
+      "title": "Hunger Games - L'alba sulla mietitura",
+      "url": "https://it.wikipedia.org/wiki/Hunger%20Games%20-%20L'alba%20sulla%20mietitura"
+    },
+    "omdb": null,
+    "confidence": {
+      "omdbScore": 0,
+      "wikipediaFound": true
+    }
+  },
+  {
+    "id": "nottefragole",
+    "url": "https://cinemabristol.it/nottefragole.htm",
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "director": "Alessandro Genovesi",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [
+        "18,40"
+      ],
+      "Sab.": [
+        "14,30",
+        "18,40"
+      ],
+      "Dom": [
+        "16,40",
+        "21,15"
+      ],
+      "Lun.": [
+        "14,30",
+        "18,40"
+      ],
+      "Mar.": [
+        "16,40"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "image7771.png",
+    "description": "An entertaining comedy in which forced cohabitations, unresolved feelings and new encounters will give life to hilarious and unpredictable situations, without moments of reflection and humanity.",
+    "wikipedia": {
+      "title": "La notte delle fragole",
+      "url": "https://it.wikipedia.org/wiki/La%20notte%20delle%20fragole"
+    },
+    "omdb": {
+      "imdbID": "tt43339389",
+      "imdbRating": null,
+      "year": "2026",
+      "plot": "An entertaining comedy in which forced cohabitations, unresolved feelings and new encounters will give life to hilarious and unpredictable situations, without moments of reflection and humanity."
+    },
+    "confidence": {
+      "omdbScore": 90,
+      "wikipediaFound": true
+    }
   }
 ]

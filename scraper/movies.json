@@ -1,194 +1,234 @@
 [
   {
-    "id": "fuze",
-    "title": "FUZE - CONTO ALLA ROVESCIA",
-    "director": "David Mackenzie",
+    "id": "sedomaninontorno",
+    "url": "https://cinemabristol.it/sedomaninontorno.htm",
+    "title": "SE DOMANI NON TORNO",
+    "director": "Paola Randi",
     "schedule": {
-      "Gio.": [
+      "Gio.": [],
+      "Ven.": [],
+      "Sab.": [],
+      "Dom": [
         "18,40"
       ],
+      "Lun.": [],
+      "Mar.": [
+        "18,40"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image10261.png"
+  },
+  {
+    "id": "andatacosi",
+    "url": "https://cinemabristol.it/andatacosi.htm",
+    "title": "E� ANDATA COSI�",
+    "director": "Gianni Zanasi",
+    "schedule": {
+      "Gio.": [],
       "Ven.": [
         "21,15"
       ],
       "Sab.": [
+        "16,15",
+        "21,15"
+      ],
+      "Dom": [
+        "14,30",
+        "18,40"
+      ],
+      "Lun.": [
+        "16,15",
+        "21,15"
+      ],
+      "Mar.": [
+        "14,30",
+        "18,40"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12451.png"
+  },
+  {
+    "id": "hexe",
+    "url": "https://cinemabristol.it/hexe.htm",
+    "title": "HEXE - IL REGNO DELLE STREGHE",
+    "director": "Jason Hand",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [],
+      "Sab.": [
+        "14,30",
+        "16,30"
+      ],
+      "Dom": [
+        "16,30"
+      ],
+      "Lun.": [
+        "14,30",
+        "16,30"
+      ],
+      "Mar.": [
+        "16,30"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12471.png"
+  },
+  {
+    "id": "fotter",
+    "url": "https://cinemabristol.it/fotter.htm",
+    "title": "TI PRESENTO I FOTTER",
+    "director": "John Hamburg�",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [],
+      "Sab.": [
+        "18,40"
+      ],
+      "Dom": [
+        "14,30"
+      ],
+      "Lun.": [
+        "18,40"
+      ],
+      "Mar.": [
+        "14,30"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12511.png"
+  },
+  {
+    "id": "silenzioaltri",
+    "url": "https://cinemabristol.it/silenzioaltri.htm",
+    "title": "IL SILENZIO DEGLI ALTRI",
+    "director": "Eva Libertad",
+    "schedule": {
+      "Gio.": [],
+      "Ven.": [
+        "18,30"
+      ],
+      "Mar.": [
+        "21,00"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12551.png"
+  },
+  {
+    "id": "succederaquestanotte",
+    "url": "https://cinemabristol.it/succederaquestanotte.htm",
+    "title": "SUCCEDERA� QUESTA NOTTE",
+    "director": "Nanni Moretti�",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [
+        "18,40",
+        "21,15"
+      ],
+      "Sab.": [
+        "14,30",
+        "16,30",
         "18,40",
         "21,15"
       ],
       "Dom": [
-        "15,00",
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Lun.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Mar.": [
+        "14,30",
+        "16,30",
+        "18,40",
+        "21,15"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12591.png"
+  },
+  {
+    "id": "hungergames",
+    "url": "https://cinemabristol.it/hungergames.htm",
+    "title": "HUNGER GAMES - L�ALBA SULLA MIETITURA",
+    "director": "Francis Lawrence�",
+    "schedule": {
+      "Gio.": [],
+      "Ven.": [
+        "21,00"
+      ],
+      "Sab.": [
+        "21,00"
+      ],
+      "Dom": [
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "21,00"
+      ],
+      "Mer.": [
+        "closed"
+      ]
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12611.png"
+  },
+  {
+    "id": "nottefragole",
+    "url": "https://cinemabristol.it/nottefragole.htm",
+    "title": "LA NOTTE DELLE FRAGOLE",
+    "director": "Alessandro Genovesi",
+    "schedule": {
+      "Gio.": [
+        "closed"
+      ],
+      "Ven.": [
+        "18,40"
+      ],
+      "Sab.": [
+        "14,30",
+        "18,40"
+      ],
+      "Dom": [
         "16,40",
         "21,15"
       ],
       "Lun.": [
-        "21,15"
-      ],
-      "Mar.": [
+        "14,30",
         "18,40"
       ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image10961.png"
-  },
-  {
-    "id": "antartica",
-    "title": "ANTARTICA - QUASI UNA FIABA",
-    "director": "Lucia Calamaro",
-    "schedule": {
-      "Gio.": [
-        "18,50"
-      ],
-      "Ven.": [
-        "18,50"
-      ],
-      "Sab.": [
-        "18,50"
-      ],
-      "Dom": [
-        "15,30"
-      ],
-      "Lun.": [],
       "Mar.": [
-        "18,50"
+        "16,40"
       ],
       "Mer.": [
         "closed"
       ]
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image10901.png"
-  },
-  {
-    "id": "scary",
-    "title": "SCARY MOVIE",
-    "director": "Michael Tidden",
-    "schedule": {
-      "Gio.": [
-        "18,40"
-      ],
-      "Ven.": [
-        "18,40",
-        "21,15"
-      ],
-      "Sab.": [
-        "21,15"
-      ],
-      "Dom": [
-        "17,15",
-        "19,00"
-      ],
-      "Lun.": [
-        "21,15"
-      ],
-      "Mar.": [
-        "18,40",
-        "21,15"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image8551.png"
-  },
-  {
-    "id": "obsession",
-    "title": "OBSESSION",
-    "director": "Curry Barker",
-    "schedule": {
-      "Gio.": [
-        "21,15"
-      ],
-      "Ven.": [
-        "21,15"
-      ],
-      "Sab.": [
-        "21,15"
-      ],
-      "Dom": [
-        "18,40",
-        "21,15"
-      ],
-      "Lun.": [
-        "21,15"
-      ],
-      "Mar.": [
-        "21,15"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image9501.png"
-  },
-  {
-    "id": "disclosure",
-    "title": "DISCLOSURE DAY",
-    "director": "Steven Spielberg",
-    "schedule": {
-      "Gio.": [
-        "18,30",
-        "21,15"
-      ],
-      "Ven.": [
-        "18,30",
-        "21,15"
-      ],
-      "Sab.": [
-        "18,30",
-        "21,15"
-      ],
-      "Dom": [
-        "15,30",
-        "18,30",
-        "21,15"
-      ],
-      "Lun.": [
-        "21,15"
-      ],
-      "Mar.": [
-        "18,30",
-        "21,15"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image9441.png"
-  },
-  {
-    "id": "toystory",
-    "title": "TOY STORY 5",
-    "director": "Andrew Stanton",
-    "schedule": {
-      "Gio.": [
-        "18,40",
-        "21,00"
-      ],
-      "Ven.": [
-        "18,40",
-        "21,00"
-      ],
-      "Sab.": [
-        "18,40",
-        "21,00"
-      ],
-      "Dom": [
-        "15,00",
-        "16,50",
-        "18,50",
-        "21,00"
-      ],
-      "Lun.": [
-        "21,00"
-      ],
-      "Mar.": [
-        "18,40",
-        "21,00"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image8731.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image7771.png"
   }
 ]
