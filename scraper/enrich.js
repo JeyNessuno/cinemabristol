@@ -128,7 +128,7 @@ async function enrichFromTmdb(movie) {
   const full = await findOnTmdb(movie);
   if (!full) {
     console.log(`    └ ⚠ no TMDb match with director "${movie.director}"`);
-    return { description: null, originalTitle: null, year: null, tmdb: null, wikipedia: null };
+    return { titleIt: null, description: null, originalTitle: null, year: null, runtime: null, genres: [], tmdb: null, wikipedia: null };
   }
   console.log(`    └ ✓ TMDb ${full.id}: "${full.title}" (${full.release_date?.slice(0, 4)})`);
 
@@ -139,9 +139,12 @@ async function enrichFromTmdb(movie) {
   }
 
   return {
+    titleIt: full.title || null,
     description,
     originalTitle: full.original_title || null,
     year: full.release_date ? Number(full.release_date.slice(0, 4)) : null,
+    runtime: full.runtime || null, // minutes
+    genres: full.genres.map((g) => g.name),
     tmdb: {
       id: full.id,
       imdbID: full.external_ids?.imdb_id || null,
@@ -198,13 +201,15 @@ async function main() {
     const old = previousById.get(movie.id);
 
     let info;
-    if (old?.tmdb && old.title === movie.title) {
+    // titleIt check: entries saved before runtime/genres existed get looked up once more
+    if (old?.tmdb && old.title === movie.title && old.titleIt) {
       console.log("    └ reusing last week's info");
-      info = { description: old.description, originalTitle: old.originalTitle, year: old.year, tmdb: old.tmdb, wikipedia: old.wikipedia };
+      const { titleIt, description, originalTitle, year, runtime, genres, tmdb, wikipedia } = old;
+      info = { titleIt, description, originalTitle, year, runtime, genres, tmdb, wikipedia };
     } else {
       info = await enrichFromTmdb(movie).catch((err) => {
         console.warn(`    └ ⚠ TMDb lookup failed: ${err.message}`);
-        return { description: null, originalTitle: null, year: null, tmdb: null, wikipedia: null };
+        return { titleIt: null, description: null, originalTitle: null, year: null, runtime: null, genres: [], tmdb: null, wikipedia: null };
       });
     }
 
@@ -214,6 +219,7 @@ async function main() {
       title: movie.title,
       director: movie.director,
       schedule: movie.schedule, // always fresh: times change every week
+      dates: movie.dates,
       poster: await downloadPoster(movie.poster),
       ...info,
     });

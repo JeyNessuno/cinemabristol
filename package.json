@@ -2,7 +2,6 @@
   "name": "cinemabristol",
   "version": "1.0.0",
   "description": "Remake of the most ugly but loved website in the whole of Savignano.",
-  "main": "script.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "scrape": "node scraper/scraper3.js > scraper/movies.json",

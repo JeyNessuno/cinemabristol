@@ -19,6 +19,15 @@
         "closed"
       ]
     },
+    "dates": {
+      "Gio.": 3,
+      "Ven.": 4,
+      "Sab.": 5,
+      "Dom": 6,
+      "Lun.": 7,
+      "Mar.": 8,
+      "Mer.": 9
+    },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image10261.png"
   },
   {
@@ -51,6 +60,15 @@
         "closed"
       ]
     },
+    "dates": {
+      "Gio.": 3,
+      "Ven.": 4,
+      "Sab.": 5,
+      "Dom": 6,
+      "Lun.": 7,
+      "Mar.": 8,
+      "Mer.": 9
+    },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image12451.png"
   },
   {
@@ -81,6 +99,15 @@
         "closed"
       ]
     },
+    "dates": {
+      "Gio.": 3,
+      "Ven.": 4,
+      "Sab.": 5,
+      "Dom": 6,
+      "Lun.": 7,
+      "Mar.": 8,
+      "Mer.": 9
+    },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image12471.png"
   },
   {
@@ -109,6 +136,15 @@
         "closed"
       ]
     },
+    "dates": {
+      "Gio.": 3,
+      "Ven.": 4,
+      "Sab.": 5,
+      "Dom": 6,
+      "Lun.": 7,
+      "Mar.": 8,
+      "Mer.": 9
+    },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image12511.png"
   },
   {
@@ -124,6 +160,11 @@
       "Mar.": [
         "21,00"
       ]
+    },
+    "dates": {
+      "Gio.": 3,
+      "Ven.": 4,
+      "Mar.": 8
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image12551.png"
   },
@@ -168,6 +209,15 @@
         "closed"
       ]
     },
+    "dates": {
+      "Gio.": 3,
+      "Ven.": 4,
+      "Sab.": 5,
+      "Dom": 6,
+      "Lun.": 7,
+      "Mar.": 8,
+      "Mer.": 9
+    },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image12591.png"
   },
   {
@@ -195,6 +245,15 @@
       "Mer.": [
         "closed"
       ]
+    },
+    "dates": {
+      "Gio.": 3,
+      "Ven.": 4,
+      "Sab.": 5,
+      "Dom": 6,
+      "Lun.": 7,
+      "Mar.": 8,
+      "Mer.": 9
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image12611.png"
   },
@@ -228,6 +287,15 @@
       "Mer.": [
         "closed"
       ]
+    },
+    "dates": {
+      "Gio.": 3,
+      "Ven.": 4,
+      "Sab.": 5,
+      "Dom": 6,
+      "Lun.": 7,
+      "Mar.": 8,
+      "Mer.": 9
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image7771.png"
   }

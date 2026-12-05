@@ -6,14 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prezzi — Cinema Bristol | Biglietti e abbonamenti</title>
     <meta name="description" content="Listino prezzi del Cinema Bristol a Savignano sul Panaro. Biglietti interi, ridotti, carnet 10 ingressi e rassegna ASSOLUTAMENTE SÌ + V.O.">
-    <meta name="keywords" content="Cinema Bristol, prezzi cinema, biglietti, carnet, Savignano sul Panaro, ridotto">
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Prezzi — Cinema Bristol">
     <meta property="og:description" content="Listino prezzi del Cinema Bristol. Biglietti interi, ridotti e abbonamenti.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://cinemabristol.it/prezzi">
+    <meta property="og:url" content="https://jeynessuno.github.io/cinemabristol/prezzi.html">
+    <meta property="og:image" content="https://jeynessuno.github.io/cinemabristol/logo.jpg">
     <meta property="og:locale" content="it_IT">
 
     <!-- Favicons -->
@@ -27,47 +27,20 @@
 
 <body>
 
-<!-- =========================
-     HEADER
-========================= -->
-
 <header class="site-header">
-
-    <div class="header-left">
-
-        <!-- LOGO -->
-        <img src="logo.jpg" alt="Cinema Logo" class="logo">
-
-        <div class="cinema-details">
-
-            <h1>Cinema Bristol</h1>
-
-            <div class="cinema-info">
-                Via G. Tavoni, 952, Savignano sul Panaro (MO) - Fraz. Formica - Ponte di Vignola<br>
-                Segreteria automatica 059775510<br>
-                Prenotazioni (Whatsapp) +39 3806352988
-            </div>
-
-        </div>
-    </div>
-
-    <nav class="header-nav">
+    <a href="index.html" class="header-left">
+        <img src="logo.jpg" alt="" class="logo" width="336" height="336">
+        <span class="site-name">Cinema Bristol</span>
+    </a>
+    <nav class="header-nav" aria-label="Menu principale">
         <a href="index.html">Programmazione</a>
         <a href="contatti.html">Contatti</a>
     </nav>
-
-
 </header>
-
-<!-- =========================
-     MAIN
-========================= -->
 
 <main>
 
-                    <div class="week-range">
-                Listino prezzi
-            </div>
+    <h1 class="week-range">Listino prezzi</h1>
     <div class="page">
         <div class="pricing">
             <div class="pricing-card">
@@ -102,7 +75,6 @@
             <span class="booking-surcharge">+0,50€</span>
         </a>
 
-
         <div class="content-card">
             <p>Riduzioni accettate: Ragazzi 4-12 anni, Adulti over 65, Militari, Tessera AGIS (solo martedì), Associati AUSER, MEZALUNA, PONTEALTO GRAZIOSI, ARCHEO E ARTE.</p>
             <p>Per la rassegna "ASSOLUTAMENTE SÌ + V.O.": proiezioni in lingua originale con sottotitoli in italiano hanno accesso al biglietto ridotto studenti e possessori di tessera bibliotecaria.</p>
@@ -110,17 +82,11 @@
     </div>
 </main>
 
-<!-- =========================
-     FOOTER
-========================= -->
-
 <footer>
-    
+    <p>Via G. Tavoni, 952, Savignano sul Panaro (MO) - Fraz. Formica - Ponte di Vignola</p>
+    <p>Segreteria automatica <a href="tel:+39059775510">059 775510</a></p>
+    <p>Prenotazioni (WhatsApp) <a href="https://wa.me/393806352988">+39 380 6352988</a></p>
 </footer>
-
-<script>
-    document.querySelector("main").style.paddingTop = (document.querySelector(".site-header").offsetHeight + 10) + "px";
-</script>
 
 </body>
 </html>

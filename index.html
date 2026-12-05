@@ -6,14 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Programmazione Cinema Bristol — Savignano sul Panaro</title>
     <meta name="description" content="Programmazione settimanale del Cinema Bristol a Savignano sul Panaro (MO). Orari, biglietti e informazioni per i film in proiezione.">
-    <meta name="keywords" content="Cinema Bristol, Savignano sul Panaro, programmazione film, orari cinema, Formica, Ponte di Vignola">
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph -->
     <meta property="og:title" content="Programmazione Cinema Bristol">
     <meta property="og:description" content="Programmazione settimanale del Cinema Bristol a Savignano sul Panaro.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://cinemabristol.it">
+    <meta property="og:url" content="https://jeynessuno.github.io/cinemabristol/">
+    <meta property="og:image" content="https://jeynessuno.github.io/cinemabristol/logo.jpg">
     <meta property="og:locale" content="it_IT">
 
     <!-- Favicons -->
@@ -27,91 +27,72 @@
 
 <body>
 
-<!-- =========================
-     HEADER
-========================= -->
-
 <header class="site-header">
-
-    <div class="header-left">
-
-        <!-- LOGO -->
-        <img src="logo.jpg" alt="Cinema Logo" class="logo">
-
-        <div class="cinema-details">
-
-            <h1>Cinema Bristol</h1>
-
-            <div class="cinema-info">
-                Via G. Tavoni, 952, Savignano sul Panaro (MO) - Fraz. Formica - Ponte di Vignola<br>
-                Segreteria automatica 059775510<br>
-                Prenotazioni (Whatsapp) +39 3806352988
-            </div>
-
-
-        </div>
-    </div>
-
-    <nav class="header-nav">
+    <a href="index.html" class="header-left">
+        <img src="logo.jpg" alt="" class="logo" width="336" height="336">
+        <span class="site-name">Cinema Bristol</span>
+    </a>
+    <nav class="header-nav" aria-label="Menu principale">
         <a href="prezzi.html">Prezzi</a>
         <a href="contatti.html">Contatti</a>
     </nav>
-
 </header>
 
-<!-- =========================
-     MAIN
-========================= -->
-
 <main>
-
-                <div class="week-range">
-                Programmazione settimanale
-            </div>
-
-    <div class="page" id="movies">
-    <div class="loading">Caricamento programmazione...</div>
-
+    <h1 class="week-range">Programmazione settimanale</h1>
+    <div class="page" id="movies" aria-live="polite">
+        <div class="loading">Caricamento programmazione...</div>
+    </div>
 </main>
 
-<!-- =========================
-     FOOTER
-========================= -->
-
 <footer>
-    
+    <p>Via G. Tavoni, 952, Savignano sul Panaro (MO) - Fraz. Formica - Ponte di Vignola</p>
+    <p>Segreteria automatica <a href="tel:+39059775510">059 775510</a></p>
+    <p>Prenotazioni (WhatsApp) <a href="https://wa.me/393806352988">+39 380 6352988</a></p>
 </footer>
-
-<!-- =========================
-     SCRIPT
-========================= -->
 
 <script>
 
 // Auto-hide header on scroll
 const header = document.querySelector(".site-header");
-const main = document.querySelector("main");
 let lastScroll = 0;
-const SCROLL_THRESHOLD = 80;
-
-function setMainPadding() {
-    main.style.paddingTop = (header.offsetHeight + 20) + "px";
-}
-
-setMainPadding();
-window.addEventListener("resize", setMainPadding);
 
 window.addEventListener("scroll", () => {
-    const currentScroll = window.pageYOffset;
+    const currentScroll = window.scrollY;
     if (Math.abs(currentScroll - lastScroll) < 10) return;
-
-    if (currentScroll > SCROLL_THRESHOLD && currentScroll > lastScroll) {
-        header.classList.add("hidden");
-    } else if (currentScroll < lastScroll) {
-        header.classList.remove("hidden");
-    }
+    header.classList.toggle("hidden", currentScroll > 80 && currentScroll > lastScroll);
     lastScroll = currentScroll;
 });
+
+const DAYS = ["Gio.", "Ven.", "Sab.", "Dom", "Lun.", "Mar.", "Mer."];
+
+// Data comes from scraped/third-party text: escape before putting it in HTML
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+// The cinema prints only the day of the month: pick the real date closest to today
+function resolveDate(dayOfMonth) {
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    return [-1, 0, 1]
+        .map(m => new Date(today.getFullYear(), today.getMonth() + m, dayOfMonth))
+        .filter(d => d.getDate() === dayOfMonth) // skip e.g. 31 in a 30-day month
+        .sort((a, b) => Math.abs(a - today) - Math.abs(b - today))[0];
+}
+
+function formatRange(first, last) {
+    const fmt = (d, opts) => d.toLocaleDateString("it-IT", opts);
+    return first.getMonth() === last.getMonth()
+        ? `dal ${first.getDate()} al ${fmt(last, { day: "numeric", month: "long" })}`
+        : `dal ${fmt(first, { day: "numeric", month: "long" })} al ${fmt(last, { day: "numeric", month: "long" })}`;
+}
+
+function ratingClass(r) {
+    return r >= 7 ? "good" : r >= 5.5 ? "ok" : "bad";
+}
+
+function formatRuntime(min) {
+    return min ? `${Math.floor(min / 60)}h ${String(min % 60).padStart(2, "0")}` : "";
+}
 
 async function loadMovies() {
     const container = document.getElementById("movies");
@@ -127,76 +108,98 @@ async function loadMovies() {
         return;
     }
 
-    container.innerHTML = movies.map(movie => `
-        <div class="card">
+    // One date per weekday for the whole week (some films don't list every day)
+    const weekDates = {};
+    for (const m of movies) {
+        for (const [day, n] of Object.entries(m.dates || {})) weekDates[day] ??= resolveDate(n);
+    }
+    const known = DAYS.filter(d => weekDates[d]);
+    if (known.length) {
+        document.querySelector(".week-range").textContent =
+            `Programmazione ${formatRange(weekDates[known[0]], weekDates[known.at(-1)])}`;
+    }
+
+    container.innerHTML = movies.map(movie => {
+        const title = movie.titleIt || movie.title;
+        const meta = [formatRuntime(movie.runtime), (movie.genres || []).slice(0, 2).join(", ")].filter(Boolean).join(" · ");
+        const poster = `<img src="${esc(movie.poster)}" alt="Locandina e orari di ${esc(title)} dal sito del cinema" width="778" height="740" loading="lazy">`;
+
+        return `
+        <article class="card">
             <div class="poster">
-                ${movie.url ? `
-                    <a href="${movie.url}" target="_blank" rel="noopener">
-                        <img src="${movie.poster}" alt="${movie.title}">
-                    </a>
-                ` : `
-                    <img src="${movie.poster}" alt="${movie.title}">
-                `}
+                ${movie.url ? `<a href="${esc(movie.url)}" target="_blank" rel="noopener">${poster}</a>` : poster}
             </div>
 
             <div class="info">
-                <div class="title">${movie.title}</div>
-                <div class="director">di ${movie.director}</div>
+                <h2 class="title">${esc(title)}</h2>
+                <div class="director">di ${esc(movie.director)}</div>
+                ${meta ? `<div class="meta">${esc(meta)}</div>` : ""}
 
                 <div class="ratings">
-                    ${movie.tmdb ? `<a class="badge imdb" href="https://www.themoviedb.org/movie/${movie.tmdb.id}?language=it-IT" target="_blank" rel="noopener">TMDb: ${movie.tmdb.rating ?? '?'}</a>` : ""}
-                    ${movie.tmdb?.imdbID ? `<a class="badge imdb" href="https://www.imdb.com/title/${movie.tmdb.imdbID}" target="_blank" rel="noopener">IMDb</a>` : ""}
-                    ${movie.description ? `<div class="plot">${movie.description}</div>` : ""}
-                    ${movie.wikipedia?.url ? `<a class="wiki-link" href="${movie.wikipedia.url}" target="_blank" rel="noopener">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+                    ${movie.tmdb?.rating ? `<a class="badge rating ${ratingClass(movie.tmdb.rating)}" href="https://www.themoviedb.org/movie/${esc(movie.tmdb.id)}?language=it-IT" target="_blank" rel="noopener" aria-label="Voto TMDb ${movie.tmdb.rating} su 10">★ ${movie.tmdb.rating}</a>` : ""}
+                    ${movie.tmdb?.imdbID ? `<a class="badge imdb" href="https://www.imdb.com/title/${esc(movie.tmdb.imdbID)}" target="_blank" rel="noopener">IMDb</a>` : ""}
+                    ${movie.wikipedia?.url ? `<a class="wiki-link" href="${esc(movie.wikipedia.url)}" target="_blank" rel="noopener">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
                         Wikipedia
                     </a>` : ""}
                 </div>
 
+                ${movie.description ? `
+                    <p class="plot">${esc(movie.description)}</p>
+                    <button type="button" class="more" aria-expanded="false" hidden>Mostra di più</button>
+                ` : ""}
+
                 <div class="schedule">
-                    ${renderSchedule(movie.schedule)}
+                    ${renderSchedule(movie.schedule, weekDates)}
                 </div>
             </div>
-        </div>
-    `).join("");
+        </article>`;
+    }).join("");
 
-    // Append rassegna image at the end
+    setupShowMore();
+
     if (rassegnaImage) {
-        const rassegnaDiv = document.createElement("div");
-        rassegnaDiv.className = "rassegna-section";
-        rassegnaDiv.innerHTML = `
-            <h2 class="rassegna-title">Rassegna</h2>
-            <img src="${rassegnaImage}" alt="Rassegna" class="rassegna-poster">
-        `;
-        container.appendChild(rassegnaDiv);
+        container.insertAdjacentHTML("beforeend", `
+            <section class="rassegna-section">
+                <h2 class="rassegna-title">Rassegna</h2>
+                <img src="${esc(rassegnaImage)}" alt="Locandina della rassegna" class="rassegna-poster" loading="lazy">
+            </section>`);
     }
 }
 
-function renderSchedule(schedule) {
-    const order = ["Gio.", "Ven.", "Sab.", "Dom", "Lun.", "Mar.", "Mer."];
-    return order.map(day => `
-        <div class="day">
-            <div class="day-name">${day}</div>
-            ${(schedule[day] || []).map(t => `<span class="time">${t}</span>`).join("")}
-        </div>
-    `).join("");
+function renderSchedule(schedule, weekDates) {
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    const todayName = ["Dom", "Lun.", "Mar.", "Mer.", "Gio.", "Ven.", "Sab."][today.getDay()];
+
+    return DAYS.map(day => {
+        const date = weekDates[day];
+        const state = date ? (date < today ? "past" : +date === +today ? "today" : "")
+                           : (day === todayName ? "today" : "");
+        // "closed" = riposo settimanale; shown as an empty day like "non disponibile"
+        const times = (schedule[day] || []).filter(t => t !== "closed");
+        return `
+        <div class="day ${state}">
+            <div class="day-name">${day}${date ? ` ${date.getDate()}` : ""}</div>
+            ${times.map(t => `<span class="time">${esc(t)}</span>`).join("")}
+        </div>`;
+    }).join("");
 }
 
-
-
-loadMovies().then(() => highlightToday());
-
-function highlightToday() {
-    const giorni = ["Dom", "Lun.", "Mar.", "Mer.", "Gio.", "Ven.", "Sab."];
-    const today = giorni[new Date().getDay()];
-    document.querySelectorAll(".day-name").forEach(el => {
-        if (el.textContent.trim() === today) {
-            el.closest(".day").classList.add("today");
-        }
+// Show the "Mostra di più" button only on plots that are actually cut off
+function setupShowMore() {
+    document.querySelectorAll(".plot").forEach(plot => {
+        const btn = plot.nextElementSibling;
+        btn.hidden = plot.scrollHeight <= plot.clientHeight;
+        btn.addEventListener("click", () => {
+            const open = plot.classList.toggle("expanded");
+            btn.setAttribute("aria-expanded", open);
+            btn.textContent = open ? "Mostra meno" : "Mostra di più";
+        });
     });
 }
 
-
+loadMovies();
 
 </script>
 

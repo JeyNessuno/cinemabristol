@@ -95,7 +95,8 @@ const parseMovieLine = (t) => {
 /**
  * Schedule parsing (unchanged logic)
  */
-function parseScheduleFromVML($) {
+// Also fills `dates` with the day-of-month printed next to each day (e.g. { "Gio.": 3 })
+function parseScheduleFromVML($, dates = {}) {
   const schedule = {};
   const rowsByTop = new Map();
 
@@ -135,6 +136,9 @@ function parseScheduleFromVML($) {
 
     const day = dayCell.text.trim();
     if (!schedule[day]) schedule[day] = [];
+
+    const dateCell = cells.find((c) => /^\d{1,2}$/.test(c.text));
+    if (dateCell) dates[day] = parseInt(dateCell.text, 10);
 
     const timesCell = cells.find(
       (c) => c.width === 645 || /\d{1,2},\d{2}/.test(c.text)
@@ -219,7 +223,8 @@ async function parseMoviePage(url) {
   const html = new TextDecoder("windows-1252").decode(await res.arrayBuffer());
   const $ = cheerio.load(html);
 
-  let schedule = parseScheduleFromVML($);
+  const dates = {};
+  let schedule = parseScheduleFromVML($, dates);
   if (Object.keys(schedule).length === 0) {
     schedule = parseScheduleFromParagraphs($);
   }
@@ -239,6 +244,7 @@ async function parseMoviePage(url) {
     title: parsed.title,
     director: parsed.director,
     schedule,
+    dates,
   };
 }
 
