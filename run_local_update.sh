@@ -2,6 +2,13 @@
 
 set -e
 
+# Load environment variables from .env file
+if [ -f .env ]; then
+  set -a
+  source .env
+  set +a
+fi
+
 echo "Installing dependencies..."
 npm install
 

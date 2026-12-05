@@ -112,16 +112,18 @@ function computeWordOverlap(a, b) {
 }
 
 // ---------------------------------------------------------------------------
-// Wikipedia (Italian) — return { title, url } or null
+// Wikipedia (Italian) — return { title, url, originalTitle, year } or null
+// Extracts "titolo originale" and "anno uscita" from page wikitext
 // ---------------------------------------------------------------------------
-async function fetchWikipedia(title) {
+async function fetchWikipediaWithOriginalTitle(title) {
   const normal = normalizeTitle(title);
-  const cacheKey = `wiki:${normal}`;
+  const cacheKey = `wiki:full:${normal}`;
   const cached = cacheGet(cacheKey);
   if (cached !== undefined) return cached;
 
   try {
-    const { data } = await axios.get(WIKI_BASE, {
+    // Step 1: search for the page
+    const { data: searchData } = await axios.get(WIKI_BASE, {
       params: {
         action: "query",
         list: "search",
@@ -133,17 +135,66 @@ async function fetchWikipedia(title) {
       timeout: 10000,
     });
 
-    const pages = data?.query?.search;
-    if (pages && pages.length > 0) {
-      const pageTitle = pages[0].title;
-      const url = `https://it.wikipedia.org/wiki/${encodeURIComponent(pageTitle)}`;
-      const result = { title: pageTitle, url };
-      cacheSet(cacheKey, result);
-      return result;
+    const pages = searchData?.query?.search;
+    if (!pages || pages.length === 0) {
+      cacheSet(cacheKey, null);
+      return null;
     }
 
-    cacheSet(cacheKey, null);
-    return null;
+    const pageTitle = pages[0].title;
+    const pageId = pages[0].pageid;
+    const url = `https://it.wikipedia.org/wiki/${encodeURIComponent(pageTitle)}`;
+
+    // Step 2: fetch the raw wikitext to extract infobox fields
+    let originalTitle = null;
+    let year = null;
+
+    if (pageId) {
+      try {
+        const { data: wikiData } = await axios.get(WIKI_BASE, {
+          params: {
+            action: "query",
+            prop: "revisions",
+            rvprop: "content",
+            pageids: pageId,
+            format: "json",
+          },
+          headers: { "User-Agent": "CinemabristolEnricher/1.0" },
+          timeout: 10000,
+        });
+
+        const wikitext = wikiData?.query?.pages?.[pageId]?.revisions?.[0]?.["*"];
+        if (wikitext) {
+          // Extract "titolo originale" from the infobox
+          // Pattern: |titolo originale = value (up to next pipe or newline)
+          const titoloMatch = wikitext.match(/\|\s*titolo originale\s*=\s*(.+?)(?:\||\n)/i);
+          if (titoloMatch) {
+            let raw = titoloMatch[1].trim();
+            // Clean wiki markup: [[Article|display text]] → display text
+            raw = raw.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$2");
+            // Remove remaining bare [[ ]] brackets
+            raw = raw.replace(/\[\[([^\]]+)\]\]/g, "$1");
+            // Remove wiki italic markers (two single quotes)
+            raw = raw.replace(/''/g, "");
+            // Remove any template calls like {{...}}
+            raw = raw.replace(/\{\{[^}]*\}\}/g, "");
+            originalTitle = raw.trim() || null;
+          }
+
+          // Extract "anno uscita" from the infobox
+          const annoMatch = wikitext.match(/\|\s*anno uscita\s*=\s*(\d{4})/i);
+          if (annoMatch) {
+            year = parseInt(annoMatch[1], 10);
+          }
+        }
+      } catch {
+        // Wikitext fetch is optional — fall through silently
+      }
+    }
+
+    const result = { title: pageTitle, url, originalTitle, year };
+    cacheSet(cacheKey, result);
+    return result;
   } catch (err) {
     console.warn(`  ⚠ Wikipedia lookup failed for "${title}": ${err.message}`);
     cacheSet(cacheKey, null);
@@ -339,12 +390,21 @@ async function enrichMovie(movie) {
   const normalizedTitle = normalizeTitle(movie.title);
 
   // Step 2 — Wikipedia (primary anchor, always included if found)
-  const wiki = await fetchWikipedia(movie.title);
+  const wiki = await fetchWikipediaWithOriginalTitle(movie.title);
 
   // Step 5 note: Wikipedia is always included if found (no scoring needed)
 
+  // Step 3 — Determine search title for OMDb
+  // If Wikipedia provided an original (English) title, use it for OMDb search
+  const omdbSearchTitle = wiki?.originalTitle || movie.title;
+  if (wiki?.originalTitle) {
+    console.log(`    └ Wikipedia original title: "${wiki.originalTitle}"`);
+  } else {
+    console.log(`    └ ⚠ No original title found, falling back to: "${movie.title}"`);
+  }
+
   // Step 3 — OMDb candidate (secondary signal)
-  const omdbCandidate = await searchOMDb(movie.title);
+  const omdbCandidate = await searchOMDb(omdbSearchTitle);
 
   let omdbResult = null;
   let omdbScore = 0;
@@ -392,6 +452,8 @@ async function enrichMovie(movie) {
     poster: localPoster,
     description,
     wikipedia: wiki ? { title: wiki.title, url: wiki.url } : null,
+    originalTitle: wiki?.originalTitle || null,
+    year: wiki?.year || null,
     omdb: omdbResult,
     confidence: {
       omdbScore,
