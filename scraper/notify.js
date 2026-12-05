@@ -29,28 +29,52 @@ function resolveDate(dayOfMonth, now = new Date()) {
 const fmt = (d, month) => d.toLocaleDateString("it-IT", month ? { day: "numeric", month: "long" } : { day: "numeric" });
 const isoDate = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
+const DAY_NAMES = ["giovedì", "venerdì", "sabato", "domenica", "lunedì", "martedì", "mercoledì"];
+
+// [1,2,3,4,6] -> "da venerdì a lunedì e martedì"; runs of 3+ consecutive days become "da X a Y"
+function describeDays(indexes) {
+  if (indexes.length === 7) return "tutti i giorni";
+  const parts = [];
+  for (let i = 0; i < indexes.length; ) {
+    let j = i;
+    while (indexes[j + 1] === indexes[j] + 1) j++;
+    if (j - i >= 2) parts.push(`da ${DAY_NAMES[indexes[i]]} a ${DAY_NAMES[indexes[j]]}`);
+    else for (let k = i; k <= j; k++) parts.push(DAY_NAMES[indexes[k]]);
+    i = j + 1;
+  }
+  return parts.length > 1 ? `${parts.slice(0, -1).join(", ")} e ${parts.at(-1)}` : parts[0];
+}
+
+// Cut at the last whole word within `max` characters and add "..."
+function truncate(text, max) {
+  if (!text || text.length <= max) return text || "";
+  return text.slice(0, max).replace(/[\s,;:.]+\S*$/, "") + "...";
+}
+
 function buildMessage(movies, first, last) {
   const range = first.getMonth() === last.getMonth() ? `dal ${fmt(first)} al ${fmt(last, true)}` : `dal ${fmt(first, true)} al ${fmt(last, true)}`;
 
   const films = movies.map((m) => {
     const runtime = m.runtime ? `${Math.floor(m.runtime / 60)}h ${String(m.runtime % 60).padStart(2, "0")}` : null;
-    const genre = m.genres?.[0];
     const rating = m.tmdb?.rating ? `★ ${m.tmdb.rating}` : null;
-    const details = [runtime, genre, rating].filter(Boolean).join(" · ");
-    const plot = m.shortPlot || (m.description || "").split(/(?<=\.)\s/)[0]; // fallback: first sentence
-    const times = DAYS.map((day) => {
-      const t = (m.schedule?.[day] || []).filter((x) => x !== "closed");
-      return t.length ? `${day.replace(".", "")} ${t.join(" ")}` : null;
-    }).filter(Boolean).join(" · ");
+    const details = [m.director ? `di ${m.director}` : null, runtime, m.genres?.[0], rating].filter(Boolean).join(" · ");
+    const plot = m.shortPlot || truncate(m.description, 140); // no Gemini summary: start of the long plot
+    const days = DAYS.map((day, i) => ((m.schedule?.[day] || []).some((t) => t !== "closed") ? i : -1)).filter((i) => i >= 0);
 
     return [
-      `<b>${esc(m.titleIt || m.title)}</b>${details ? ` · ${esc(details)}` : ""}`,
-      plot ? `<i>${esc(plot)}</i>` : null,
-      times ? esc(times) : "Orari non disponibili",
+      // Title links to the film's card on the site (index.html gives each card id = film id)
+      `<b><a href="${SITE_URL}#${encodeURIComponent(m.id)}">${esc(m.titleIt || m.title)}</a></b>`,
+      details ? esc(details) : null,
+      plot ? esc(plot) : null,
+      days.length ? `Al cinema ${describeDays(days)}` : null,
     ].filter(Boolean).join("\n");
   });
 
-  return `🎬 <b>Programmazione ${range}</b>\n\n${films.join("\n\n")}\n\n🔗 ${SITE_URL}`;
+  return [
+    `<b>Programmazione ${range}</b>`,
+    ...films,
+    `Orari, trame complete, locandine e recensioni:\n${SITE_URL}`,
+  ].join("\n\n\n");
 }
 
 async function main() {

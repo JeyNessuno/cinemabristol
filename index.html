@@ -131,7 +131,7 @@ async function loadMovies() {
         const poster = `<img src="${esc(movie.poster)}" alt="Locandina e orari di ${esc(title)} dal sito del cinema" width="778" height="740" loading="lazy">`;
 
         return `
-        <article class="card">
+        <article class="card" id="${esc(movie.id)}">
             <div class="poster">
                 ${movie.url ? `<a href="${esc(movie.url)}" target="_blank" rel="noopener">${poster}</a>` : poster}
             </div>
@@ -163,6 +163,9 @@ async function loadMovies() {
     }).join("");
 
     setupShowMore();
+
+    // Links like .../#andatacosi (from the Telegram post): the cards didn't exist at page load
+    if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
 
     if (rassegnaImage) {
         container.insertAdjacentHTML("beforeend", `

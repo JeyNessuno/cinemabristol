@@ -134,9 +134,13 @@ schedule. A `tmdb` object and a `titleIt` must be present, or the film is looked
 
 ## Telegram (`notify.js`)
 
-- Posts one message per week: header with the date range, then per film the title, running
-  time, genre, rating, the one-line plot in italics, and the days with times (empty days left
-  out), ending with a link to the site.
+- Posts one message per week, deliberately plain (no emoji, no italics, no times): the date
+  range, then per film the title (linked to that film's card on the site, `#<id>`), "di
+  director · runtime · genre · ★ rating", the one-line plot (if Gemini didn't make one: the first ~140 characters of the
+  long plot, cut at a word, ending in "..."), and "Al cinema da venerdì a
+  martedì" (3+ consecutive days become a range). Two blank lines between films. It ends with a
+  link to the site for times, full plots, posters and reviews. Preview it with
+  `node scraper/notify.js --dry-run`.
 - **Once per week:** the week is identified by its first date. If it equals
   `scraper/telegram-last-week.txt`, nothing is sent. To post the current week again, delete that
   file, commit, and start the workflow by hand.
@@ -158,6 +162,8 @@ schedule. A `tmdb` object and a `titleIt` must be present, or the film is looked
 - The plot is cut to 3 lines; "Mostra di più" appears only when the text is actually cut.
 - The footer has the TMDb credit, **required by TMDb's API terms**. Keep it.
 - The header is sticky and hides when you scroll down.
+- Each card has `id` = film id, so `.../#andatacosi` jumps to it (the JS scrolls there after
+  rendering, because the cards don't exist when the page first loads).
 
 ## Known limits / ideas not done
 
