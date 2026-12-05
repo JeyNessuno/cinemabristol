@@ -114,14 +114,18 @@ window.addEventListener("scroll", () => {
 });
 
 async function loadMovies() {
-    const res = await fetch("movies.enriched.json");
-    const data = await res.json();
+    const container = document.getElementById("movies");
+    const data = await fetch("movies.enriched.json").then(r => r.json()).catch(() => null);
 
     // Support both new { movies, rassegnaImage } and old array format
-    const movies = Array.isArray(data) ? data : data.movies;
-    const rassegnaImage = data.rassegnaImage || null;
+    const movies = Array.isArray(data) ? data : data?.movies;
+    const rassegnaImage = data?.rassegnaImage || null;
 
-    const container = document.getElementById("movies");
+    // The scraper writes an empty list when the cinema site can't be read
+    if (!movies?.length) {
+        container.innerHTML = `<div class="loading">Il sito non funziona, chiedi a Jey di mettere a posto</div>`;
+        return;
+    }
 
     container.innerHTML = movies.map(movie => `
         <div class="card">
@@ -140,7 +144,8 @@ async function loadMovies() {
                 <div class="director">di ${movie.director}</div>
 
                 <div class="ratings">
-                    ${movie.omdb?.imdbID ? `<a class="badge imdb" href="https://www.imdb.com/title/${movie.omdb.imdbID}" target="_blank" rel="noopener">IMDb: ${movie.omdb.imdbRating || '?'}</a>` : ""}
+                    ${movie.tmdb ? `<a class="badge imdb" href="https://www.themoviedb.org/movie/${movie.tmdb.id}?language=it-IT" target="_blank" rel="noopener">TMDb: ${movie.tmdb.rating ?? '?'}</a>` : ""}
+                    ${movie.tmdb?.imdbID ? `<a class="badge imdb" href="https://www.imdb.com/title/${movie.tmdb.imdbID}" target="_blank" rel="noopener">IMDb</a>` : ""}
                     ${movie.description ? `<div class="plot">${movie.description}</div>` : ""}
                     ${movie.wikipedia?.url ? `<a class="wiki-link" href="${movie.wikipedia.url}" target="_blank" rel="noopener">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>

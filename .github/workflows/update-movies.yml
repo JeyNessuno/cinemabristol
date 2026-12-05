@@ -1,7 +1,8 @@
 name: Update Movies
 
 env:
-          GCP_API_KEY: ${{ secrets.GCP_API_KEY }}
+  GCP_API_KEY: ${{ secrets.GCP_API_KEY }}
+  TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
 
 on:
   schedule:
@@ -17,6 +18,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # full history, so poster cleanup can see when each poster was last committed
 
       - uses: actions/setup-node@v4
         with:
@@ -30,6 +33,18 @@ jobs:
 
       - run: mv scraper/movies.enriched.json movies.enriched.json
 
+      - name: Remove posters not shown and older than 60 days
+        run: |
+          shopt -s nullglob
+          cutoff=$(( $(date +%s) - 60*86400 ))
+          for f in image*.png image*.jpg; do
+            grep -q "\"$f\"" movies.enriched.json && continue
+            last=$(git log -1 --format=%ct -- "$f")
+            if [ -n "$last" ] && [ "$last" -lt "$cutoff" ]; then
+              echo "Removing $f"
+              git rm -q "$f"
+            fi
+          done
 
       - name: Commit and push updated data
         run: |

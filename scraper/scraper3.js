@@ -215,7 +215,8 @@ function parseScheduleFromParagraphs($) {
  */
 async function parseMoviePage(url) {
   const res = await fetch(url);
-  const html = await res.text();
+  // The cinema site is windows-1252; res.text() would decode as UTF-8 and mangle è, à, ’
+  const html = new TextDecoder("windows-1252").decode(await res.arrayBuffer());
   const $ = cheerio.load(html);
 
   let schedule = parseScheduleFromVML($);
@@ -250,7 +251,10 @@ async function run() {
   const movies = [];
 
   for (const item of indexItems) {
-    const movieData = await parseMoviePage(item.url);
+    const movieData = await parseMoviePage(item.url).catch((err) => {
+      console.error(`Error scraping ${item.url}:`, err.message);
+      return null;
+    });
 
     if (!movieData) continue;
 

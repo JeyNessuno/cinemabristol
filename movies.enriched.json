@@ -20,26 +20,23 @@
       ]
     },
     "poster": "image10261.png",
-    "description": "It follows the tragic story of Giulia Cecchettin, starting from the private pain of her father, Gino Cecchettin, and culminating in a cinematic story that stems from the book of the victim's father, entitled: Dear Giulia.",
+    "description": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
+    "originalTitle": "Se domani non torno",
+    "year": 2026,
+    "tmdb": {
+      "id": 1583853,
+      "imdbID": "tt38984314",
+      "rating": 7.5
+    },
     "wikipedia": {
       "title": "Se domani non torno",
-      "url": "https://it.wikipedia.org/wiki/Se%20domani%20non%20torno"
-    },
-    "omdb": {
-      "imdbID": "tt38984314",
-      "imdbRating": null,
-      "year": "2026",
-      "plot": "It follows the tragic story of Giulia Cecchettin, starting from the private pain of her father, Gino Cecchettin, and culminating in a cinematic story that stems from the book of the victim's father, entitled: Dear Giulia."
-    },
-    "confidence": {
-      "omdbScore": 90,
-      "wikipediaFound": true
+      "url": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
     }
   },
   {
     "id": "andatacosi",
     "url": "https://cinemabristol.it/andatacosi.htm",
-    "title": "E� ANDATA COSI�",
+    "title": "E’ ANDATA COSI’",
     "director": "Gianni Zanasi",
     "schedule": {
       "Gio.": [],
@@ -67,16 +64,15 @@
       ]
     },
     "poster": "image12451.png",
-    "description": null,
-    "wikipedia": {
-      "title": "È andata così (film)",
-      "url": "https://it.wikipedia.org/wiki/%C3%88%20andata%20cos%C3%AC%20(film)"
+    "description": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
+    "originalTitle": "È andata così",
+    "year": 2026,
+    "tmdb": {
+      "id": 1329664,
+      "imdbID": null,
+      "rating": null
     },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 10,
-      "wikipediaFound": true
-    }
+    "wikipedia": null
   },
   {
     "id": "hexe",
@@ -107,22 +103,24 @@
       ]
     },
     "poster": "image12471.png",
-    "description": null,
+    "description": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+    "originalTitle": "Hexed",
+    "year": 2026,
+    "tmdb": {
+      "id": 1538497,
+      "imdbID": "tt38077943",
+      "rating": 6.5
+    },
     "wikipedia": {
       "title": "Hexe - Il regno delle streghe",
-      "url": "https://it.wikipedia.org/wiki/Hexe%20-%20Il%20regno%20delle%20streghe"
-    },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 0,
-      "wikipediaFound": true
+      "url": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
     }
   },
   {
     "id": "fotter",
     "url": "https://cinemabristol.it/fotter.htm",
     "title": "TI PRESENTO I FOTTER",
-    "director": "John Hamburg�",
+    "director": "John Hamburg",
     "schedule": {
       "Gio.": [
         "closed"
@@ -145,15 +143,17 @@
       ]
     },
     "poster": "image12511.png",
-    "description": null,
+    "description": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
+    "originalTitle": "Focker In-Law",
+    "year": 2026,
+    "tmdb": {
+      "id": 1400336,
+      "imdbID": "tt34966140",
+      "rating": 7.2
+    },
     "wikipedia": {
       "title": "Ti presento i Fotter",
-      "url": "https://it.wikipedia.org/wiki/Ti%20presento%20i%20Fotter"
-    },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 0,
-      "wikipediaFound": true
+      "url": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
     }
   },
   {
@@ -171,22 +171,24 @@
       ]
     },
     "poster": "image12551.png",
-    "description": null,
+    "description": "Ángela, una donna sorda, aspetta un figlio dal suo partner Héctor, che invece ha un normale udito. L'arrivo della bambina sconvolge la loro relazione, costringendo Ángela ad affrontare le sfide poste dal crescere sua figlia in un mondo che non è fatto per madri come lei.",
+    "originalTitle": "Sorda",
+    "year": 2025,
+    "tmdb": {
+      "id": 1303613,
+      "imdbID": "tt26923797",
+      "rating": 7.2
+    },
     "wikipedia": {
       "title": "Il silenzio degli altri",
-      "url": "https://it.wikipedia.org/wiki/Il%20silenzio%20degli%20altri"
-    },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 0,
-      "wikipediaFound": true
+      "url": "https://it.wikipedia.org/wiki/Il_silenzio_degli_altri"
     }
   },
   {
     "id": "succederaquestanotte",
     "url": "https://cinemabristol.it/succederaquestanotte.htm",
-    "title": "SUCCEDERA� QUESTA NOTTE",
-    "director": "Nanni Moretti�",
+    "title": "SUCCEDERA’ QUESTA NOTTE",
+    "director": "Nanni Moretti",
     "schedule": {
       "Gio.": [
         "closed"
@@ -224,22 +226,24 @@
       ]
     },
     "poster": "image12591.png",
-    "description": null,
+    "description": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
+    "originalTitle": "Succederà questa notte",
+    "year": 2026,
+    "tmdb": {
+      "id": 1499546,
+      "imdbID": "tt37341481",
+      "rating": null
+    },
     "wikipedia": {
       "title": "Succederà questa notte",
-      "url": "https://it.wikipedia.org/wiki/Succeder%C3%A0%20questa%20notte"
-    },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 0,
-      "wikipediaFound": true
+      "url": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
   },
   {
     "id": "hungergames",
     "url": "https://cinemabristol.it/hungergames.htm",
-    "title": "HUNGER GAMES - L�ALBA SULLA MIETITURA",
-    "director": "Francis Lawrence�",
+    "title": "HUNGER GAMES - L’ALBA SULLA MIETITURA",
+    "director": "Francis Lawrence",
     "schedule": {
       "Gio.": [],
       "Ven.": [
@@ -262,15 +266,17 @@
       ]
     },
     "poster": "image12611.png",
-    "description": null,
+    "description": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
+    "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+    "year": 2026,
+    "tmdb": {
+      "id": 1300968,
+      "imdbID": "tt32558705",
+      "rating": 7.7
+    },
     "wikipedia": {
       "title": "Hunger Games - L'alba sulla mietitura",
-      "url": "https://it.wikipedia.org/wiki/Hunger%20Games%20-%20L'alba%20sulla%20mietitura"
-    },
-    "omdb": null,
-    "confidence": {
-      "omdbScore": 0,
-      "wikipediaFound": true
+      "url": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
     }
   },
   {
@@ -305,20 +311,17 @@
       ]
     },
     "poster": "image7771.png",
-    "description": "An entertaining comedy in which forced cohabitations, unresolved feelings and new encounters will give life to hilarious and unpredictable situations, without moments of reflection and humanity.",
+    "description": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
+    "originalTitle": "La notte delle fragole",
+    "year": 2026,
+    "tmdb": {
+      "id": 1708090,
+      "imdbID": "tt43339389",
+      "rating": 5.5
+    },
     "wikipedia": {
       "title": "La notte delle fragole",
-      "url": "https://it.wikipedia.org/wiki/La%20notte%20delle%20fragole"
-    },
-    "omdb": {
-      "imdbID": "tt43339389",
-      "imdbRating": null,
-      "year": "2026",
-      "plot": "An entertaining comedy in which forced cohabitations, unresolved feelings and new encounters will give life to hilarious and unpredictable situations, without moments of reflection and humanity."
-    },
-    "confidence": {
-      "omdbScore": 90,
-      "wikipediaFound": true
+      "url": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
   }
 ]
