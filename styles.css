@@ -733,3 +733,16 @@ footer {
     background: rgba(255, 255, 255, 0.2);
     color: #ffffff;
 }
+
+/* TMDb attribution, required by their API terms */
+.tmdb-credit {
+    margin-top: 16px;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.tmdb-credit img {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 6px;
+}
