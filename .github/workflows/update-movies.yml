@@ -1,13 +1,21 @@
 name: Update Movies
 
 env:
-  GCP_API_KEY: ${{ secrets.GCP_API_KEY }}
+  GCP_API_KEY: ${{ secrets.GEMINI_API_KEY }}
   TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
 
 on:
+  # Times are UTC. Several runs because GitHub often starts scheduled jobs hours late;
+  # odd minutes (:17) are less congested than :00. Telegram only posts once per new week.
   schedule:
-    - cron: "0 4 * * 4"
+    - cron: "17 12,18 * * 3" # Wed 12:17, 18:17
+    - cron: "17 0,4,8 * * 4" # Thu 00:17, 04:17, 08:17
   workflow_dispatch:
+
+# Never run two updates at once (they would both try to push)
+concurrency: update-movies
 
 jobs:
   update:
@@ -46,12 +54,16 @@ jobs:
             fi
           done
 
+      - name: Post new week to Telegram
+        run: node scraper/notify.js
+        continue-on-error: true # a failed post must not block the data update; it retries next run
+
       - name: Commit and push updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add scraper/movies.json movies.enriched.json *.png *.jpg
+          git add scraper/ movies.enriched.json *.png *.jpg
 
           if git diff --cached --quiet; then
             echo "No changes to commit"

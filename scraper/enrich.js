@@ -56,10 +56,16 @@ function searchQueries(title) {
 }
 
 // ---------------------------------------------------------------------------
-// Gemini translation (only used when TMDb has no Italian plot)
+// Gemini: translation (only when TMDb has no Italian plot) and one-line plot for Telegram
 // ---------------------------------------------------------------------------
-async function translateToItalian(text) {
-  if (!text || !GEMINI_API_KEY) return null;
+const translateToItalian = (text) =>
+  text && askGemini(`Traduci in italiano naturale (adatto a un pubblico italiano che legge la programmazione di un cinema). Restituisci SOLO la traduzione, senza prefissi o spiegazioni:\n\n${text}`);
+
+const shortPlot = (text) =>
+  text && askGemini(`Riassumi questa trama in UNA sola frase di massimo 15 parole, senza spoiler e senza nomi di attori. Restituisci SOLO la frase:\n\n${text}`);
+
+async function askGemini(prompt) {
+  if (!GEMINI_API_KEY) return null;
   try {
     const { data } = await axios.post(
       `${GEMINI_BASE}?key=${GEMINI_API_KEY}`,
@@ -67,7 +73,7 @@ async function translateToItalian(text) {
         contents: [{
           role: "user",
           parts: [{
-            text: `Traduci in italiano naturale (adatto a un pubblico italiano che legge la programmazione di un cinema). Restituisci SOLO la traduzione, senza prefissi o spiegazioni:\n\n${text}`,
+            text: prompt,
           }],
         }],
         generationConfig: { temperature: 0.3, maxOutputTokens: 2000 },
@@ -76,7 +82,7 @@ async function translateToItalian(text) {
     );
     return data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || null;
   } catch (err) {
-    console.warn(`  ⚠ Gemini translation failed: ${err.message}`);
+    console.warn(`  ⚠ Gemini request failed: ${err.message}`);
     return null;
   }
 }
@@ -204,13 +210,19 @@ async function main() {
     // titleIt check: entries saved before runtime/genres existed get looked up once more
     if (old?.tmdb && old.title === movie.title && old.titleIt) {
       console.log("    └ reusing last week's info");
-      const { titleIt, description, originalTitle, year, runtime, genres, tmdb, wikipedia } = old;
-      info = { titleIt, description, originalTitle, year, runtime, genres, tmdb, wikipedia };
+      const { titleIt, description, shortPlot, originalTitle, year, runtime, genres, tmdb, wikipedia } = old;
+      info = { titleIt, description, shortPlot, originalTitle, year, runtime, genres, tmdb, wikipedia };
     } else {
       info = await enrichFromTmdb(movie).catch((err) => {
         console.warn(`    └ ⚠ TMDb lookup failed: ${err.message}`);
         return { titleIt: null, description: null, originalTitle: null, year: null, runtime: null, genres: [], tmdb: null, wikipedia: null };
       });
+    }
+
+    // One-line plot for the Telegram post; made once per film, then reused
+    if (info.description && !info.shortPlot) {
+      info.shortPlot = await shortPlot(info.description);
+      if (info.shortPlot) console.log(`    └ short plot: ${info.shortPlot}`);
     }
 
     enriched.push({

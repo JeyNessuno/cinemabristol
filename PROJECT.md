@@ -4,8 +4,8 @@ A cleaner remake of the Cinema Bristol website (Savignano sul Panaro, MO). The r
 http://www.cinemabristol.it. This one is a static site on GitHub Pages:
 https://jeynessuno.github.io/cinemabristol/
 
-Every week a GitHub Action scrapes the real site, adds film info from TMDb, and commits the
-result. The site is plain HTML/CSS/JS with no build step: the browser loads `movies.enriched.json`
+Every week a GitHub Action scrapes the real site, adds film info from TMDb, commits the
+result, and posts the new week's schedule to a Telegram channel. The site is plain HTML/CSS/JS with no build step: the browser loads `movies.enriched.json`
 and renders it.
 
 ## How the data flows
@@ -21,6 +21,7 @@ cinemabristol.it ──scraper3.js──▶ scraper/movies.json ──enrich.js�
 2. **`scraper/enrich.js`** reads `scraper/movies.json` and last week's `movies.enriched.json`.
    It looks up new films on TMDb, downloads posters, and writes `scraper/movies.enriched.json`.
 3. The workflow / local script moves that file to the repo root, where the site reads it.
+4. **`scraper/notify.js`** (workflow only) posts the week to Telegram if it's a week not posted yet.
 
 ## Files
 
@@ -32,6 +33,8 @@ cinemabristol.it ──scraper3.js──▶ scraper/movies.json ──enrich.js�
 | `movies.enriched.json` | The data the site shows. Written by the pipeline: edit by hand only to fix a bad match (see below). |
 | `scraper/scraper3.js` | Scraper for cinemabristol.it. |
 | `scraper/enrich.js` | TMDb lookup, Wikipedia link, poster download. |
+| `scraper/notify.js` | Telegram post. `--dry-run` prints the message without sending. |
+| `scraper/telegram-last-week.txt` | First date of the last week posted to Telegram (written by notify.js, committed). |
 | `scraper/movies.json` | Raw scraper output (committed, handy for debugging). |
 | `image*.png` | Posters downloaded from the cinema site, under the cinema's own file name. |
 | `logo.jpg`, favicons, `site.webmanifest` | Branding. `logo.jpg` is also the link-preview image (`og:image`). |
@@ -40,15 +43,18 @@ cinemabristol.it ──scraper3.js──▶ scraper/movies.json ──enrich.js�
 
 ## The weekly job
 
-`.github/workflows/update-movies.yml` runs **every Thursday at 04:00 UTC** (Italian films come out
-on Thursday) and can also be started by hand:
+`.github/workflows/update-movies.yml` runs **Wednesday 12:17 and 18:17, Thursday 00:17, 04:17 and
+08:17 UTC**. The cinema publishes the new week by Thursday 04:00, but GitHub often starts scheduled
+jobs hours late (the 04:00 run used to start as late as 13:00), so there are several runs. Each
+run is under a minute, and Actions are free for public repos. It can also be started by hand:
 
 ```bash
 gh workflow run update-movies.yml
 ```
 
 The steps are: npm install → scrape → enrich → move the output to the root → delete old posters →
-commit "update movies data" and push (only if something changed).
+post to Telegram → commit "update movies data" and push (only if something changed).
+`concurrency` stops two runs overlapping.
 
 **Poster cleanup:** deletes `image*.png` / `image*.jpg` that are not used in `movies.enriched.json`
 and were last committed more than 60 days ago. It needs `fetch-depth: 0` (full git history) to
@@ -59,9 +65,11 @@ know those dates.
 | Name | Used for | Where |
 |---|---|---|
 | `TMDB_API_KEY` | TMDb lookups. **Required**: enrich.js stops if it is missing. Either the v3 "API key" or the v4 "read access token" works. | GitHub secret + `.env` |
-| `GCP_API_KEY` | Gemini translation, used only when TMDb has no Italian plot. Optional. | GitHub secret + `.env` |
+| `GCP_API_KEY` | Gemini: one-line plot for Telegram, and translation when TMDb has no Italian plot. Optional. The GitHub secret is named **`GEMINI_API_KEY`** and the workflow maps it to `GCP_API_KEY`. | GitHub secret + `.env` |
+| `TELEGRAM_BOT_TOKEN` | Bot token from @BotFather. | GitHub secret only |
+| `TELEGRAM_CHAT_ID` | The channel, e.g. `@channelname`. The bot must be an admin of it. | GitHub secret only |
 
-`.env` is gitignored. Set a GitHub secret with `gh secret set NAME` (it prompts for the value).
+Telegram is deliberately not in `.env`, so local runs never post. `.env` is gitignored. Set a GitHub secret with `gh secret set NAME` (it prompts for the value).
 
 ### Running locally
 
@@ -108,7 +116,8 @@ Then open http://localhost:8123.
   director's surname appears in the cinema's director string wins**. With no director match the
   film is left without info, which beats showing the wrong film.
 - **Saved fields:** `titleIt`, `description` (Italian plot; if missing, the English plot is
-  translated with Gemini), `originalTitle`, `year`, `runtime` (minutes), `genres`,
+  translated with Gemini), `shortPlot` (one sentence, max ~15 words, written by Gemini once per
+  film and reused), `originalTitle`, `year`, `runtime` (minutes), `genres`,
   `tmdb: { id, imdbID, rating }`. The rating is `null` with fewer than 20 votes.
 - **Wikipedia:** taken from TMDb's Wikidata ID → Italian Wikipedia sitelink. It's exact, not a
   search.
@@ -122,6 +131,20 @@ Then open http://localhost:8123.
 Edit that film's entry in `movies.enriched.json` (e.g. set `titleIt`, `description`,
 `tmdb.id`) and commit. Because of the reuse rule, the fix stays until the film leaves the
 schedule. A `tmdb` object and a `titleIt` must be present, or the film is looked up again.
+
+## Telegram (`notify.js`)
+
+- Posts one message per week: header with the date range, then per film the title, running
+  time, genre, rating, the one-line plot in italics, and the days with times (empty days left
+  out), ending with a link to the site.
+- **Once per week:** the week is identified by its first date. If it equals
+  `scraper/telegram-last-week.txt`, nothing is sent. To post the current week again, delete that
+  file, commit, and start the workflow by hand.
+- **Quiet hours:** outside 8:00–22:00 Italian time the post is sent silently (no notification
+  sound).
+- If the post fails, the step fails but the data still gets committed. The state file isn't
+  updated, so the next run tries again.
+- If there are no films (site broken), nothing is posted.
 
 ## Front end (`index.html`)
 
