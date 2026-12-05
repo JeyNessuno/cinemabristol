@@ -1,6 +1,6 @@
 import axios from "axios";
 import { readFile, writeFile, access } from "fs/promises";
-import sharp from "sharp";
+import { createWriteStream } from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 
@@ -156,20 +156,24 @@ async function enrichFromTmdb(movie) {
 }
 
 // ---------------------------------------------------------------------------
-// Poster: download once, saved as JPG (the cinema's PNGs are ~5x larger) under the original name
+// Poster: download once, keep the cinema's original filename
 // ---------------------------------------------------------------------------
 async function downloadPoster(posterUrl) {
   if (!posterUrl) return posterUrl;
-  const name = path.parse(new URL(posterUrl).pathname).name + ".jpg";
+  const name = path.basename(new URL(posterUrl).pathname);
   const localPath = path.join(PROJECT_ROOT, name);
 
   if (await access(localPath).then(() => true, () => false)) return name;
 
   try {
     console.log(`  📥 Downloading poster: ${name}`);
-    const { data } = await axios.get(posterUrl, { responseType: "arraybuffer", timeout: 15000 });
-    // White background: the schedule table in these images is transparent with black text
-    await sharp(data).flatten({ background: "#fff" }).jpeg({ quality: 85, mozjpeg: true }).toFile(localPath);
+    const response = await axios({ method: "GET", url: posterUrl, responseType: "stream", timeout: 15000 });
+    await new Promise((resolve, reject) => {
+      const writer = createWriteStream(localPath);
+      response.data.pipe(writer);
+      writer.on("finish", resolve);
+      writer.on("error", reject);
+    });
     return name;
   } catch (err) {
     console.warn(`  ⚠ Failed to download poster ${name}: ${err.message}`);

@@ -13,7 +13,7 @@ and renders it.
 ```
 cinemabristol.it ──scraper3.js──▶ scraper/movies.json ──enrich.js──▶ movies.enriched.json ──▶ index.html
                                    (title, director,        (+ TMDb info, local          (rendered in
-                                    times, dates, poster)    JPG poster)                   the browser)
+                                    times, dates, poster)    local poster)                 the browser)
 ```
 
 1. **`scraper/scraper3.js`** reads `inproiezione.htm` (the list of films showing) and then each
@@ -33,7 +33,7 @@ cinemabristol.it ──scraper3.js──▶ scraper/movies.json ──enrich.js�
 | `scraper/scraper3.js` | Scraper for cinemabristol.it. |
 | `scraper/enrich.js` | TMDb lookup, Wikipedia link, poster download. |
 | `scraper/movies.json` | Raw scraper output (committed, handy for debugging). |
-| `image*.jpg` | Posters downloaded from the cinema site (older ones may be `.png`). Named after the cinema's file. |
+| `image*.png` | Posters downloaded from the cinema site, under the cinema's own file name. |
 | `logo.jpg`, favicons, `site.webmanifest` | Branding. `logo.jpg` is also the link-preview image (`og:image`). |
 | `.github/workflows/update-movies.yml` | The weekly job. |
 | `run_local_update.sh` | Runs the same pipeline locally (loads `.env`). |
@@ -112,9 +112,10 @@ Then open http://localhost:8123.
   `tmdb: { id, imdbID, rating }`. The rating is `null` with fewer than 20 votes.
 - **Wikipedia:** taken from TMDb's Wikidata ID → Italian Wikipedia sitelink. It's exact, not a
   search.
-- **Posters:** downloaded once from the cinema, converted to JPG (quality 85) with `sharp`, saved
-  in the repo root as `imageNNNN.jpg`. Skipped if the file already exists. The cinema's poster
-  image also contains its own schedule table, which is useful to check the scraped times by eye.
+- **Posters:** downloaded once from the cinema and saved as-is in the repo root (`imageNNNN.png`).
+  Skipped if the file already exists. They stay PNG on purpose: the schedule table inside them
+  has a transparent background, and converting to JPG would need a solid colour behind it. That
+  table is a handy way to check the scraped times by eye (dark on dark: long-press the image).
 
 ### Fixing a wrong or missing match by hand
 
@@ -140,5 +141,5 @@ schedule. A `tmdb` object and a `titleIt` must be present, or the film is looked
 - If the cinema changes its page layout, films may scrape with empty schedules and nothing
   flags it. The site only shows the error message when no films are found at all.
 - Header/footer markup is duplicated in the three HTML files: change all three.
-- Posters deleted by the cleanup still live in git history (the repo grows slowly, ~50 KB per
-  poster now).
+- Posters deleted by the cleanup still live in git history (the repo grows by ~470 KB per poster,
+  roughly 50–100 MB a year).
