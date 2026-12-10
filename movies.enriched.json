@@ -1,51 +1,281 @@
 [
   {
-    "id": "sedomaninontorno",
-    "url": "https://cinemabristol.it/sedomaninontorno.htm",
-    "title": "SE DOMANI NON TORNO",
-    "director": "Paola Randi",
+    "id": "rocky",
+    "url": "https://cinemabristol.it/rocky.htm",
+    "title": "ROCKY - 50° ANNIVERSARIO",
+    "director": "John G. Avildsen",
     "schedule": {
-      "Gio.": [],
-      "Ven.": [],
-      "Sab.": [],
+      "Gio.": [
+        "18,40"
+      ],
       "Dom": [
-        "18,40"
+        "21,00"
       ],
-      "Lun.": [],
-      "Mar.": [
-        "18,40"
-      ],
-      "Mer.": [
-        "closed"
+      "Lun.": [
+        "21,00"
       ]
     },
     "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
+      "Gio.": 10,
+      "Dom": 13,
+      "Lun.": 14
     },
-    "poster": "image10261.png",
-    "titleIt": "Se domani non torno",
-    "description": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
-    "shortPlot": "Un padre trasforma il lutto per la figlia uccisa in un appello contro la violenza.",
-    "originalTitle": "Se domani non torno",
-    "year": 2026,
-    "runtime": 106,
+    "poster": "image6851.png",
+    "titleIt": "Rocky",
+    "description": "Rocky Balboa vivacchia a Filadelfia, riscuotendo i crediti di un usuraio italo-americano e vincendo qualche piccolo incontro come pugile dilettante. Con l'aiuto di un saggio allenatore, Rocky accetta per amore di Adriana e, per una borsa di 150mila dollari, la sfida del campione dei pesi massimi Apollo Creed, proponendosi di arrivare alla 15a ripresa.",
+    "originalTitle": "Rocky",
+    "year": 1976,
+    "runtime": 120,
     "genres": [
       "Dramma"
     ],
     "tmdb": {
-      "id": 1583853,
-      "imdbID": "tt38984314",
-      "rating": 7.5
+      "id": 1366,
+      "imdbID": "tt0075148",
+      "rating": 7.8
     },
     "wikipedia": {
-      "title": "Se domani non torno",
-      "url": "https://it.wikipedia.org/wiki/Se_domani_non_torno"
+      "title": "Rocky",
+      "url": "https://it.wikipedia.org/wiki/Rocky"
+    },
+    "shortPlot": "Un modesto pugile di Filadelfia riceve la storica e insperata opportunità di sfidare il campione mondiale."
+  },
+  {
+    "id": "dune",
+    "url": "https://cinemabristol.it/dune.htm",
+    "title": "DUNE - PARTE TRE",
+    "director": "Denis Villeneuve",
+    "schedule": {
+      "Mar.": [
+        "21,00"
+      ],
+      "Mer.": [
+        "18,15",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Mar.": 15,
+      "Mer.": 16
+    },
+    "poster": "image11951.png",
+    "titleIt": "Dune - Parte tre",
+    "description": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+    "originalTitle": "Dune: Part Three",
+    "year": 2026,
+    "runtime": 150,
+    "genres": [
+      "Fantascienza",
+      "Avventura"
+    ],
+    "tmdb": {
+      "id": 1170608,
+      "imdbID": "tt31378509",
+      "rating": null
+    },
+    "wikipedia": {
+      "title": "Dune - Parte tre",
+      "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    "shortPlot": "Il neo-Imperatore Paul Atreides difende il suo trono da pericolose e spietate congiure galattiche."
+  },
+  {
+    "id": "shrek",
+    "url": "https://cinemabristol.it/shrek.htm",
+    "title": "SHREK - 25° ANNIVERSARIO",
+    "director": "Andrew Adamson e Vicky Jenson",
+    "schedule": {
+      "Sab.": [
+        "18,40"
+      ],
+      "Dom": [
+        "18,40"
+      ]
+    },
+    "dates": {
+      "Sab.": 12,
+      "Dom": 13
+    },
+    "poster": "image5371.png",
+    "titleIt": "Shrek",
+    "description": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
+    "originalTitle": "Shrek",
+    "year": 2001,
+    "runtime": 89,
+    "genres": [
+      "Animazione",
+      "Commedia",
+      "Fantasy",
+      "Avventura",
+      "Famiglia"
+    ],
+    "tmdb": {
+      "id": 808,
+      "imdbID": "tt0126029",
+      "rating": 7.8
+    },
+    "wikipedia": {
+      "title": "Shrek (film)",
+      "url": "https://it.wikipedia.org/wiki/Shrek_(film)"
+    },
+    "shortPlot": "Un orco e un asinello partono per liberare una principessa e riconquistare la palude."
+  },
+  {
+    "id": "iswear",
+    "url": "https://cinemabristol.it/iswear.htm",
+    "title": "I SWEAR: E’ PIU’ FORTE DI ME",
+    "director": "Kirk Jones",
+    "schedule": {
+      "Gio.": [
+        "21,00"
+      ],
+      "Ven.": [
+        "18,40",
+        "21,00"
+      ],
+      "Sab.": [
+        "18,40",
+        "21,00"
+      ],
+      "Dom": [
+        "18,40",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,40"
+      ],
+      "Mer.": [
+        "18,40"
+      ]
+    },
+    "dates": {
+      "Gio.": 10,
+      "Ven.": 11,
+      "Sab.": 12,
+      "Dom": 13,
+      "Lun.": 14,
+      "Mar.": 15,
+      "Mer.": 16
+    },
+    "poster": "image4571.png",
+    "titleIt": "I Swear - È più forte di me",
+    "description": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
+    "originalTitle": "I Swear",
+    "year": 2025,
+    "runtime": 121,
+    "genres": [
+      "Dramma",
+      "Storia"
+    ],
+    "tmdb": {
+      "id": 1317149,
+      "imdbID": "tt31514146",
+      "rating": 8.3
+    },
+    "wikipedia": {
+      "title": "I Swear - È più forte di me",
+      "url": "https://it.wikipedia.org/wiki/I_Swear_-_%C3%88_pi%C3%B9_forte_di_me"
+    },
+    "shortPlot": "Un ragazzo con la sindrome di Tourette affronta le difficoltà della crescita trovando il suo scopo."
+  },
+  {
+    "id": "avengers",
+    "url": "https://cinemabristol.it/avengers.htm",
+    "title": "AVENGERS - DOOMSDAY",
+    "director": "Anthony e Joe Russo",
+    "schedule": {
+      "Mer.": [
+        "18,15",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Mer.": 16
+    },
+    "poster": "image8451.png",
+    "titleIt": "Avengers: Doomsday",
+    "description": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+    "originalTitle": "Avengers: Doomsday",
+    "year": 2026,
+    "runtime": 151,
+    "genres": [
+      "Fantascienza",
+      "Azione",
+      "Avventura"
+    ],
+    "tmdb": {
+      "id": 1003596,
+      "imdbID": "tt21357150",
+      "rating": null
+    },
+    "wikipedia": {
+      "title": "Avengers: Doomsday",
+      "url": "https://it.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    "shortPlot": "Eroi di universi differenti affrontano una minaccia mortale che ridefinirà il futuro cosmico."
+  },
+  {
+    "id": "succederaquestanotte",
+    "url": "https://cinemabristol.it/succederaquestanotte.htm",
+    "title": "SUCCEDERA’ QUESTA NOTTE",
+    "director": "Nanni Moretti",
+    "schedule": {
+      "Gio.": [
+        "40,21"
+      ],
+      "Ven.": [
+        "21,00"
+      ],
+      "Sab.": [
+        "16,30",
+        "18,40",
+        "21,00"
+      ],
+      "Dom": [
+        "16,30",
+        "18,40",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,40"
+      ],
+      "Mer.": []
+    },
+    "dates": {
+      "Gio.": 10,
+      "Ven.": 11,
+      "Sab.": 12,
+      "Dom": 13,
+      "Lun.": 14,
+      "Mar.": 15,
+      "Mer.": 16
+    },
+    "poster": "image10481.png",
+    "titleIt": "Succederà questa notte",
+    "description": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
+    "shortPlot": "Due anime gemelle si incontrano ripetutamente nel corso degli anni ma sempre nel momento sbagliato.",
+    "originalTitle": "Succederà questa notte",
+    "year": 2026,
+    "runtime": 103,
+    "genres": [
+      "Dramma",
+      "Romance",
+      "Commedia"
+    ],
+    "tmdb": {
+      "id": 1499546,
+      "imdbID": "tt37341481",
+      "rating": null
+    },
+    "wikipedia": {
+      "title": "Succederà questa notte",
+      "url": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
     }
   },
   {
@@ -56,38 +286,28 @@
     "schedule": {
       "Gio.": [],
       "Ven.": [
-        "21,15"
+        "21,00"
       ],
       "Sab.": [
-        "16,15",
-        "21,15"
+        "16,30"
       ],
-      "Dom": [
-        "14,30",
-        "18,40"
-      ],
-      "Lun.": [
-        "16,15",
-        "21,15"
-      ],
+      "Dom": [],
+      "Lun.": [],
       "Mar.": [
-        "14,30",
         "18,40"
       ],
-      "Mer.": [
-        "closed"
-      ]
+      "Mer.": []
     },
     "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
+      "Gio.": 10,
+      "Ven.": 11,
+      "Sab.": 12,
+      "Dom": 13,
+      "Lun.": 14,
+      "Mar.": 15,
+      "Mer.": 16
     },
-    "poster": "image12451.png",
+    "poster": "image11471.png",
     "titleIt": "È andata così",
     "description": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
     "shortPlot": "Madre single in crisi chiede aiuto ai suoi tre ex per superare le difficoltà.",
@@ -110,38 +330,30 @@
     "title": "HEXE - IL REGNO DELLE STREGHE",
     "director": "Jason Hand",
     "schedule": {
-      "Gio.": [
-        "closed"
+      "Gio.": [],
+      "Ven.": [
+        "18,40"
       ],
-      "Ven.": [],
       "Sab.": [
-        "14,30",
         "16,30"
       ],
       "Dom": [
         "16,30"
       ],
-      "Lun.": [
-        "14,30",
-        "16,30"
-      ],
-      "Mar.": [
-        "16,30"
-      ],
-      "Mer.": [
-        "closed"
-      ]
+      "Lun.": [],
+      "Mar.": [],
+      "Mer.": []
     },
     "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
+      "Gio.": 10,
+      "Ven.": 11,
+      "Sab.": 12,
+      "Dom": 13,
+      "Lun.": 14,
+      "Mar.": 15,
+      "Mer.": 16
     },
-    "poster": "image12471.png",
+    "poster": "image12651.png",
     "titleIt": "Hexe - Il regno delle streghe",
     "description": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "shortPlot": "Una ribelle adolescente scopre poteri magici e indaga sui segreti di un regno nascosto.",
@@ -166,270 +378,35 @@
     }
   },
   {
-    "id": "fotter",
-    "url": "https://cinemabristol.it/fotter.htm",
-    "title": "TI PRESENTO I FOTTER",
-    "director": "John Hamburg",
-    "schedule": {
-      "Gio.": [
-        "closed"
-      ],
-      "Ven.": [],
-      "Sab.": [
-        "18,40"
-      ],
-      "Dom": [
-        "14,30"
-      ],
-      "Lun.": [
-        "18,40"
-      ],
-      "Mar.": [
-        "14,30"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
-    },
-    "poster": "image12511.png",
-    "titleIt": "Ti presento i Fotter",
-    "description": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
-    "shortPlot": "Un giovane affronta il caos familiare quando decide di sposare una donna inaspettata.",
-    "originalTitle": "Focker In-Law",
-    "year": 2026,
-    "runtime": 105,
-    "genres": [
-      "Commedia",
-      "Romance"
-    ],
-    "tmdb": {
-      "id": 1400336,
-      "imdbID": "tt34966140",
-      "rating": 7.2
-    },
-    "wikipedia": {
-      "title": "Ti presento i Fotter",
-      "url": "https://it.wikipedia.org/wiki/Ti_presento_i_Fotter"
-    }
-  },
-  {
-    "id": "silenzioaltri",
-    "url": "https://cinemabristol.it/silenzioaltri.htm",
-    "title": "IL SILENZIO DEGLI ALTRI",
-    "director": "Eva Libertad",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [
-        "18,30"
-      ],
-      "Mar.": [
-        "21,00"
-      ]
-    },
-    "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Mar.": 8
-    },
-    "poster": "image12551.png",
-    "titleIt": "Il silenzio degli altri",
-    "description": "Ángela, una donna sorda, aspetta un figlio dal suo partner Héctor, che invece ha un normale udito. L'arrivo della bambina sconvolge la loro relazione, costringendo Ángela ad affrontare le sfide poste dal crescere sua figlia in un mondo che non è fatto per madri come lei.",
-    "shortPlot": "Una madre sorda affronta le sfide della genitorialità in un mondo udente.",
-    "originalTitle": "Sorda",
-    "year": 2025,
-    "runtime": 100,
-    "genres": [
-      "Dramma"
-    ],
-    "tmdb": {
-      "id": 1303613,
-      "imdbID": "tt26923797",
-      "rating": 7.2
-    },
-    "wikipedia": {
-      "title": "Il silenzio degli altri",
-      "url": "https://it.wikipedia.org/wiki/Il_silenzio_degli_altri"
-    }
-  },
-  {
-    "id": "succederaquestanotte",
-    "url": "https://cinemabristol.it/succederaquestanotte.htm",
-    "title": "SUCCEDERA’ QUESTA NOTTE",
-    "director": "Nanni Moretti",
-    "schedule": {
-      "Gio.": [
-        "closed"
-      ],
-      "Ven.": [
-        "18,40",
-        "21,15"
-      ],
-      "Sab.": [
-        "14,30",
-        "16,30",
-        "18,40",
-        "21,15"
-      ],
-      "Dom": [
-        "14,30",
-        "16,30",
-        "18,40",
-        "21,15"
-      ],
-      "Lun.": [
-        "14,30",
-        "16,30",
-        "18,40",
-        "21,15"
-      ],
-      "Mar.": [
-        "14,30",
-        "16,30",
-        "18,40",
-        "21,15"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
-    },
-    "poster": "image12591.png",
-    "titleIt": "Succederà questa notte",
-    "description": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
-    "shortPlot": "Due anime gemelle si incontrano ripetutamente nel corso degli anni ma sempre nel momento sbagliato.",
-    "originalTitle": "Succederà questa notte",
-    "year": 2026,
-    "runtime": 103,
-    "genres": [
-      "Dramma",
-      "Romance",
-      "Commedia"
-    ],
-    "tmdb": {
-      "id": 1499546,
-      "imdbID": "tt37341481",
-      "rating": null
-    },
-    "wikipedia": {
-      "title": "Succederà questa notte",
-      "url": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
-    }
-  },
-  {
-    "id": "hungergames",
-    "url": "https://cinemabristol.it/hungergames.htm",
-    "title": "HUNGER GAMES - L’ALBA SULLA MIETITURA",
-    "director": "Francis Lawrence",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [
-        "21,00"
-      ],
-      "Sab.": [
-        "21,00"
-      ],
-      "Dom": [
-        "21,00"
-      ],
-      "Lun.": [
-        "21,00"
-      ],
-      "Mar.": [
-        "21,00"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
-    },
-    "poster": "image12611.png",
-    "titleIt": "Hunger Games - L'alba sulla mietitura",
-    "description": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
-    "shortPlot": "Un giovane combatte per sopravvivere nella spietata arena della cinquantesima edizione dei giochi.",
-    "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-    "year": 2026,
-    "runtime": 159,
-    "genres": [
-      "Fantascienza",
-      "Azione",
-      "Avventura"
-    ],
-    "tmdb": {
-      "id": 1300968,
-      "imdbID": "tt32558705",
-      "rating": 7.7
-    },
-    "wikipedia": {
-      "title": "Hunger Games - L'alba sulla mietitura",
-      "url": "https://it.wikipedia.org/wiki/Hunger_Games_-_L%27alba_sulla_mietitura"
-    }
-  },
-  {
     "id": "nottefragole",
     "url": "https://cinemabristol.it/nottefragole.htm",
     "title": "LA NOTTE DELLE FRAGOLE",
     "director": "Alessandro Genovesi",
     "schedule": {
       "Gio.": [
-        "closed"
-      ],
-      "Ven.": [
         "18,40"
       ],
+      "Ven.": [],
       "Sab.": [
-        "14,30",
-        "18,40"
+        "21,00"
       ],
       "Dom": [
-        "16,40",
-        "21,15"
+        "16,30"
       ],
-      "Lun.": [
-        "14,30",
-        "18,40"
-      ],
-      "Mar.": [
-        "16,40"
-      ],
-      "Mer.": [
-        "closed"
-      ]
+      "Lun.": [],
+      "Mar.": [],
+      "Mer.": []
     },
     "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
+      "Gio.": 10,
+      "Ven.": 11,
+      "Sab.": 12,
+      "Dom": 13,
+      "Lun.": 14,
+      "Mar.": 15,
+      "Mer.": 16
     },
-    "poster": "image7771.png",
+    "poster": "image12671.png",
     "titleIt": "La notte delle fragole",
     "description": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
     "shortPlot": "L'arrivo inatteso di un ex marito stravolge la vita di una famiglia apparentemente perfetta.",
@@ -448,5 +425,47 @@
       "title": "La notte delle fragole",
       "url": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
     }
+  },
+  {
+    "id": "serpenti",
+    "url": "https://cinemabristol.it/serpenti.htm",
+    "title": "SERPENTI",
+    "director": "Roberto De Paolis",
+    "schedule": {
+      "Gio.": [
+        "21,00"
+      ],
+      "Ven.": [
+        "18,30"
+      ],
+      "Mar.": [
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Gio.": 10,
+      "Ven.": 11,
+      "Mar.": 15
+    },
+    "poster": "image12691.png",
+    "titleIt": "Serpenti",
+    "description": "Paolo Marra ha ucciso sua moglie, senza un perché. Divorato dal senso di colpa, decide di costituirsi: vuole pagare, scontare la pena, ridare dignità alla donna che ha ucciso e a sé stesso. Tra poliziotti distratti, avvocati zelanti, cartomanti e complicati cavilli burocratici, nessuno lo prende sul serio. L'uomo si scopre vittima di un paradosso kafkiano: per quanto lo desideri, non riesce a farsi arrestare. Il perfetto capro espiatorio di una società grottesca che ignora chi vuole redimersi.",
+    "originalTitle": "Serpenti",
+    "year": 2026,
+    "runtime": 93,
+    "genres": [
+      "Dramma",
+      "Commedia"
+    ],
+    "tmdb": {
+      "id": 1645164,
+      "imdbID": "tt38574284",
+      "rating": 6.7
+    },
+    "wikipedia": {
+      "title": "Serpenti (film)",
+      "url": "https://it.wikipedia.org/wiki/Serpenti_(film)"
+    },
+    "shortPlot": "Un assassino pentito cerca invano di farsi arrestare in una società burocratica e grottesca."
   }
 ]

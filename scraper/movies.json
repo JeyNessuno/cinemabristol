@@ -1,34 +1,164 @@
 [
   {
-    "id": "sedomaninontorno",
-    "url": "https://cinemabristol.it/sedomaninontorno.htm",
-    "title": "SE DOMANI NON TORNO",
-    "director": "Paola Randi",
+    "id": "rocky",
+    "url": "https://cinemabristol.it/rocky.htm",
+    "title": "ROCKY - 50° ANNIVERSARIO",
+    "director": "John G. Avildsen",
     "schedule": {
-      "Gio.": [],
-      "Ven.": [],
-      "Sab.": [],
-      "Dom": [
+      "Gio.": [
         "18,40"
       ],
-      "Lun.": [],
+      "Dom": [
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Gio.": 10,
+      "Dom": 13,
+      "Lun.": 14
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image6851.png"
+  },
+  {
+    "id": "dune",
+    "url": "https://cinemabristol.it/dune.htm",
+    "title": "DUNE - PARTE TRE",
+    "director": "Denis Villeneuve",
+    "schedule": {
+      "Mar.": [
+        "21,00"
+      ],
+      "Mer.": [
+        "18,15",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Mar.": 15,
+      "Mer.": 16
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image11951.png"
+  },
+  {
+    "id": "shrek",
+    "url": "https://cinemabristol.it/shrek.htm",
+    "title": "SHREK - 25° ANNIVERSARIO",
+    "director": "Andrew Adamson e Vicky Jenson",
+    "schedule": {
+      "Sab.": [
+        "18,40"
+      ],
+      "Dom": [
+        "18,40"
+      ]
+    },
+    "dates": {
+      "Sab.": 12,
+      "Dom": 13
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image5371.png"
+  },
+  {
+    "id": "iswear",
+    "url": "https://cinemabristol.it/iswear.htm",
+    "title": "I SWEAR: E’ PIU’ FORTE DI ME",
+    "director": "Kirk Jones",
+    "schedule": {
+      "Gio.": [
+        "21,00"
+      ],
+      "Ven.": [
+        "18,40",
+        "21,00"
+      ],
+      "Sab.": [
+        "18,40",
+        "21,00"
+      ],
+      "Dom": [
+        "18,40",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
       "Mar.": [
         "18,40"
       ],
       "Mer.": [
-        "closed"
+        "18,40"
       ]
     },
     "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
+      "Gio.": 10,
+      "Ven.": 11,
+      "Sab.": 12,
+      "Dom": 13,
+      "Lun.": 14,
+      "Mar.": 15,
+      "Mer.": 16
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image10261.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image4571.png"
+  },
+  {
+    "id": "avengers",
+    "url": "https://cinemabristol.it/avengers.htm",
+    "title": "AVENGERS - DOOMSDAY",
+    "director": "Anthony e Joe Russo",
+    "schedule": {
+      "Mer.": [
+        "18,15",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Mer.": 16
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image8451.png"
+  },
+  {
+    "id": "succederaquestanotte",
+    "url": "https://cinemabristol.it/succederaquestanotte.htm",
+    "title": "SUCCEDERA’ QUESTA NOTTE",
+    "director": "Nanni Moretti",
+    "schedule": {
+      "Gio.": [
+        "40,21"
+      ],
+      "Ven.": [
+        "21,00"
+      ],
+      "Sab.": [
+        "16,30",
+        "18,40",
+        "21,00"
+      ],
+      "Dom": [
+        "16,30",
+        "18,40",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,40"
+      ],
+      "Mer.": []
+    },
+    "dates": {
+      "Gio.": 10,
+      "Ven.": 11,
+      "Sab.": 12,
+      "Dom": 13,
+      "Lun.": 14,
+      "Mar.": 15,
+      "Mer.": 16
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image10481.png"
   },
   {
     "id": "andatacosi",
@@ -38,38 +168,28 @@
     "schedule": {
       "Gio.": [],
       "Ven.": [
-        "21,15"
+        "21,00"
       ],
       "Sab.": [
-        "16,15",
-        "21,15"
+        "16,30"
       ],
-      "Dom": [
-        "14,30",
-        "18,40"
-      ],
-      "Lun.": [
-        "16,15",
-        "21,15"
-      ],
+      "Dom": [],
+      "Lun.": [],
       "Mar.": [
-        "14,30",
         "18,40"
       ],
-      "Mer.": [
-        "closed"
-      ]
+      "Mer.": []
     },
     "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
+      "Gio.": 10,
+      "Ven.": 11,
+      "Sab.": 12,
+      "Dom": 13,
+      "Lun.": 14,
+      "Mar.": 15,
+      "Mer.": 16
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image12451.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image11471.png"
   },
   {
     "id": "hexe",
@@ -77,185 +197,30 @@
     "title": "HEXE - IL REGNO DELLE STREGHE",
     "director": "Jason Hand",
     "schedule": {
-      "Gio.": [
-        "closed"
-      ],
-      "Ven.": [],
-      "Sab.": [
-        "14,30",
-        "16,30"
-      ],
-      "Dom": [
-        "16,30"
-      ],
-      "Lun.": [
-        "14,30",
-        "16,30"
-      ],
-      "Mar.": [
-        "16,30"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image12471.png"
-  },
-  {
-    "id": "fotter",
-    "url": "https://cinemabristol.it/fotter.htm",
-    "title": "TI PRESENTO I FOTTER",
-    "director": "John Hamburg",
-    "schedule": {
-      "Gio.": [
-        "closed"
-      ],
-      "Ven.": [],
-      "Sab.": [
-        "18,40"
-      ],
-      "Dom": [
-        "14,30"
-      ],
-      "Lun.": [
-        "18,40"
-      ],
-      "Mar.": [
-        "14,30"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image12511.png"
-  },
-  {
-    "id": "silenzioaltri",
-    "url": "https://cinemabristol.it/silenzioaltri.htm",
-    "title": "IL SILENZIO DEGLI ALTRI",
-    "director": "Eva Libertad",
-    "schedule": {
       "Gio.": [],
       "Ven.": [
-        "18,30"
-      ],
-      "Mar.": [
-        "21,00"
-      ]
-    },
-    "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Mar.": 8
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image12551.png"
-  },
-  {
-    "id": "succederaquestanotte",
-    "url": "https://cinemabristol.it/succederaquestanotte.htm",
-    "title": "SUCCEDERA’ QUESTA NOTTE",
-    "director": "Nanni Moretti",
-    "schedule": {
-      "Gio.": [
-        "closed"
-      ],
-      "Ven.": [
-        "18,40",
-        "21,15"
+        "18,40"
       ],
       "Sab.": [
-        "14,30",
-        "16,30",
-        "18,40",
-        "21,15"
+        "16,30"
       ],
       "Dom": [
-        "14,30",
-        "16,30",
-        "18,40",
-        "21,15"
+        "16,30"
       ],
-      "Lun.": [
-        "14,30",
-        "16,30",
-        "18,40",
-        "21,15"
-      ],
-      "Mar.": [
-        "14,30",
-        "16,30",
-        "18,40",
-        "21,15"
-      ],
-      "Mer.": [
-        "closed"
-      ]
+      "Lun.": [],
+      "Mar.": [],
+      "Mer.": []
     },
     "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
+      "Gio.": 10,
+      "Ven.": 11,
+      "Sab.": 12,
+      "Dom": 13,
+      "Lun.": 14,
+      "Mar.": 15,
+      "Mer.": 16
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image12591.png"
-  },
-  {
-    "id": "hungergames",
-    "url": "https://cinemabristol.it/hungergames.htm",
-    "title": "HUNGER GAMES - L’ALBA SULLA MIETITURA",
-    "director": "Francis Lawrence",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [
-        "21,00"
-      ],
-      "Sab.": [
-        "21,00"
-      ],
-      "Dom": [
-        "21,00"
-      ],
-      "Lun.": [
-        "21,00"
-      ],
-      "Mar.": [
-        "21,00"
-      ],
-      "Mer.": [
-        "closed"
-      ]
-    },
-    "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image12611.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12651.png"
   },
   {
     "id": "nottefragole",
@@ -264,39 +229,51 @@
     "director": "Alessandro Genovesi",
     "schedule": {
       "Gio.": [
-        "closed"
-      ],
-      "Ven.": [
         "18,40"
       ],
+      "Ven.": [],
       "Sab.": [
-        "14,30",
-        "18,40"
+        "21,00"
       ],
       "Dom": [
-        "16,40",
-        "21,15"
+        "16,30"
       ],
-      "Lun.": [
-        "14,30",
-        "18,40"
+      "Lun.": [],
+      "Mar.": [],
+      "Mer.": []
+    },
+    "dates": {
+      "Gio.": 10,
+      "Ven.": 11,
+      "Sab.": 12,
+      "Dom": 13,
+      "Lun.": 14,
+      "Mar.": 15,
+      "Mer.": 16
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12671.png"
+  },
+  {
+    "id": "serpenti",
+    "url": "https://cinemabristol.it/serpenti.htm",
+    "title": "SERPENTI",
+    "director": "Roberto De Paolis",
+    "schedule": {
+      "Gio.": [
+        "21,00"
+      ],
+      "Ven.": [
+        "18,30"
       ],
       "Mar.": [
-        "16,40"
-      ],
-      "Mer.": [
-        "closed"
+        "21,00"
       ]
     },
     "dates": {
-      "Gio.": 3,
-      "Ven.": 4,
-      "Sab.": 5,
-      "Dom": 6,
-      "Lun.": 7,
-      "Mar.": 8,
-      "Mer.": 9
+      "Gio.": 10,
+      "Ven.": 11,
+      "Mar.": 15
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image7771.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12691.png"
   }
 ]
