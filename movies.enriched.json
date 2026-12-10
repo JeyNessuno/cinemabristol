@@ -23,6 +23,7 @@
     "poster": "image6851.png",
     "titleIt": "Rocky",
     "description": "Rocky Balboa vivacchia a Filadelfia, riscuotendo i crediti di un usuraio italo-americano e vincendo qualche piccolo incontro come pugile dilettante. Con l'aiuto di un saggio allenatore, Rocky accetta per amore di Adriana e, per una borsa di 150mila dollari, la sfida del campione dei pesi massimi Apollo Creed, proponendosi di arrivare alla 15a ripresa.",
+    "shortPlot": "Un modesto pugile di Filadelfia riceve la storica e insperata opportunità di sfidare il campione mondiale.",
     "originalTitle": "Rocky",
     "year": 1976,
     "runtime": 120,
@@ -37,8 +38,7 @@
     "wikipedia": {
       "title": "Rocky",
       "url": "https://it.wikipedia.org/wiki/Rocky"
-    },
-    "shortPlot": "Un modesto pugile di Filadelfia riceve la storica e insperata opportunità di sfidare il campione mondiale."
+    }
   },
   {
     "id": "dune",
@@ -61,6 +61,7 @@
     "poster": "image11951.png",
     "titleIt": "Dune - Parte tre",
     "description": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+    "shortPlot": "Il neo-Imperatore Paul Atreides difende il suo trono da pericolose e spietate congiure galattiche.",
     "originalTitle": "Dune: Part Three",
     "year": 2026,
     "runtime": 150,
@@ -76,8 +77,7 @@
     "wikipedia": {
       "title": "Dune - Parte tre",
       "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    },
-    "shortPlot": "Il neo-Imperatore Paul Atreides difende il suo trono da pericolose e spietate congiure galattiche."
+    }
   },
   {
     "id": "shrek",
@@ -99,6 +99,7 @@
     "poster": "image5371.png",
     "titleIt": "Shrek",
     "description": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
+    "shortPlot": "Un orco e un asinello partono per liberare una principessa e riconquistare la palude.",
     "originalTitle": "Shrek",
     "year": 2001,
     "runtime": 89,
@@ -117,8 +118,7 @@
     "wikipedia": {
       "title": "Shrek (film)",
       "url": "https://it.wikipedia.org/wiki/Shrek_(film)"
-    },
-    "shortPlot": "Un orco e un asinello partono per liberare una principessa e riconquistare la palude."
+    }
   },
   {
     "id": "iswear",
@@ -163,6 +163,7 @@
     "poster": "image4571.png",
     "titleIt": "I Swear - È più forte di me",
     "description": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
+    "shortPlot": "Un ragazzo con la sindrome di Tourette affronta le difficoltà della crescita trovando il suo scopo.",
     "originalTitle": "I Swear",
     "year": 2025,
     "runtime": 121,
@@ -178,8 +179,7 @@
     "wikipedia": {
       "title": "I Swear - È più forte di me",
       "url": "https://it.wikipedia.org/wiki/I_Swear_-_%C3%88_pi%C3%B9_forte_di_me"
-    },
-    "shortPlot": "Un ragazzo con la sindrome di Tourette affronta le difficoltà della crescita trovando il suo scopo."
+    }
   },
   {
     "id": "avengers",
@@ -198,6 +198,7 @@
     "poster": "image8451.png",
     "titleIt": "Avengers: Doomsday",
     "description": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+    "shortPlot": "Eroi di universi differenti affrontano una minaccia mortale che ridefinirà il futuro cosmico.",
     "originalTitle": "Avengers: Doomsday",
     "year": 2026,
     "runtime": 151,
@@ -214,8 +215,7 @@
     "wikipedia": {
       "title": "Avengers: Doomsday",
       "url": "https://it.wikipedia.org/wiki/Avengers:_Doomsday"
-    },
-    "shortPlot": "Eroi di universi differenti affrontano una minaccia mortale che ridefinirà il futuro cosmico."
+    }
   },
   {
     "id": "succederaquestanotte",
@@ -450,6 +450,7 @@
     "poster": "image12691.png",
     "titleIt": "Serpenti",
     "description": "Paolo Marra ha ucciso sua moglie, senza un perché. Divorato dal senso di colpa, decide di costituirsi: vuole pagare, scontare la pena, ridare dignità alla donna che ha ucciso e a sé stesso. Tra poliziotti distratti, avvocati zelanti, cartomanti e complicati cavilli burocratici, nessuno lo prende sul serio. L'uomo si scopre vittima di un paradosso kafkiano: per quanto lo desideri, non riesce a farsi arrestare. Il perfetto capro espiatorio di una società grottesca che ignora chi vuole redimersi.",
+    "shortPlot": "Un assassino pentito cerca invano di farsi arrestare in una società burocratica e grottesca.",
     "originalTitle": "Serpenti",
     "year": 2026,
     "runtime": 93,
@@ -465,7 +466,6 @@
     "wikipedia": {
       "title": "Serpenti (film)",
       "url": "https://it.wikipedia.org/wiki/Serpenti_(film)"
-    },
-    "shortPlot": "Un assassino pentito cerca invano di farsi arrestare in una società burocratica e grottesca."
+    }
   }
 ]
