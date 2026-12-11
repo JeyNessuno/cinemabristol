@@ -6,7 +6,7 @@
 /* =========================
    THEME - dark by default, light follows the device setting
    (prefers-color-scheme) unless the visitor picks a theme with the
-   header button, which sets data-theme on <html> via theme.js
+   footer link, which sets data-theme on <html> via theme.js
    ========================= */
 
 :root {
@@ -170,15 +170,7 @@ img {
     gap: 12px;
 }
 
-.theme-toggle {
-    font: inherit;
-    color: inherit;
-    cursor: pointer;
-    white-space: nowrap;
-}
-
-.header-nav a,
-.theme-toggle {
+.header-nav a {
     padding: 8px 22px;
     border-radius: 980px;
     font-weight: 500;
@@ -187,16 +179,14 @@ img {
     border: 1px solid rgb(var(--fg-rgb) / 0.9);
 }
 
-.header-nav a:hover,
-.theme-toggle:hover {
+.header-nav a:hover {
     background: rgb(var(--fg-rgb) / 0.15);
     border-color: rgb(var(--fg-rgb) / 0.2);
     transform: translateY(-2px);
     box-shadow: 0 8px 24px rgb(var(--fg-rgb) / 0.1);
 }
 
-.header-nav a:active,
-.theme-toggle:active {
+.header-nav a:active {
     transform: translateY(0);
 }
 
@@ -641,6 +631,23 @@ footer {
     background: rgb(var(--bg-rgb) / 0.5);
     position: relative;
     z-index: 1;
+}
+
+/* Low-key theme switch in the footer */
+.theme-toggle {
+    background: none;
+    border: none;
+    padding: 0;
+    font: inherit;
+    font-size: 0.75rem;
+    color: rgb(var(--fg-rgb) / 0.5);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    color: rgb(var(--fg-rgb) / 0.85);
 }
 
 /* =========================

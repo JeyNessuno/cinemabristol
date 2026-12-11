@@ -1,4 +1,4 @@
-// Theme: follows the device setting by default; the header button lets
+// Theme: follows the device setting by default; the footer link lets
 // visitors override it, and that choice is remembered on this device.
 // Loaded in <head> so the right theme is set before the page paints.
 (function () {
@@ -23,12 +23,9 @@
         var button = document.querySelector(".theme-toggle");
         if (!button) return;
         var isLight = currentTheme() === "light";
-        button.textContent = isLight ? "🌙 Scuro" : "☀️ Chiaro";
-        button.setAttribute(
-            "aria-label",
-            isLight ? "Passa al tema scuro" : "Passa al tema chiaro"
-        );
-        button.setAttribute("aria-pressed", String(isLight));
+        button.textContent = isLight
+            ? "clicca qui per modalità scura"
+            : "clicca qui per modalità chiara";
     }
 
     function applyTheme(theme) {
