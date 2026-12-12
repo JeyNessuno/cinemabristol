@@ -95,6 +95,17 @@ const parseMovieLine = (t) => {
 /**
  * Schedule parsing (unchanged logic)
  */
+// The cinema usually writes times as "21,00" but sometimes "18.40".
+// Match both and normalise to the comma form the site displays.
+// (Replacing " e " with "," first turned "18.40 e 21,00" into "40,21".)
+const extractTimes = (text) =>
+  (text.match(/\d{1,2}[.,]\d{2}/g) || [])
+    .map((t) => t.replace(".", ","))
+    .filter((t) => {
+      const [h, m] = t.split(",").map(Number);
+      return h <= 23 && m <= 59;
+    });
+
 // Also fills `dates` with the day-of-month printed next to each day (e.g. { "Gio.": 3 })
 function parseScheduleFromVML($, dates = {}) {
   const schedule = {};
@@ -141,7 +152,7 @@ function parseScheduleFromVML($, dates = {}) {
     if (dateCell) dates[day] = parseInt(dateCell.text, 10);
 
     const timesCell = cells.find(
-      (c) => c.width === 645 || /\d{1,2},\d{2}/.test(c.text)
+      (c) => c.width === 645 || /\d{1,2}[.,]\d{2}/.test(c.text)
     );
 
     if (timesCell) {
@@ -152,11 +163,7 @@ function parseScheduleFromVML($, dates = {}) {
         continue;
       }
 
-      const times =
-        text
-          .replace(/\s*-\s*/g, ",")
-          .replace(/\s+e\s+/g, ",")
-          .match(/\d{1,2},\d{2}/g) || [];
+      const times = extractTimes(text);
 
       schedule[day].push(...times);
     }
@@ -193,9 +200,7 @@ function parseScheduleFromParagraphs($) {
 
     if (!currentDay) continue;
 
-    if (/\d{1,2},\d{2}/.test(text)) {
-      schedule[currentDay].push(...(text.match(/\d{1,2},\d{2}/g) || []));
-    }
+    schedule[currentDay].push(...extractTimes(text));
 
     if (text.toLowerCase().includes("riposo")) {
       schedule[currentDay] = ["closed"];
