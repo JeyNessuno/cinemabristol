@@ -1,67 +1,5 @@
 [
   {
-    "id": "rocky",
-    "url": "https://cinemabristol.it/rocky.htm",
-    "title": "ROCKY - 50° ANNIVERSARIO",
-    "director": "John G. Avildsen",
-    "schedule": {
-      "Gio.": [
-        "18,40"
-      ],
-      "Dom": [
-        "21,00"
-      ],
-      "Lun.": [
-        "21,00"
-      ]
-    },
-    "dates": {
-      "Gio.": 10,
-      "Dom": 13,
-      "Lun.": 14
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image6851.png"
-  },
-  {
-    "id": "dune",
-    "url": "https://cinemabristol.it/dune.htm",
-    "title": "DUNE - PARTE TRE",
-    "director": "Denis Villeneuve",
-    "schedule": {
-      "Mar.": [
-        "21,00"
-      ],
-      "Mer.": [
-        "18,15",
-        "21,00"
-      ]
-    },
-    "dates": {
-      "Mar.": 15,
-      "Mer.": 16
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image11951.png"
-  },
-  {
-    "id": "shrek",
-    "url": "https://cinemabristol.it/shrek.htm",
-    "title": "SHREK - 25° ANNIVERSARIO",
-    "director": "Andrew Adamson e Vicky Jenson",
-    "schedule": {
-      "Sab.": [
-        "18,40"
-      ],
-      "Dom": [
-        "18,40"
-      ]
-    },
-    "dates": {
-      "Sab.": 12,
-      "Dom": 13
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image5371.png"
-  },
-  {
     "id": "iswear",
     "url": "https://cinemabristol.it/iswear.htm",
     "title": "I SWEAR: E’ PIU’ FORTE DI ME",
@@ -86,7 +24,8 @@
         "21,00"
       ],
       "Mar.": [
-        "18,40"
+        "18,40",
+        "21,00"
       ],
       "Mer.": [
         "18,40"
@@ -101,65 +40,54 @@
       "Mar.": 15,
       "Mer.": 16
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image4571.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image12201.png"
   },
   {
-    "id": "avengers",
-    "url": "https://cinemabristol.it/avengers.htm",
-    "title": "AVENGERS - DOOMSDAY",
-    "director": "Anthony e Joe Russo",
+    "id": "dune",
+    "url": "https://cinemabristol.it/dune.htm",
+    "title": "DUNE - PARTE TRE",
+    "director": "Denis Villeneuve",
     "schedule": {
+      "Mar.": [
+        "21,00",
+        "18,15"
+      ],
       "Mer.": [
         "18,15",
         "21,00"
-      ]
-    },
-    "dates": {
-      "Mer.": 16
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image8451.png"
-  },
-  {
-    "id": "succederaquestanotte",
-    "url": "https://cinemabristol.it/succederaquestanotte.htm",
-    "title": "SUCCEDERA’ QUESTA NOTTE",
-    "director": "Nanni Moretti",
-    "schedule": {
+      ],
       "Gio.": [
-        "18,40",
+        "18,15",
         "21,00"
       ],
       "Ven.": [
+        "18,15",
         "21,00"
       ],
       "Sab.": [
-        "16,30",
-        "18,40",
+        "15,15",
+        "18,15",
         "21,00"
       ],
       "Dom": [
-        "16,30",
-        "18,40",
+        "15,15",
+        "18,15",
         "21,00"
       ],
       "Lun.": [
         "21,00"
-      ],
-      "Mar.": [
-        "18,40"
-      ],
-      "Mer.": []
+      ]
     },
     "dates": {
-      "Gio.": 10,
-      "Ven.": 11,
-      "Sab.": 12,
-      "Dom": 13,
-      "Lun.": 14,
-      "Mar.": 15,
-      "Mer.": 16
+      "Mar.": 22,
+      "Mer.": 23,
+      "Gio.": 24,
+      "Ven.": 18,
+      "Sab.": 19,
+      "Dom": 20,
+      "Lun.": 21
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image10481.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image14031.png"
   },
   {
     "id": "andatacosi",
@@ -190,69 +118,7 @@
       "Mar.": 15,
       "Mer.": 16
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image11471.png"
-  },
-  {
-    "id": "hexe",
-    "url": "https://cinemabristol.it/hexe.htm",
-    "title": "HEXE - IL REGNO DELLE STREGHE",
-    "director": "Jason Hand",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [
-        "18,40"
-      ],
-      "Sab.": [
-        "16,30"
-      ],
-      "Dom": [
-        "16,30"
-      ],
-      "Lun.": [],
-      "Mar.": [],
-      "Mer.": []
-    },
-    "dates": {
-      "Gio.": 10,
-      "Ven.": 11,
-      "Sab.": 12,
-      "Dom": 13,
-      "Lun.": 14,
-      "Mar.": 15,
-      "Mer.": 16
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image12651.png"
-  },
-  {
-    "id": "nottefragole",
-    "url": "https://cinemabristol.it/nottefragole.htm",
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "director": "Alessandro Genovesi",
-    "schedule": {
-      "Gio.": [
-        "18,40"
-      ],
-      "Ven.": [],
-      "Sab.": [
-        "21,00"
-      ],
-      "Dom": [
-        "16,30"
-      ],
-      "Lun.": [],
-      "Mar.": [],
-      "Mer.": []
-    },
-    "dates": {
-      "Gio.": 10,
-      "Ven.": 11,
-      "Sab.": 12,
-      "Dom": 13,
-      "Lun.": 14,
-      "Mar.": 15,
-      "Mer.": 16
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image12671.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image14061.png"
   },
   {
     "id": "serpenti",
@@ -275,6 +141,53 @@
       "Ven.": 11,
       "Mar.": 15
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image12691.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image11911.png"
+  },
+  {
+    "id": "avengers",
+    "url": "https://cinemabristol.it/avengers.htm",
+    "title": "AVENGERS - DOOMSDAY",
+    "director": "Anthony e Joe Russo",
+    "schedule": {
+      "Mer.": [
+        "21,00",
+        "18,15"
+      ],
+      "Gio.": [
+        "18,15",
+        "21,00"
+      ],
+      "Ven.": [
+        "18,15",
+        "21,00"
+      ],
+      "Sab.": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Dom": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,15",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Mer.": 23,
+      "Gio.": 24,
+      "Ven.": 18,
+      "Sab.": 19,
+      "Dom": 20,
+      "Lun.": 21,
+      "Mar.": 22
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image14291.png"
   }
 ]

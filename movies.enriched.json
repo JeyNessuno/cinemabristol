@@ -1,126 +1,5 @@
 [
   {
-    "id": "rocky",
-    "url": "https://cinemabristol.it/rocky.htm",
-    "title": "ROCKY - 50° ANNIVERSARIO",
-    "director": "John G. Avildsen",
-    "schedule": {
-      "Gio.": [
-        "18,40"
-      ],
-      "Dom": [
-        "21,00"
-      ],
-      "Lun.": [
-        "21,00"
-      ]
-    },
-    "dates": {
-      "Gio.": 10,
-      "Dom": 13,
-      "Lun.": 14
-    },
-    "poster": "image6851.png",
-    "titleIt": "Rocky",
-    "description": "Rocky Balboa vivacchia a Filadelfia, riscuotendo i crediti di un usuraio italo-americano e vincendo qualche piccolo incontro come pugile dilettante. Con l'aiuto di un saggio allenatore, Rocky accetta per amore di Adriana e, per una borsa di 150mila dollari, la sfida del campione dei pesi massimi Apollo Creed, proponendosi di arrivare alla 15a ripresa.",
-    "shortPlot": "Un modesto pugile di Filadelfia riceve la storica e insperata opportunità di sfidare il campione mondiale.",
-    "originalTitle": "Rocky",
-    "year": 1976,
-    "runtime": 120,
-    "genres": [
-      "Dramma"
-    ],
-    "tmdb": {
-      "id": 1366,
-      "imdbID": "tt0075148",
-      "rating": 7.8
-    },
-    "wikipedia": {
-      "title": "Rocky",
-      "url": "https://it.wikipedia.org/wiki/Rocky"
-    }
-  },
-  {
-    "id": "dune",
-    "url": "https://cinemabristol.it/dune.htm",
-    "title": "DUNE - PARTE TRE",
-    "director": "Denis Villeneuve",
-    "schedule": {
-      "Mar.": [
-        "21,00"
-      ],
-      "Mer.": [
-        "18,15",
-        "21,00"
-      ]
-    },
-    "dates": {
-      "Mar.": 15,
-      "Mer.": 16
-    },
-    "poster": "image11951.png",
-    "titleIt": "Dune - Parte tre",
-    "description": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
-    "shortPlot": "Il neo-Imperatore Paul Atreides difende il suo trono da pericolose e spietate congiure galattiche.",
-    "originalTitle": "Dune: Part Three",
-    "year": 2026,
-    "runtime": 150,
-    "genres": [
-      "Fantascienza",
-      "Avventura"
-    ],
-    "tmdb": {
-      "id": 1170608,
-      "imdbID": "tt31378509",
-      "rating": null
-    },
-    "wikipedia": {
-      "title": "Dune - Parte tre",
-      "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
-    }
-  },
-  {
-    "id": "shrek",
-    "url": "https://cinemabristol.it/shrek.htm",
-    "title": "SHREK - 25° ANNIVERSARIO",
-    "director": "Andrew Adamson e Vicky Jenson",
-    "schedule": {
-      "Sab.": [
-        "18,40"
-      ],
-      "Dom": [
-        "18,40"
-      ]
-    },
-    "dates": {
-      "Sab.": 12,
-      "Dom": 13
-    },
-    "poster": "image5371.png",
-    "titleIt": "Shrek",
-    "description": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
-    "shortPlot": "Un orco e un asinello partono per liberare una principessa e riconquistare la palude.",
-    "originalTitle": "Shrek",
-    "year": 2001,
-    "runtime": 89,
-    "genres": [
-      "Animazione",
-      "Commedia",
-      "Fantasy",
-      "Avventura",
-      "Famiglia"
-    ],
-    "tmdb": {
-      "id": 808,
-      "imdbID": "tt0126029",
-      "rating": 7.8
-    },
-    "wikipedia": {
-      "title": "Shrek (film)",
-      "url": "https://it.wikipedia.org/wiki/Shrek_(film)"
-    }
-  },
-  {
     "id": "iswear",
     "url": "https://cinemabristol.it/iswear.htm",
     "title": "I SWEAR: E’ PIU’ FORTE DI ME",
@@ -145,7 +24,8 @@
         "21,00"
       ],
       "Mar.": [
-        "18,40"
+        "18,40",
+        "21,00"
       ],
       "Mer.": [
         "18,40"
@@ -160,7 +40,7 @@
       "Mar.": 15,
       "Mer.": 16
     },
-    "poster": "image4571.png",
+    "poster": "image12201.png",
     "titleIt": "I Swear - È più forte di me",
     "description": "A quindici anni, John Davidson riceve una diagnosi di sindrome di Tourette. Sfidando ogni difficoltà, affronta un'adolescenza complicata e il passaggio all'età adulta, trovando nella gentilezza degli altri la forza e l'ispirazione necessarie per scoprire il suo vero scopo nella vita.",
     "shortPlot": "Un ragazzo con la sindrome di Tourette affronta le difficoltà della crescita trovando il suo scopo.",
@@ -182,101 +62,69 @@
     }
   },
   {
-    "id": "avengers",
-    "url": "https://cinemabristol.it/avengers.htm",
-    "title": "AVENGERS - DOOMSDAY",
-    "director": "Anthony e Joe Russo",
+    "id": "dune",
+    "url": "https://cinemabristol.it/dune.htm",
+    "title": "DUNE - PARTE TRE",
+    "director": "Denis Villeneuve",
     "schedule": {
+      "Mar.": [
+        "21,00",
+        "18,15"
+      ],
       "Mer.": [
         "18,15",
         "21,00"
-      ]
-    },
-    "dates": {
-      "Mer.": 16
-    },
-    "poster": "image8451.png",
-    "titleIt": "Avengers: Doomsday",
-    "description": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
-    "shortPlot": "Eroi di universi differenti affrontano una minaccia mortale che ridefinirà il futuro cosmico.",
-    "originalTitle": "Avengers: Doomsday",
-    "year": 2026,
-    "runtime": 151,
-    "genres": [
-      "Fantascienza",
-      "Azione",
-      "Avventura"
-    ],
-    "tmdb": {
-      "id": 1003596,
-      "imdbID": "tt21357150",
-      "rating": null
-    },
-    "wikipedia": {
-      "title": "Avengers: Doomsday",
-      "url": "https://it.wikipedia.org/wiki/Avengers:_Doomsday"
-    }
-  },
-  {
-    "id": "succederaquestanotte",
-    "url": "https://cinemabristol.it/succederaquestanotte.htm",
-    "title": "SUCCEDERA’ QUESTA NOTTE",
-    "director": "Nanni Moretti",
-    "schedule": {
+      ],
       "Gio.": [
-        "18,40",
+        "18,15",
         "21,00"
       ],
       "Ven.": [
+        "18,15",
         "21,00"
       ],
       "Sab.": [
-        "16,30",
-        "18,40",
+        "15,15",
+        "18,15",
         "21,00"
       ],
       "Dom": [
-        "16,30",
-        "18,40",
+        "15,15",
+        "18,15",
         "21,00"
       ],
       "Lun.": [
         "21,00"
-      ],
-      "Mar.": [
-        "18,40"
-      ],
-      "Mer.": []
+      ]
     },
     "dates": {
-      "Gio.": 10,
-      "Ven.": 11,
-      "Sab.": 12,
-      "Dom": 13,
-      "Lun.": 14,
-      "Mar.": 15,
-      "Mer.": 16
+      "Mar.": 22,
+      "Mer.": 23,
+      "Gio.": 24,
+      "Ven.": 18,
+      "Sab.": 19,
+      "Dom": 20,
+      "Lun.": 21
     },
-    "poster": "image10481.png",
-    "titleIt": "Succederà questa notte",
-    "description": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
-    "shortPlot": "Due anime gemelle si incontrano ripetutamente nel corso degli anni ma sempre nel momento sbagliato.",
-    "originalTitle": "Succederà questa notte",
+    "poster": "image14031.png",
+    "titleIt": "Dune - Parte tre",
+    "description": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+    "shortPlot": "Il neo-Imperatore Paul Atreides difende il suo trono da pericolose e spietate congiure galattiche.",
+    "originalTitle": "Dune: Part Three",
     "year": 2026,
-    "runtime": 103,
+    "runtime": 150,
     "genres": [
-      "Dramma",
-      "Romance",
-      "Commedia"
+      "Fantascienza",
+      "Avventura"
     ],
     "tmdb": {
-      "id": 1499546,
-      "imdbID": "tt37341481",
+      "id": 1170608,
+      "imdbID": "tt31378509",
       "rating": null
     },
     "wikipedia": {
-      "title": "Succederà questa notte",
-      "url": "https://it.wikipedia.org/wiki/Succeder%C3%A0_questa_notte"
+      "title": "Dune - Parte tre",
+      "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
     }
   },
   {
@@ -308,7 +156,7 @@
       "Mar.": 15,
       "Mer.": 16
     },
-    "poster": "image11471.png",
+    "poster": "image14061.png",
     "titleIt": "È andata così",
     "description": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), il suo primo grande amore e padre della sua figlia maggiore, regista teatrale che vive nel ricordo della sua sfolgorante carriera. Guido (Leonardo Lidi), padre del suo secondo figlio, ex manager promettente, che ha deciso di dare una svolta alla sua vita diventando un rider. E, infine, Tony (Michele Riondino), sedicente manager musicale, ma l’unico che l’ha sposata… per poi lasciarla per un’altra.",
     "shortPlot": "Madre single in crisi chiede aiuto ai suoi tre ex per superare le difficoltà.",
@@ -324,108 +172,6 @@
       "rating": null
     },
     "wikipedia": null
-  },
-  {
-    "id": "hexe",
-    "url": "https://cinemabristol.it/hexe.htm",
-    "title": "HEXE - IL REGNO DELLE STREGHE",
-    "director": "Jason Hand",
-    "schedule": {
-      "Gio.": [],
-      "Ven.": [
-        "18,40"
-      ],
-      "Sab.": [
-        "16,30"
-      ],
-      "Dom": [
-        "16,30"
-      ],
-      "Lun.": [],
-      "Mar.": [],
-      "Mer.": []
-    },
-    "dates": {
-      "Gio.": 10,
-      "Ven.": 11,
-      "Sab.": 12,
-      "Dom": 13,
-      "Lun.": 14,
-      "Mar.": 15,
-      "Mer.": 16
-    },
-    "poster": "image12651.png",
-    "titleIt": "Hexe - Il regno delle streghe",
-    "description": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
-    "shortPlot": "Una ribelle adolescente scopre poteri magici e indaga sui segreti di un regno nascosto.",
-    "originalTitle": "Hexed",
-    "year": 2026,
-    "runtime": 103,
-    "genres": [
-      "Animazione",
-      "Avventura",
-      "Fantasy",
-      "Famiglia",
-      "Commedia"
-    ],
-    "tmdb": {
-      "id": 1538497,
-      "imdbID": "tt38077943",
-      "rating": 6.5
-    },
-    "wikipedia": {
-      "title": "Hexe - Il regno delle streghe",
-      "url": "https://it.wikipedia.org/wiki/Hexe_-_Il_regno_delle_streghe"
-    }
-  },
-  {
-    "id": "nottefragole",
-    "url": "https://cinemabristol.it/nottefragole.htm",
-    "title": "LA NOTTE DELLE FRAGOLE",
-    "director": "Alessandro Genovesi",
-    "schedule": {
-      "Gio.": [
-        "18,40"
-      ],
-      "Ven.": [],
-      "Sab.": [
-        "21,00"
-      ],
-      "Dom": [
-        "16,30"
-      ],
-      "Lun.": [],
-      "Mar.": [],
-      "Mer.": []
-    },
-    "dates": {
-      "Gio.": 10,
-      "Ven.": 11,
-      "Sab.": 12,
-      "Dom": 13,
-      "Lun.": 14,
-      "Mar.": 15,
-      "Mer.": 16
-    },
-    "poster": "image12671.png",
-    "titleIt": "La notte delle fragole",
-    "description": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
-    "shortPlot": "L'arrivo inatteso di un ex marito stravolge la vita di una famiglia apparentemente perfetta.",
-    "originalTitle": "La notte delle fragole",
-    "year": 2026,
-    "runtime": 91,
-    "genres": [
-      "Commedia"
-    ],
-    "tmdb": {
-      "id": 1708090,
-      "imdbID": "tt43339389",
-      "rating": 5.5
-    },
-    "wikipedia": {
-      "title": "La notte delle fragole",
-      "url": "https://it.wikipedia.org/wiki/La_notte_delle_fragole"
-    }
   },
   {
     "id": "serpenti",
@@ -448,7 +194,7 @@
       "Ven.": 11,
       "Mar.": 15
     },
-    "poster": "image12691.png",
+    "poster": "image11911.png",
     "titleIt": "Serpenti",
     "description": "Paolo Marra ha ucciso sua moglie, senza un perché. Divorato dal senso di colpa, decide di costituirsi: vuole pagare, scontare la pena, ridare dignità alla donna che ha ucciso e a sé stesso. Tra poliziotti distratti, avvocati zelanti, cartomanti e complicati cavilli burocratici, nessuno lo prende sul serio. L'uomo si scopre vittima di un paradosso kafkiano: per quanto lo desideri, non riesce a farsi arrestare. Il perfetto capro espiatorio di una società grottesca che ignora chi vuole redimersi.",
     "shortPlot": "Un assassino pentito cerca invano di farsi arrestare in una società burocratica e grottesca.",
@@ -467,6 +213,73 @@
     "wikipedia": {
       "title": "Serpenti (film)",
       "url": "https://it.wikipedia.org/wiki/Serpenti_(film)"
+    }
+  },
+  {
+    "id": "avengers",
+    "url": "https://cinemabristol.it/avengers.htm",
+    "title": "AVENGERS - DOOMSDAY",
+    "director": "Anthony e Joe Russo",
+    "schedule": {
+      "Mer.": [
+        "21,00",
+        "18,15"
+      ],
+      "Gio.": [
+        "18,15",
+        "21,00"
+      ],
+      "Ven.": [
+        "18,15",
+        "21,00"
+      ],
+      "Sab.": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Dom": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,15",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Mer.": 23,
+      "Gio.": 24,
+      "Ven.": 18,
+      "Sab.": 19,
+      "Dom": 20,
+      "Lun.": 21,
+      "Mar.": 22
+    },
+    "poster": "image14291.png",
+    "titleIt": "Avengers: Doomsday",
+    "description": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+    "shortPlot": "Eroi di universi differenti affrontano una minaccia mortale che ridefinirà il futuro cosmico.",
+    "originalTitle": "Avengers: Doomsday",
+    "year": 2026,
+    "runtime": 151,
+    "genres": [
+      "Fantascienza",
+      "Azione",
+      "Avventura"
+    ],
+    "tmdb": {
+      "id": 1003596,
+      "imdbID": "tt21357150",
+      "rating": null
+    },
+    "wikipedia": {
+      "title": "Avengers: Doomsday",
+      "url": "https://it.wikipedia.org/wiki/Avengers:_Doomsday"
     }
   }
 ]
