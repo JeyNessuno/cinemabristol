@@ -7,11 +7,13 @@ env:
   TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
 
 on:
-  # Times are UTC. Several runs because GitHub often starts scheduled jobs hours late;
-  # odd minutes (:17) are less congested than :00. Telegram only posts once per new week.
+  # Times are UTC (Italy = UTC+1 in winter, +2 in summer). Many runs because GitHub often starts
+  # scheduled jobs hours late or skips them; odd minutes (:17) are less congested than :00.
+  # Wednesday and Thu 00:17 runs only update the website: notify.js posts from Thursday 04:00
+  # Italian time. Telegram only posts once per new week, so extra runs are harmless.
   schedule:
     - cron: "17 12,18 * * 3" # Wed 12:17, 18:17
-    - cron: "17 0,4,8 * * 4" # Thu 00:17, 04:17, 08:17
+    - cron: "17 0,3,5,7,9,11,13,16 * * 4" # Thu 00:17, then every 2-3 h from 03:17 to 16:17
   workflow_dispatch:
 
 # Never run two updates at once (they would both try to push)

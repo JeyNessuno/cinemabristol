@@ -43,10 +43,12 @@ cinemabristol.it ──scraper3.js──▶ scraper/movies.json ──enrich.js�
 
 ## The weekly job
 
-`.github/workflows/update-movies.yml` runs **Wednesday 12:17 and 18:17, Thursday 00:17, 04:17 and
-08:17 UTC**. The cinema publishes the new week by Thursday 04:00, but GitHub often starts scheduled
-jobs hours late (the 04:00 run used to start as late as 13:00), so there are several runs. Each
-run is under a minute, and Actions are free for public repos. It can also be started by hand:
+`.github/workflows/update-movies.yml` runs **Wednesday 12:17 and 18:17 UTC, then Thursday 00:17,
+03:17, 05:17, 07:17, 09:17, 11:17, 13:17 and 16:17 UTC**. The cinema finishes publishing the new
+week by Thursday 04:00 Italian time. GitHub often starts scheduled jobs hours late (the 04:00 run
+used to start as late as 13:00) and sometimes skips them entirely (3 of 5 skipped in Dec 2026), so
+there are many runs. The Wednesday runs only update the website; Telegram posts start Thursday.
+Each run is under a minute, and Actions are free for public repos. It can also be started by hand:
 
 ```bash
 gh workflow run update-movies.yml
@@ -152,6 +154,9 @@ schedule. A `tmdb` object and a `titleIt` must be present, or the film is looked
 - **Once per week:** the week is identified by its earliest date. If that is on or before the
   date in `scraper/telegram-last-week.txt`, nothing is sent. To post the current week again, put
   an earlier date in that file (or delete it), commit, and start the workflow by hand.
+- **Only from Thursday 04:00 Italian time:** before that the cinema may still be publishing the
+  new week (some films missing), so Wednesday runs never post. Learned the hard way on 16 Dec
+  2026, when a half-updated week got posted.
 - **Waits during updates:** the cinema updates film pages one at a time, so for a while some
   show the new week and some the old. If the films' dates span more than 7 days, nothing is
   posted ("cinema still updating, waiting") and a later run tries again.

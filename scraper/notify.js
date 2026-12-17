@@ -105,10 +105,20 @@ async function main() {
   // More than a week of dates = some film pages still show last week: the cinema is mid-update
   if (daysApart(first, last) > 6) return console.log(`Dates span ${isoDate(first)} → ${isoDate(last)}: cinema still updating, waiting.`);
   if (lastPosted && isoDate(first) <= lastPosted) return console.log(`Week of ${isoDate(first)} already posted (last: ${lastPosted}).`);
+
+  // The cinema finishes updating by Thursday 04:00 Italian time. Before that a new week can be
+  // half-published (some films missing), so Wednesday runs only update the website.
+  const rome = Object.fromEntries(
+    new Intl.DateTimeFormat("en-GB", { weekday: "short", hour: "numeric", hourCycle: "h23", timeZone: "Europe/Rome" })
+      .formatToParts(new Date()).map((p) => [p.type, p.value]),
+  );
+  const hour = Number(rome.hour);
+  if (rome.weekday === "Wed" || (rome.weekday === "Thu" && hour < 4)) {
+    return console.log("Too early: posting starts Thursday 04:00 Italian time, when the cinema has finished updating.");
+  }
   if (!TOKEN || !CHAT_ID) return console.log("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set, skipping.");
 
   // Outside 8:00–22:00 Italian time, post without a notification sound
-  const hour = Number(new Intl.DateTimeFormat("en-GB", { hour: "numeric", hourCycle: "h23", timeZone: "Europe/Rome" }).format(new Date()));
   const silent = hour < 8 || hour >= 22;
 
   await axios.post(`https://api.telegram.org/bot${TOKEN}/sendMessage`, {
