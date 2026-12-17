@@ -1,1 +1,143 @@
-[]
+[
+  {
+    "id": "dune",
+    "url": "http://www.cinemabristol.it/dune.htm",
+    "title": "DUNE - PARTE TRE",
+    "director": "Denis Villeneuve",
+    "schedule": {
+      "Gio.": [
+        "18,15",
+        "21,00"
+      ],
+      "Ven.": [
+        "18,15",
+        "21,00"
+      ],
+      "Sab.": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Dom": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,15",
+        "21,00"
+      ],
+      "Mer.": [
+        "18,15",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Gio.": 24,
+      "Ven.": 18,
+      "Sab.": 19,
+      "Dom": 20,
+      "Lun.": 21,
+      "Mar.": 22,
+      "Mer.": 23
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image6761.png"
+  },
+  {
+    "id": "gioiadolore",
+    "url": "http://www.cinemabristol.it/gioiadolore.htm",
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "director": "Ferzan Ozpetek",
+    "schedule": {
+      "Gio.": [
+        "18,30",
+        "21,00"
+      ],
+      "Ven.": [
+        "18,30",
+        "21,00"
+      ],
+      "Sab.": [
+        "15,45",
+        "18,30",
+        "21,00"
+      ],
+      "Dom": [
+        "15,45",
+        "18,30",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,30",
+        "21,00"
+      ],
+      "Mer.": [
+        "18,30",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Gio.": 24,
+      "Ven.": 18,
+      "Sab.": 19,
+      "Dom": 20,
+      "Lun.": 21,
+      "Mar.": 22,
+      "Mer.": 23
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image5781.png"
+  },
+  {
+    "id": "avengers",
+    "url": "http://www.cinemabristol.it/avengers.htm",
+    "title": "AVENGERS - DOOMSDAY",
+    "director": "Anthony e Joe Russo",
+    "schedule": {
+      "Gio.": [
+        "18,15",
+        "21,00"
+      ],
+      "Ven.": [
+        "18,15",
+        "21,00"
+      ],
+      "Sab.": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Dom": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,15",
+        "21,00"
+      ],
+      "Mer.": [
+        "18,15",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Gio.": 24,
+      "Ven.": 18,
+      "Sab.": 19,
+      "Dom": 20,
+      "Lun.": 21,
+      "Mar.": 22,
+      "Mer.": 23
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image10261.png"
+  }
+]

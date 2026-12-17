@@ -92,7 +92,11 @@ Then open http://localhost:8123.
 - **The cinema writes accented capitals with an apostrophe:** `E’ ANDATA COSI’` means "È andata
   così". The site shows TMDb's Italian title instead, when there is a match.
 - **Finding films:** every `<a>` with an `<img>` on `inproiezione.htm`, except links to
-  contatti/prezzi/rassegna/prossimamente/webtic.
+  contatti/prezzi/rassegna/prossimamente/webtic/home.
+  **Fallback:** some weeks the cinema forgets to link the posters (17 Dec 2026). If no linked
+  posters are found, each image's `o:title` is used as the page name (`o:title="dune"` →
+  `dune.htm`), with the widest image for that title as the poster. Pages that 404 or don't parse
+  as a film are dropped.
 - **Title + director:** the first `<p>` matching `TITLE IN CAPS di Director`.
 - **Schedule:** the film pages are old FrontPage/VML exports. The schedule table is built from
   absolutely positioned `<span>`s grouped by their `top:` pixel value. Each row has a day cell
@@ -102,7 +106,10 @@ Then open http://localhost:8123.
 - **"Riposo settimanale"** becomes `["closed"]` in the data. The site shows it as an empty day,
   like "Non disponibile".
 - **Dates** are stored as the day of the month only (`"dates": {"Gio.": 3, …}`). The browser
-  turns each into the real date closest to today.
+  and notify.js turn each into the real date closest to today.
+- **Weeks usually run Thursday → Wednesday, but not always** (Christmas 2026 ran Friday 18 →
+  Thursday 24). Everything that orders days or finds the week's start (the site's boxes and
+  heading, the Telegram post) sorts by real date, not by day name.
 - If a single film page fails, that film is skipped. If the index page fails, the output is `[]`
   and the site shows "Il sito non funziona, chiedi a Jey di mettere a posto".
 
@@ -121,8 +128,9 @@ Then open http://localhost:8123.
   `tmdb: { id, imdbID, rating }`. The rating is `null` with fewer than 20 votes.
 - **Wikipedia:** taken from TMDb's Wikidata ID → Italian Wikipedia sitelink. It's exact, not a
   search.
-- **Posters:** downloaded once from the cinema and saved as-is in the repo root (`imageNNNN.png`).
-  Skipped if the file already exists. They stay PNG on purpose: the schedule table inside them
+- **Posters:** downloaded on every run and saved as-is in the repo root (`imageNNNN.png`). They
+  are re-downloaded because the image contains that week's schedule and the cinema reuses
+  filenames for different films; git only commits a poster if it changed. They stay PNG on purpose: the schedule table inside them
   has a transparent background, and converting to JPG would need a solid colour behind it. That
   table is a handy way to check the scraped times by eye (dark on dark: long-press the image).
 
@@ -141,9 +149,12 @@ schedule. A `tmdb` object and a `titleIt` must be present, or the film is looked
   martedì" (3+ consecutive days become a range). Two blank lines between films. It ends with a
   link to the site for times, full plots, posters and reviews. Preview it with
   `node scraper/notify.js --dry-run`.
-- **Once per week:** the week is identified by its first date. If it equals
-  `scraper/telegram-last-week.txt`, nothing is sent. To post the current week again, delete that
-  file, commit, and start the workflow by hand.
+- **Once per week:** the week is identified by its earliest date. If that is on or before the
+  date in `scraper/telegram-last-week.txt`, nothing is sent. To post the current week again, put
+  an earlier date in that file (or delete it), commit, and start the workflow by hand.
+- **Waits during updates:** the cinema updates film pages one at a time, so for a while some
+  show the new week and some the old. If the films' dates span more than 7 days, nothing is
+  posted ("cinema still updating, waiting") and a later run tries again.
 - **Quiet hours:** outside 8:00–22:00 Italian time the post is sent silently (no notification
   sound).
 - If the post fails, the step fails but the data still gets committed. The state file isn't
@@ -156,7 +167,7 @@ schedule. A `tmdb` object and a `titleIt` must be present, or the film is looked
   `{ movies, rassegnaImage }` instead of a bare array; `rassegnaImage` shows an extra "Rassegna"
   poster at the bottom (nothing produces it yet).
 - All data is escaped with `esc()` before it goes into HTML.
-- Schedule: always 7 boxes (Gio. → Mer.) so the week layout is recognisable. Past days are
+- Schedule: always 7 boxes, in date order (usually Gio. → Mer.), so the week layout is recognisable. Past days are
   greyed out (`.day.past`) and today is highlighted (`.day.today`).
 - TMDb badge colour: green ≥ 7, orange ≥ 5.5, red below.
 - The plot is cut to 3 lines; "Mostra di più" appears only when the text is actually cut.

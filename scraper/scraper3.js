@@ -20,6 +20,16 @@ async function scrapeIndex() {
 
     const movies = [];
 
+    const blocked = [
+      "contatti",
+      "prezzi",
+      "rassegna",
+      "prossimamente",
+      "webtic",
+      "inproiezione",
+      "home",
+    ];
+
     $("a").each((_, el) => {
       const href = $(el).attr("href");
       const img = $(el).find("img").attr("src");
@@ -27,15 +37,6 @@ async function scrapeIndex() {
       if (!href || !img) return;
 
       const fullUrl = new URL(href, BASE_URL).href;
-
-      const blocked = [
-        "contatti",
-        "prezzi",
-        "rassegna",
-        "prossimamente",
-        "webtic",
-        "inproiezione",
-      ];
 
       if (blocked.some((b) => fullUrl.toLowerCase().includes(b))) return;
       if (!fullUrl.includes("cinemabristol.it")) return;
@@ -46,6 +47,23 @@ async function scrapeIndex() {
         poster: new URL(img, BASE_URL).href,
       });
     });
+
+    // Fallback for weeks when the cinema forgets to link the posters: each image's o:title is
+    // the film page's name (o:title="dune" -> dune.htm). Pages that aren't films get dropped
+    // later by parseMoviePage. The widest image per title is the poster-with-schedule one.
+    if (movies.length === 0) {
+      const best = new Map();
+      for (const [, title, img] of data.matchAll(/o:title="([^"]+)"[\s\S]*?<img([^>]*)>/g)) {
+        const src = img.match(/src="([^"]+)"/)?.[1];
+        const width = Number(img.match(/width=(\d+)/)?.[1] || 0);
+        if (!src || !/^[\w-]+$/.test(title) || blocked.includes(title.toLowerCase())) continue;
+        if ((best.get(title)?.width ?? -1) < width) best.set(title, { src, width });
+      }
+      for (const [title, { src }] of best) {
+        movies.push({ url: new URL(`${title}.htm`, BASE_URL).href, poster: new URL(src, BASE_URL).href });
+      }
+      if (movies.length) console.error(`No linked posters on the index page, guessed ${movies.length} pages from image titles`);
+    }
 
     return movies;
   } catch (error) {
@@ -224,6 +242,7 @@ function parseScheduleFromParagraphs($) {
  */
 async function parseMoviePage(url) {
   const res = await fetch(url);
+  if (!res.ok) return null;
   // The cinema site is windows-1252; res.text() would decode as UTF-8 and mangle è, à, ’
   const html = new TextDecoder("windows-1252").decode(await res.arrayBuffer());
   const $ = cheerio.load(html);

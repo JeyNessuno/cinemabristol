@@ -1,6 +1,5 @@
 import axios from "axios";
-import { readFile, writeFile, access } from "fs/promises";
-import { createWriteStream } from "fs";
+import { readFile, writeFile } from "fs/promises";
 import path from "path";
 import { fileURLToPath } from "url";
 
@@ -162,24 +161,19 @@ async function enrichFromTmdb(movie) {
 }
 
 // ---------------------------------------------------------------------------
-// Poster: download once, keep the cinema's original filename
+// Poster: re-downloaded every run, keeping the cinema's filename. The image includes that
+// week's schedule, and the cinema reuses filenames for different films. Git only commits it if it changed.
 // ---------------------------------------------------------------------------
 async function downloadPoster(posterUrl) {
   if (!posterUrl) return posterUrl;
   const name = path.basename(new URL(posterUrl).pathname);
   const localPath = path.join(PROJECT_ROOT, name);
 
-  if (await access(localPath).then(() => true, () => false)) return name;
-
   try {
     console.log(`  📥 Downloading poster: ${name}`);
-    const response = await axios({ method: "GET", url: posterUrl, responseType: "stream", timeout: 15000 });
-    await new Promise((resolve, reject) => {
-      const writer = createWriteStream(localPath);
-      response.data.pipe(writer);
-      writer.on("finish", resolve);
-      writer.on("error", reject);
-    });
+    // Whole file first, so a failed download never leaves a truncated poster behind
+    const { data } = await axios.get(posterUrl, { responseType: "arraybuffer", timeout: 15000 });
+    await writeFile(localPath, data);
     return name;
   } catch (err) {
     console.warn(`  ⚠ Failed to download poster ${name}: ${err.message}`);

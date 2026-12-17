@@ -1,1 +1,197 @@
-[]
+[
+  {
+    "id": "dune",
+    "url": "http://www.cinemabristol.it/dune.htm",
+    "title": "DUNE - PARTE TRE",
+    "director": "Denis Villeneuve",
+    "schedule": {
+      "Gio.": [
+        "18,15",
+        "21,00"
+      ],
+      "Ven.": [
+        "18,15",
+        "21,00"
+      ],
+      "Sab.": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Dom": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,15",
+        "21,00"
+      ],
+      "Mer.": [
+        "18,15",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Gio.": 24,
+      "Ven.": 18,
+      "Sab.": 19,
+      "Dom": 20,
+      "Lun.": 21,
+      "Mar.": 22,
+      "Mer.": 23
+    },
+    "poster": "image6761.png",
+    "titleIt": "Dune - Parte tre",
+    "description": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+    "originalTitle": "Dune: Part Three",
+    "year": 2026,
+    "runtime": 150,
+    "genres": [
+      "Fantascienza",
+      "Avventura"
+    ],
+    "tmdb": {
+      "id": 1170608,
+      "imdbID": "tt31378509",
+      "rating": 7.1
+    },
+    "wikipedia": {
+      "title": "Dune - Parte tre",
+      "url": "https://it.wikipedia.org/wiki/Dune_-_Parte_tre"
+    },
+    "shortPlot": "L'Imperatore Paul Atreides affronta spietati complotti politici per difendere il suo dominio universale."
+  },
+  {
+    "id": "gioiadolore",
+    "url": "http://www.cinemabristol.it/gioiadolore.htm",
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "director": "Ferzan Ozpetek",
+    "schedule": {
+      "Gio.": [
+        "18,30",
+        "21,00"
+      ],
+      "Ven.": [
+        "18,30",
+        "21,00"
+      ],
+      "Sab.": [
+        "15,45",
+        "18,30",
+        "21,00"
+      ],
+      "Dom": [
+        "15,45",
+        "18,30",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,30",
+        "21,00"
+      ],
+      "Mer.": [
+        "18,30",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Gio.": 24,
+      "Ven.": 18,
+      "Sab.": 19,
+      "Dom": 20,
+      "Lun.": 21,
+      "Mar.": 22,
+      "Mer.": 23
+    },
+    "poster": "image5781.png",
+    "titleIt": "Nella gioia e nel dolore",
+    "description": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
+    "originalTitle": "Nella gioia e nel dolore",
+    "year": 2026,
+    "runtime": 136,
+    "genres": [
+      "Dramma"
+    ],
+    "tmdb": {
+      "id": 1632174,
+      "imdbID": "tt39787583",
+      "rating": null
+    },
+    "wikipedia": null,
+    "shortPlot": "Al culmine del successo, una diva affronta segreti e legami mentre la sua vita crolla."
+  },
+  {
+    "id": "avengers",
+    "url": "http://www.cinemabristol.it/avengers.htm",
+    "title": "AVENGERS - DOOMSDAY",
+    "director": "Anthony e Joe Russo",
+    "schedule": {
+      "Gio.": [
+        "18,15",
+        "21,00"
+      ],
+      "Ven.": [
+        "18,15",
+        "21,00"
+      ],
+      "Sab.": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Dom": [
+        "15,15",
+        "18,15",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ],
+      "Mar.": [
+        "18,15",
+        "21,00"
+      ],
+      "Mer.": [
+        "18,15",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Gio.": 24,
+      "Ven.": 18,
+      "Sab.": 19,
+      "Dom": 20,
+      "Lun.": 21,
+      "Mar.": 22,
+      "Mer.": 23
+    },
+    "poster": "image10261.png",
+    "titleIt": "Avengers: Doomsday",
+    "description": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+    "originalTitle": "Avengers: Doomsday",
+    "year": 2026,
+    "runtime": 151,
+    "genres": [
+      "Fantascienza",
+      "Azione",
+      "Avventura"
+    ],
+    "tmdb": {
+      "id": 1003596,
+      "imdbID": "tt21357150",
+      "rating": 6.8
+    },
+    "wikipedia": {
+      "title": "Avengers: Doomsday",
+      "url": "https://it.wikipedia.org/wiki/Avengers:_Doomsday"
+    },
+    "shortPlot": "Eroi di universi differenti si scontrano affrontando una nuova e letale minaccia esistenziale."
+  }
+]

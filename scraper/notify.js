@@ -30,16 +30,27 @@ const fmt = (d, month) => d.toLocaleDateString("it-IT", month ? { day: "numeric"
 const isoDate = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
 const DAY_NAMES = ["giovedì", "venerdì", "sabato", "domenica", "lunedì", "martedì", "mercoledì"];
+const DAY_MS = 24 * 60 * 60 * 1000;
+const daysApart = (a, b) => Math.round((b - a) / DAY_MS);
 
-// [1,2,3,4,6] -> "da venerdì a lunedì e martedì"; runs of 3+ consecutive days become "da X a Y"
-function describeDays(indexes) {
-  if (indexes.length === 7) return "tutti i giorni";
+// A film's screening days in date order, e.g. [{ name: "venerdì", date }, ...].
+// Weeks don't always run Thursday→Wednesday (Christmas week ran Friday→Thursday), so sort by date.
+function screeningDays(m) {
+  return DAYS.filter((day) => (m.schedule?.[day] || []).some((t) => t !== "closed"))
+    .map((day) => ({ name: DAY_NAMES[DAYS.indexOf(day)], date: m.dates?.[day] ? resolveDate(m.dates[day]) : null }))
+    .sort((a, b) => (a.date && b.date ? a.date - b.date : 0));
+}
+
+// Runs of 3+ consecutive dates become "da X a Y": "da venerdì a lunedì e mercoledì"
+function describeDays(days) {
+  if (days.length === 7) return "tutti i giorni";
+  const next = (i) => days[i + 1]?.date && days[i].date && daysApart(days[i].date, days[i + 1].date) === 1;
   const parts = [];
-  for (let i = 0; i < indexes.length; ) {
+  for (let i = 0; i < days.length; ) {
     let j = i;
-    while (indexes[j + 1] === indexes[j] + 1) j++;
-    if (j - i >= 2) parts.push(`da ${DAY_NAMES[indexes[i]]} a ${DAY_NAMES[indexes[j]]}`);
-    else for (let k = i; k <= j; k++) parts.push(DAY_NAMES[indexes[k]]);
+    while (next(j)) j++;
+    if (j - i >= 2) parts.push(`da ${days[i].name} a ${days[j].name}`);
+    else for (let k = i; k <= j; k++) parts.push(days[k].name);
     i = j + 1;
   }
   return parts.length > 1 ? `${parts.slice(0, -1).join(", ")} e ${parts.at(-1)}` : parts[0];
@@ -59,7 +70,7 @@ function buildMessage(movies, first, last) {
     const rating = m.tmdb?.rating ? `★ ${m.tmdb.rating}` : null;
     const details = [m.director ? `di ${m.director}` : null, runtime, m.genres?.[0], rating].filter(Boolean).join(" · ");
     const plot = m.shortPlot || truncate(m.description, 140); // no Gemini summary: start of the long plot
-    const days = DAYS.map((day, i) => ((m.schedule?.[day] || []).some((t) => t !== "closed") ? i : -1)).filter((i) => i >= 0);
+    const days = screeningDays(m);
 
     return [
       // Title links to the film's card on the site (index.html gives each card id = film id)
@@ -82,17 +93,18 @@ async function main() {
   const movies = Array.isArray(data) ? data : data.movies || [];
   if (!movies.length) return console.log("No films, nothing to post.");
 
-  const dates = Object.fromEntries(movies.flatMap((m) => Object.entries(m.dates || {})));
-  const known = DAYS.filter((d) => dates[d]);
-  if (!known.length) return console.log("No dates found, can't tell which week this is.");
-  const first = resolveDate(dates[known[0]]);
-  const last = resolveDate(dates[known.at(-1)]);
+  const all = movies.flatMap((m) => Object.values(m.dates || {}).map((n) => resolveDate(n))).sort((a, b) => a - b);
+  if (!all.length) return console.log("No dates found, can't tell which week this is.");
+  const first = all[0];
+  const last = all.at(-1);
 
   const lastPosted = (await readFile(STATE, "utf-8").catch(() => "")).trim();
   const message = buildMessage(movies, first, last);
 
-  if (DRY_RUN) return console.log(`Last posted: ${lastPosted || "never"} · this week: ${isoDate(first)}\n\n${message}`);
-  if (lastPosted === isoDate(first)) return console.log(`Week of ${isoDate(first)} already posted.`);
+  if (DRY_RUN) return console.log(`Last posted: ${lastPosted || "never"} · this week: ${isoDate(first)} → ${isoDate(last)}\n\n${message}`);
+  // More than a week of dates = some film pages still show last week: the cinema is mid-update
+  if (daysApart(first, last) > 6) return console.log(`Dates span ${isoDate(first)} → ${isoDate(last)}: cinema still updating, waiting.`);
+  if (lastPosted && isoDate(first) <= lastPosted) return console.log(`Week of ${isoDate(first)} already posted (last: ${lastPosted}).`);
   if (!TOKEN || !CHAT_ID) return console.log("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set, skipping.");
 
   // Outside 8:00–22:00 Italian time, post without a notification sound

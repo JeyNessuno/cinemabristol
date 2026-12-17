@@ -122,7 +122,9 @@ async function loadMovies() {
     for (const m of movies) {
         for (const [day, n] of Object.entries(m.dates || {})) weekDates[day] ??= resolveDate(n);
     }
-    const known = DAYS.filter(d => weekDates[d]);
+    // Weeks usually run Thursday→Wednesday but not always (Christmas: Friday→Thursday): order by date
+    const order = [...DAYS].sort((a, b) => (weekDates[a] && weekDates[b] ? weekDates[a] - weekDates[b] : 0));
+    const known = order.filter(d => weekDates[d]);
     if (known.length) {
         document.querySelector(".week-range").textContent =
             `Programmazione ${formatRange(weekDates[known[0]], weekDates[known.at(-1)])}`;
@@ -159,7 +161,7 @@ async function loadMovies() {
                 ` : ""}
 
                 <div class="schedule">
-                    ${renderSchedule(movie.schedule, weekDates)}
+                    ${renderSchedule(movie.schedule, weekDates, order)}
                 </div>
             </div>
         </article>`;
@@ -179,12 +181,12 @@ async function loadMovies() {
     }
 }
 
-function renderSchedule(schedule, weekDates) {
+function renderSchedule(schedule, weekDates, order) {
     const today = new Date();
     today.setHours(0, 0, 0, 0);
     const todayName = ["Dom", "Lun.", "Mar.", "Mer.", "Gio.", "Ven.", "Sab."][today.getDay()];
 
-    return DAYS.map(day => {
+    return order.map(day => {
         const date = weekDates[day];
         const state = date ? (date < today ? "past" : +date === +today ? "today" : "")
                            : (day === todayName ? "today" : "");
