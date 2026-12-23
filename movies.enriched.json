@@ -1,50 +1,257 @@
 [
   {
-    "id": "dune",
-    "url": "http://www.cinemabristol.it/dune.htm",
-    "title": "DUNE - PARTE TRE",
-    "director": "Denis Villeneuve",
+    "id": "bentornatisud",
+    "url": "https://cinemabristol.it/bentornatisud.htm",
+    "title": "BENTORNATI AL SUD",
+    "director": "Luca Miniero",
     "schedule": {
+      "Lun.": [
+        "16,40",
+        "18,45",
+        "21,15"
+      ],
+      "Mar.": [
+        "16,40",
+        "18,45",
+        "21,15"
+      ],
+      "Mer.": [
+        "16,40",
+        "18,45",
+        "21,15"
+      ],
+      "Gio.": [],
+      "Ven.": [
+        "16,40",
+        "18,45",
+        "21,15"
+      ],
+      "Sab.": [
+        "16,40",
+        "18,45",
+        "21,15"
+      ],
+      "Dom": [
+        "16,40",
+        "18,45",
+        "21,15"
+      ]
+    },
+    "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
+      "Gio.": 24,
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
+    },
+    "poster": "image8151.png",
+    "titleIt": "Bentornati al Sud",
+    "description": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
+    "originalTitle": "Bentornati al Sud",
+    "year": 2026,
+    "runtime": 105,
+    "genres": [
+      "Commedia"
+    ],
+    "tmdb": {
+      "id": 1493004,
+      "imdbID": "tt40073520",
+      "rating": null
+    },
+    "wikipedia": {
+      "title": "Bentornati al Sud",
+      "url": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    },
+    "shortPlot": "Un pensionato aiuta un amico ad aprire un B&B sfidando spietati investitori stranieri."
+  },
+  {
+    "id": "avengers",
+    "url": "https://cinemabristol.it/avengers.htm",
+    "title": "AVENGERS - DOOMSDAY",
+    "director": "Anthony e Joe Russo",
+    "schedule": {
+      "Lun.": [
+        "21,00",
+        "14,30",
+        "21,15"
+      ],
+      "Mar.": [
+        "18,15",
+        "21,00",
+        "14,30",
+        "21,15"
+      ],
+      "Mer.": [
+        "18,15",
+        "21,00",
+        "14,30",
+        "21,15"
+      ],
       "Gio.": [
         "18,15",
         "21,00"
       ],
       "Ven.": [
-        "18,15",
-        "21,00"
+        "14,30",
+        "21,15"
       ],
       "Sab.": [
-        "15,15",
-        "18,15",
-        "21,00"
+        "14,30",
+        "21,15"
       ],
       "Dom": [
-        "15,15",
-        "18,15",
-        "21,00"
-      ],
-      "Lun.": [
-        "21,00"
-      ],
-      "Mar.": [
-        "18,15",
-        "21,00"
-      ],
-      "Mer.": [
-        "18,15",
-        "21,00"
+        "14,30",
+        "21,15"
       ]
     },
     "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
       "Gio.": 24,
-      "Ven.": 18,
-      "Sab.": 19,
-      "Dom": 20,
-      "Lun.": 21,
-      "Mar.": 22,
-      "Mer.": 23
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
     },
-    "poster": "image6761.png",
+    "poster": "image7601.png",
+    "titleIt": "Avengers: Doomsday",
+    "description": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+    "shortPlot": "Eroi di universi differenti si scontrano affrontando una nuova e letale minaccia esistenziale.",
+    "originalTitle": "Avengers: Doomsday",
+    "year": 2026,
+    "runtime": 151,
+    "genres": [
+      "Fantascienza",
+      "Azione",
+      "Avventura"
+    ],
+    "tmdb": {
+      "id": 1003596,
+      "imdbID": "tt21357150",
+      "rating": 6.8
+    },
+    "wikipedia": {
+      "title": "Avengers: Doomsday",
+      "url": "https://it.wikipedia.org/wiki/Avengers:_Doomsday"
+    }
+  },
+  {
+    "id": "gioiadolore",
+    "url": "https://cinemabristol.it/gioiadolore.htm",
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "director": "Ferzan Ozpetek",
+    "schedule": {
+      "Lun.": [
+        "21,00",
+        "9,30",
+        "16,15",
+        "18,40"
+      ],
+      "Mar.": [
+        "18,30",
+        "21,00",
+        "9,30",
+        "16,15",
+        "18,40"
+      ],
+      "Mer.": [
+        "18,30",
+        "21,00",
+        "9,30",
+        "16,15",
+        "18,40"
+      ],
+      "Gio.": [
+        "18,30",
+        "21,00"
+      ],
+      "Ven.": [
+        "16,15",
+        "18,40"
+      ],
+      "Sab.": [
+        "9,30",
+        "16,15",
+        "18,40"
+      ],
+      "Dom": [
+        "9,30",
+        "16,15",
+        "18,40"
+      ]
+    },
+    "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
+      "Gio.": 24,
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
+    },
+    "poster": "image7061.png",
+    "titleIt": "Nella gioia e nel dolore",
+    "description": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
+    "shortPlot": "Al culmine del successo, una diva affronta segreti e legami mentre la sua vita crolla.",
+    "originalTitle": "Nella gioia e nel dolore",
+    "year": 2026,
+    "runtime": 136,
+    "genres": [
+      "Dramma"
+    ],
+    "tmdb": {
+      "id": 1632174,
+      "imdbID": "tt39787583",
+      "rating": null
+    },
+    "wikipedia": null
+  },
+  {
+    "id": "dune",
+    "url": "https://cinemabristol.it/dune.htm",
+    "title": "DUNE - PARTE TRE",
+    "director": "Denis Villeneuve",
+    "schedule": {
+      "Lun.": [
+        "21,00",
+        "21,15"
+      ],
+      "Mar.": [
+        "18,15",
+        "21,00",
+        "21,15"
+      ],
+      "Mer.": [
+        "18,15",
+        "21,00",
+        "21,15"
+      ],
+      "Gio.": [
+        "18,15",
+        "21,00"
+      ],
+      "Ven.": [
+        "21,15"
+      ],
+      "Sab.": [
+        "21,15"
+      ],
+      "Dom": [
+        "21,15"
+      ]
+    },
+    "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
+      "Gio.": 24,
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
+    },
+    "poster": "image6991.png",
     "titleIt": "Dune - Parte tre",
     "description": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "shortPlot": "L'Imperatore Paul Atreides affronta spietati complotti politici per difendere il suo dominio universale.",
@@ -66,132 +273,138 @@
     }
   },
   {
-    "id": "gioiadolore",
-    "url": "http://www.cinemabristol.it/gioiadolore.htm",
-    "title": "NELLA GIOIA E NEL DOLORE",
-    "director": "Ferzan Ozpetek",
+    "id": "jumanji",
+    "url": "https://cinemabristol.it/jumanji.htm",
+    "title": "JUMANJI: OPEN WORLD",
+    "director": "Jake Kasdan",
     "schedule": {
-      "Gio.": [
-        "18,30",
-        "21,00"
-      ],
-      "Ven.": [
-        "18,30",
-        "21,00"
-      ],
-      "Sab.": [
-        "15,45",
-        "18,30",
-        "21,00"
-      ],
-      "Dom": [
-        "15,45",
-        "18,30",
-        "21,00"
-      ],
       "Lun.": [
-        "21,00"
+        "9,45",
+        "14,30"
       ],
       "Mar.": [
-        "18,30",
-        "21,00"
+        "9,45",
+        "14,30"
       ],
       "Mer.": [
-        "18,30",
-        "21,00"
+        "9,45",
+        "14,30"
+      ],
+      "Gio.": [],
+      "Ven.": [
+        "14,30"
+      ],
+      "Sab.": [
+        "9,45",
+        "14,30"
+      ],
+      "Dom": [
+        "9,45",
+        "14,30"
       ]
     },
     "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
       "Gio.": 24,
-      "Ven.": 18,
-      "Sab.": 19,
-      "Dom": 20,
-      "Lun.": 21,
-      "Mar.": 22,
-      "Mer.": 23
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
     },
-    "poster": "image5781.png",
-    "titleIt": "Nella gioia e nel dolore",
-    "description": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
-    "shortPlot": "Al culmine del successo, una diva affronta segreti e legami mentre la sua vita crolla.",
-    "originalTitle": "Nella gioia e nel dolore",
+    "poster": "image6361.png",
+    "titleIt": "Jumanji: Open World",
+    "description": "I nostri eroi sono già riusciti a fuggire dalle giungle in continua evoluzione di Jumanji, ma questa volta il gioco arriva nelle loro case: Jumanji evade dalla console e scatena il suo caos nel nostro mondo.",
+    "originalTitle": "Jumanji: Open World",
     "year": 2026,
-    "runtime": 136,
+    "runtime": 121,
     "genres": [
-      "Dramma"
+      "Avventura",
+      "Commedia",
+      "Fantasy",
+      "Azione"
     ],
     "tmdb": {
-      "id": 1632174,
-      "imdbID": "tt39787583",
+      "id": 1260649,
+      "imdbID": "tt26735127",
       "rating": null
     },
-    "wikipedia": null
+    "wikipedia": {
+      "title": "Jumanji: Open World",
+      "url": "https://it.wikipedia.org/wiki/Jumanji:_Open_World"
+    },
+    "shortPlot": "Il vide"
   },
   {
-    "id": "avengers",
-    "url": "http://www.cinemabristol.it/avengers.htm",
-    "title": "AVENGERS - DOOMSDAY",
-    "director": "Anthony e Joe Russo",
+    "id": "salute",
+    "url": "https://cinemabristol.it/salute.htm",
+    "title": "SALUTE!",
+    "director": "Riccardo Milani",
     "schedule": {
-      "Gio.": [
-        "18,15",
-        "21,00"
-      ],
-      "Ven.": [
-        "18,15",
-        "21,00"
-      ],
-      "Sab.": [
-        "15,15",
-        "18,15",
-        "21,00"
-      ],
-      "Dom": [
-        "15,15",
-        "18,15",
-        "21,00"
-      ],
       "Lun.": [
-        "21,00"
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
       ],
       "Mar.": [
-        "18,15",
-        "21,00"
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
       ],
       "Mer.": [
-        "18,15",
-        "21,00"
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
+      ],
+      "Gio.": [],
+      "Ven.": [
+        "14,30",
+        "17,15",
+        "19,00"
+      ],
+      "Sab.": [
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
+      ],
+      "Dom": [
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
       ]
     },
     "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
       "Gio.": 24,
-      "Ven.": 18,
-      "Sab.": 19,
-      "Dom": 20,
-      "Lun.": 21,
-      "Mar.": 22,
-      "Mer.": 23
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
     },
-    "poster": "image10261.png",
-    "titleIt": "Avengers: Doomsday",
-    "description": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
-    "shortPlot": "Eroi di universi differenti si scontrano affrontando una nuova e letale minaccia esistenziale.",
-    "originalTitle": "Avengers: Doomsday",
+    "poster": "image5321.png",
+    "titleIt": "Salute!",
+    "description": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+    "originalTitle": "Salute!",
     "year": 2026,
-    "runtime": 151,
+    "runtime": 97,
     "genres": [
-      "Fantascienza",
-      "Azione",
-      "Avventura"
+      "Commedia"
     ],
     "tmdb": {
-      "id": 1003596,
-      "imdbID": "tt21357150",
-      "rating": 6.8
+      "id": 1698043,
+      "imdbID": "tt42697958",
+      "rating": null
     },
     "wikipedia": {
-      "title": "Avengers: Doomsday",
-      "url": "https://it.wikipedia.org/wiki/Avengers:_Doomsday"
-    }
+      "title": "Salute! (film)",
+      "url": "https://it.wikipedia.org/wiki/Salute!_(film)"
+    },
+    "shortPlot": "In un bizzarro ospedale di provincia, medici e pazienti affrontano la vita tra caos e umanità."
   }
 ]

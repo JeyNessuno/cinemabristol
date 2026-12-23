@@ -1,143 +1,299 @@
 [
   {
-    "id": "dune",
-    "url": "http://www.cinemabristol.it/dune.htm",
-    "title": "DUNE - PARTE TRE",
-    "director": "Denis Villeneuve",
+    "id": "bentornatisud",
+    "url": "https://cinemabristol.it/bentornatisud.htm",
+    "title": "BENTORNATI AL SUD",
+    "director": "Luca Miniero",
     "schedule": {
-      "Gio.": [
-        "18,15",
-        "21,00"
-      ],
-      "Ven.": [
-        "18,15",
-        "21,00"
-      ],
-      "Sab.": [
-        "15,15",
-        "18,15",
-        "21,00"
-      ],
-      "Dom": [
-        "15,15",
-        "18,15",
-        "21,00"
-      ],
       "Lun.": [
-        "21,00"
+        "16,40",
+        "18,45",
+        "21,15"
       ],
       "Mar.": [
-        "18,15",
-        "21,00"
+        "16,40",
+        "18,45",
+        "21,15"
       ],
       "Mer.": [
-        "18,15",
-        "21,00"
+        "16,40",
+        "18,45",
+        "21,15"
+      ],
+      "Gio.": [],
+      "Ven.": [
+        "16,40",
+        "18,45",
+        "21,15"
+      ],
+      "Sab.": [
+        "16,40",
+        "18,45",
+        "21,15"
+      ],
+      "Dom": [
+        "16,40",
+        "18,45",
+        "21,15"
       ]
     },
     "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
       "Gio.": 24,
-      "Ven.": 18,
-      "Sab.": 19,
-      "Dom": 20,
-      "Lun.": 21,
-      "Mar.": 22,
-      "Mer.": 23
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image6761.png"
-  },
-  {
-    "id": "gioiadolore",
-    "url": "http://www.cinemabristol.it/gioiadolore.htm",
-    "title": "NELLA GIOIA E NEL DOLORE",
-    "director": "Ferzan Ozpetek",
-    "schedule": {
-      "Gio.": [
-        "18,30",
-        "21,00"
-      ],
-      "Ven.": [
-        "18,30",
-        "21,00"
-      ],
-      "Sab.": [
-        "15,45",
-        "18,30",
-        "21,00"
-      ],
-      "Dom": [
-        "15,45",
-        "18,30",
-        "21,00"
-      ],
-      "Lun.": [
-        "21,00"
-      ],
-      "Mar.": [
-        "18,30",
-        "21,00"
-      ],
-      "Mer.": [
-        "18,30",
-        "21,00"
-      ]
-    },
-    "dates": {
-      "Gio.": 24,
-      "Ven.": 18,
-      "Sab.": 19,
-      "Dom": 20,
-      "Lun.": 21,
-      "Mar.": 22,
-      "Mer.": 23
-    },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image5781.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image8151.png"
   },
   {
     "id": "avengers",
-    "url": "http://www.cinemabristol.it/avengers.htm",
+    "url": "https://cinemabristol.it/avengers.htm",
     "title": "AVENGERS - DOOMSDAY",
     "director": "Anthony e Joe Russo",
     "schedule": {
+      "Lun.": [
+        "21,00",
+        "14,30",
+        "21,15"
+      ],
+      "Mar.": [
+        "18,15",
+        "21,00",
+        "14,30",
+        "21,15"
+      ],
+      "Mer.": [
+        "18,15",
+        "21,00",
+        "14,30",
+        "21,15"
+      ],
       "Gio.": [
         "18,15",
         "21,00"
       ],
       "Ven.": [
-        "18,15",
-        "21,00"
+        "14,30",
+        "21,15"
       ],
       "Sab.": [
-        "15,15",
-        "18,15",
-        "21,00"
+        "14,30",
+        "21,15"
       ],
       "Dom": [
-        "15,15",
-        "18,15",
-        "21,00"
-      ],
-      "Lun.": [
-        "21,00"
-      ],
-      "Mar.": [
-        "18,15",
-        "21,00"
-      ],
-      "Mer.": [
-        "18,15",
-        "21,00"
+        "14,30",
+        "21,15"
       ]
     },
     "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
       "Gio.": 24,
-      "Ven.": 18,
-      "Sab.": 19,
-      "Dom": 20,
-      "Lun.": 21,
-      "Mar.": 22,
-      "Mer.": 23
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
     },
-    "poster": "http://www.cinemabristol.it/inproiezione_file/image10261.png"
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image7601.png"
+  },
+  {
+    "id": "gioiadolore",
+    "url": "https://cinemabristol.it/gioiadolore.htm",
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "director": "Ferzan Ozpetek",
+    "schedule": {
+      "Lun.": [
+        "21,00",
+        "9,30",
+        "16,15",
+        "18,40"
+      ],
+      "Mar.": [
+        "18,30",
+        "21,00",
+        "9,30",
+        "16,15",
+        "18,40"
+      ],
+      "Mer.": [
+        "18,30",
+        "21,00",
+        "9,30",
+        "16,15",
+        "18,40"
+      ],
+      "Gio.": [
+        "18,30",
+        "21,00"
+      ],
+      "Ven.": [
+        "16,15",
+        "18,40"
+      ],
+      "Sab.": [
+        "9,30",
+        "16,15",
+        "18,40"
+      ],
+      "Dom": [
+        "9,30",
+        "16,15",
+        "18,40"
+      ]
+    },
+    "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
+      "Gio.": 24,
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image7061.png"
+  },
+  {
+    "id": "dune",
+    "url": "https://cinemabristol.it/dune.htm",
+    "title": "DUNE - PARTE TRE",
+    "director": "Denis Villeneuve",
+    "schedule": {
+      "Lun.": [
+        "21,00",
+        "21,15"
+      ],
+      "Mar.": [
+        "18,15",
+        "21,00",
+        "21,15"
+      ],
+      "Mer.": [
+        "18,15",
+        "21,00",
+        "21,15"
+      ],
+      "Gio.": [
+        "18,15",
+        "21,00"
+      ],
+      "Ven.": [
+        "21,15"
+      ],
+      "Sab.": [
+        "21,15"
+      ],
+      "Dom": [
+        "21,15"
+      ]
+    },
+    "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
+      "Gio.": 24,
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image6991.png"
+  },
+  {
+    "id": "jumanji",
+    "url": "https://cinemabristol.it/jumanji.htm",
+    "title": "JUMANJI: OPEN WORLD",
+    "director": "Jake Kasdan",
+    "schedule": {
+      "Lun.": [
+        "9,45",
+        "14,30"
+      ],
+      "Mar.": [
+        "9,45",
+        "14,30"
+      ],
+      "Mer.": [
+        "9,45",
+        "14,30"
+      ],
+      "Gio.": [],
+      "Ven.": [
+        "14,30"
+      ],
+      "Sab.": [
+        "9,45",
+        "14,30"
+      ],
+      "Dom": [
+        "9,45",
+        "14,30"
+      ]
+    },
+    "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
+      "Gio.": 24,
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image6361.png"
+  },
+  {
+    "id": "salute",
+    "url": "https://cinemabristol.it/salute.htm",
+    "title": "SALUTE!",
+    "director": "Riccardo Milani",
+    "schedule": {
+      "Lun.": [
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
+      ],
+      "Mar.": [
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
+      ],
+      "Mer.": [
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
+      ],
+      "Gio.": [],
+      "Ven.": [
+        "14,30",
+        "17,15",
+        "19,00"
+      ],
+      "Sab.": [
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
+      ],
+      "Dom": [
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
+      ]
+    },
+    "dates": {
+      "Lun.": 28,
+      "Mar.": 29,
+      "Mer.": 30,
+      "Gio.": 24,
+      "Ven.": 25,
+      "Sab.": 26,
+      "Dom": 27
+    },
+    "poster": "http://www.cinemabristol.it/inproiezione_file/image5321.png"
   }
 ]
