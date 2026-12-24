@@ -49,6 +49,7 @@
     "poster": "image8151.png",
     "titleIt": "Bentornati al Sud",
     "description": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
+    "shortPlot": "Un pensionato aiuta un amico ad aprire un B&B sfidando spietati investitori stranieri.",
     "originalTitle": "Bentornati al Sud",
     "year": 2026,
     "runtime": 105,
@@ -63,8 +64,7 @@
     "wikipedia": {
       "title": "Bentornati al Sud",
       "url": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    },
-    "shortPlot": "Un pensionato aiuta un amico ad aprire un B&B sfidando spietati investitori stranieri."
+    }
   },
   {
     "id": "avengers",
@@ -315,6 +315,7 @@
     "poster": "image6361.png",
     "titleIt": "Jumanji: Open World",
     "description": "I nostri eroi sono già riusciti a fuggire dalle giungle in continua evoluzione di Jumanji, ma questa volta il gioco arriva nelle loro case: Jumanji evade dalla console e scatena il suo caos nel nostro mondo.",
+    "shortPlot": "Il vide",
     "originalTitle": "Jumanji: Open World",
     "year": 2026,
     "runtime": 121,
@@ -332,8 +333,7 @@
     "wikipedia": {
       "title": "Jumanji: Open World",
       "url": "https://it.wikipedia.org/wiki/Jumanji:_Open_World"
-    },
-    "shortPlot": "Il vide"
+    }
   },
   {
     "id": "salute",
@@ -390,6 +390,7 @@
     "poster": "image5321.png",
     "titleIt": "Salute!",
     "description": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+    "shortPlot": "In un bizzarro ospedale di provincia, medici e pazienti affrontano la vita tra caos e umanità.",
     "originalTitle": "Salute!",
     "year": 2026,
     "runtime": 97,
@@ -404,7 +405,6 @@
     "wikipedia": {
       "title": "Salute! (film)",
       "url": "https://it.wikipedia.org/wiki/Salute!_(film)"
-    },
-    "shortPlot": "In un bizzarro ospedale di provincia, medici e pazienti affrontano la vita tra caos e umanità."
+    }
   }
 ]
