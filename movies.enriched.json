@@ -1,70 +1,124 @@
 [
   {
-    "id": "bentornatisud",
-    "url": "https://cinemabristol.it/bentornatisud.htm",
-    "title": "BENTORNATI AL SUD",
-    "director": "Luca Miniero",
+    "id": "gioiadolore",
+    "url": "https://cinemabristol.it/gioiadolore.htm",
+    "title": "NELLA GIOIA E NEL DOLORE",
+    "director": "Ferzan Ozpetek",
     "schedule": {
-      "Lun.": [
-        "16,40",
-        "18,45",
-        "21,15"
-      ],
       "Mar.": [
-        "16,40",
-        "18,45",
-        "21,15"
+        "9,30",
+        "16,15",
+        "18,40",
+        "18,30"
       ],
       "Mer.": [
-        "16,40",
-        "18,45",
-        "21,15"
+        "9,30",
+        "16,15",
+        "18,40"
       ],
-      "Gio.": [],
+      "Gio.": [
+        "16,30"
+      ],
       "Ven.": [
-        "16,40",
-        "18,45",
+        "16,45",
         "21,15"
       ],
       "Sab.": [
-        "16,40",
-        "18,45",
+        "16,45",
         "21,15"
       ],
       "Dom": [
-        "16,40",
-        "18,45",
+        "16,45",
         "21,15"
+      ],
+      "Lun.": [
+        "18,30"
       ]
     },
     "dates": {
-      "Lun.": 28,
-      "Mar.": 29,
+      "Mar.": 5,
       "Mer.": 30,
-      "Gio.": 24,
-      "Ven.": 25,
-      "Sab.": 26,
-      "Dom": 27
+      "Gio.": 31,
+      "Ven.": 1,
+      "Sab.": 2,
+      "Dom": 3,
+      "Lun.": 4
     },
-    "poster": "image8151.png",
-    "titleIt": "Bentornati al Sud",
-    "description": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
-    "shortPlot": "Un pensionato aiuta un amico ad aprire un B&B sfidando spietati investitori stranieri.",
-    "originalTitle": "Bentornati al Sud",
+    "poster": "image8941.png",
+    "titleIt": "Nella gioia e nel dolore",
+    "description": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
+    "shortPlot": "Al culmine del successo, una diva affronta segreti e legami mentre la sua vita crolla.",
+    "originalTitle": "Nella gioia e nel dolore",
     "year": 2026,
-    "runtime": 105,
+    "runtime": 136,
     "genres": [
-      "Commedia"
+      "Dramma"
     ],
     "tmdb": {
-      "id": 1493004,
-      "imdbID": "tt40073520",
+      "id": 1632174,
+      "imdbID": "tt39787583",
+      "rating": null
+    },
+    "wikipedia": null
+  },
+  {
+    "id": "angrybirds",
+    "url": "https://cinemabristol.it/angrybirds.htm",
+    "title": "ANGRY BIRDS - TERREMOTO IN FAMIGLIA",
+    "director": "John Rice",
+    "schedule": {
+      "Mar.": [
+        "14,45",
+        "16,45"
+      ],
+      "Mer.": [],
+      "Gio.": [],
+      "Ven.": [
+        "14,30"
+      ],
+      "Sab.": [
+        "14,30"
+      ],
+      "Dom": [
+        "14,30"
+      ],
+      "Lun.": [
+        "14,45",
+        "16,45"
+      ]
+    },
+    "dates": {
+      "Mar.": 5,
+      "Mer.": 30,
+      "Gio.": 31,
+      "Ven.": 1,
+      "Sab.": 2,
+      "Dom": 3,
+      "Lun.": 4
+    },
+    "poster": "image7721.png",
+    "titleIt": "Angry Birds 3 - Terremoto in famiglia",
+    "description": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+    "originalTitle": "The Angry Birds Movie 3",
+    "year": 2026,
+    "runtime": 96,
+    "genres": [
+      "Avventura",
+      "Animazione",
+      "Commedia",
+      "Famiglia",
+      "Fantascienza"
+    ],
+    "tmdb": {
+      "id": 1300926,
+      "imdbID": "tt32557122",
       "rating": null
     },
     "wikipedia": {
-      "title": "Bentornati al Sud",
-      "url": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
-    }
+      "title": "Angry Birds 3 - Terremoto in famiglia",
+      "url": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
+    },
+    "shortPlot": "Un agente affronta la paternità e salva il mondo in una missione impossibile."
   },
   {
     "id": "avengers",
@@ -72,50 +126,32 @@
     "title": "AVENGERS - DOOMSDAY",
     "director": "Anthony e Joe Russo",
     "schedule": {
-      "Lun.": [
-        "21,00",
-        "14,30",
-        "21,15"
-      ],
       "Mar.": [
-        "18,15",
-        "21,00",
         "14,30",
         "21,15"
       ],
       "Mer.": [
-        "18,15",
-        "21,00",
         "14,30",
         "21,15"
       ],
       "Gio.": [
-        "18,15",
-        "21,00"
+        "16,00"
       ],
-      "Ven.": [
-        "14,30",
-        "21,15"
-      ],
-      "Sab.": [
-        "14,30",
-        "21,15"
-      ],
-      "Dom": [
-        "14,30",
-        "21,15"
-      ]
+      "Ven.": [],
+      "Sab.": [],
+      "Dom": [],
+      "Lun.": []
     },
     "dates": {
-      "Lun.": 28,
-      "Mar.": 29,
+      "Mar.": 5,
       "Mer.": 30,
-      "Gio.": 24,
-      "Ven.": 25,
-      "Sab.": 26,
-      "Dom": 27
+      "Gio.": 31,
+      "Ven.": 1,
+      "Sab.": 2,
+      "Dom": 3,
+      "Lun.": 4
     },
-    "poster": "image7601.png",
+    "poster": "image6811.png",
     "titleIt": "Avengers: Doomsday",
     "description": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "shortPlot": "Eroi di universi differenti si scontrano affrontando una nuova e letale minaccia esistenziale.",
@@ -138,120 +174,33 @@
     }
   },
   {
-    "id": "gioiadolore",
-    "url": "https://cinemabristol.it/gioiadolore.htm",
-    "title": "NELLA GIOIA E NEL DOLORE",
-    "director": "Ferzan Ozpetek",
-    "schedule": {
-      "Lun.": [
-        "21,00",
-        "9,30",
-        "16,15",
-        "18,40"
-      ],
-      "Mar.": [
-        "18,30",
-        "21,00",
-        "9,30",
-        "16,15",
-        "18,40"
-      ],
-      "Mer.": [
-        "18,30",
-        "21,00",
-        "9,30",
-        "16,15",
-        "18,40"
-      ],
-      "Gio.": [
-        "18,30",
-        "21,00"
-      ],
-      "Ven.": [
-        "16,15",
-        "18,40"
-      ],
-      "Sab.": [
-        "9,30",
-        "16,15",
-        "18,40"
-      ],
-      "Dom": [
-        "9,30",
-        "16,15",
-        "18,40"
-      ]
-    },
-    "dates": {
-      "Lun.": 28,
-      "Mar.": 29,
-      "Mer.": 30,
-      "Gio.": 24,
-      "Ven.": 25,
-      "Sab.": 26,
-      "Dom": 27
-    },
-    "poster": "image7061.png",
-    "titleIt": "Nella gioia e nel dolore",
-    "description": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passionale, che non ha mai vissuto davvero. Mentre la sua carriera è all’apice e la sua vita emotiva è sempre più intensa, Adriana inizia lentamente a sgretolarsi. Il tempo e la verità si confondono, costringendo sia lei che le persone che le sono accanto a fare i conti con sé stesse. “Nella gioia e nel dolore” è una promessa ma anche una rivoluzione, una corsa contro il tempo, per fermarlo e rendere eterno anche un solo attimo. Perché la vita può stravolgere tutto, ma non può cancellare quello che conta veramente: le persone, i legami, l’amore.",
-    "shortPlot": "Al culmine del successo, una diva affronta segreti e legami mentre la sua vita crolla.",
-    "originalTitle": "Nella gioia e nel dolore",
-    "year": 2026,
-    "runtime": 136,
-    "genres": [
-      "Dramma"
-    ],
-    "tmdb": {
-      "id": 1632174,
-      "imdbID": "tt39787583",
-      "rating": null
-    },
-    "wikipedia": null
-  },
-  {
     "id": "dune",
     "url": "https://cinemabristol.it/dune.htm",
     "title": "DUNE - PARTE TRE",
     "director": "Denis Villeneuve",
     "schedule": {
-      "Lun.": [
-        "21,00",
-        "21,15"
-      ],
       "Mar.": [
-        "18,15",
-        "21,00",
         "21,15"
       ],
       "Mer.": [
-        "18,15",
-        "21,00",
         "21,15"
       ],
-      "Gio.": [
-        "18,15",
-        "21,00"
-      ],
-      "Ven.": [
-        "21,15"
-      ],
-      "Sab.": [
-        "21,15"
-      ],
-      "Dom": [
-        "21,15"
-      ]
+      "Gio.": [],
+      "Ven.": [],
+      "Sab.": [],
+      "Dom": [],
+      "Lun.": []
     },
     "dates": {
-      "Lun.": 28,
-      "Mar.": 29,
+      "Mar.": 5,
       "Mer.": 30,
-      "Gio.": 24,
-      "Ven.": 25,
-      "Sab.": 26,
-      "Dom": 27
+      "Gio.": 31,
+      "Ven.": 1,
+      "Sab.": 2,
+      "Dom": 3,
+      "Lun.": 4
     },
-    "poster": "image6991.png",
+    "poster": "image9861.png",
     "titleIt": "Dune - Parte tre",
     "description": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "shortPlot": "L'Imperatore Paul Atreides affronta spietati complotti politici per difendere il suo dominio universale.",
@@ -273,46 +222,307 @@
     }
   },
   {
+    "id": "salute",
+    "url": "https://cinemabristol.it/salute.htm",
+    "title": "SALUTE!",
+    "director": "Riccardo Milani",
+    "schedule": {
+      "Mar.": [
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00",
+        "14,45"
+      ],
+      "Mer.": [
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
+      ],
+      "Gio.": [
+        "18,40",
+        "20,30",
+        "22,10"
+      ],
+      "Ven.": [
+        "14,30",
+        "19,15"
+      ],
+      "Sab.": [
+        "14,30",
+        "19,15"
+      ],
+      "Dom": [
+        "14,30",
+        "19,15"
+      ],
+      "Lun.": [
+        "14,45",
+        "19,00"
+      ]
+    },
+    "dates": {
+      "Mar.": 5,
+      "Mer.": 30,
+      "Gio.": 31,
+      "Ven.": 1,
+      "Sab.": 2,
+      "Dom": 3,
+      "Lun.": 4
+    },
+    "poster": "image7971.png",
+    "titleIt": "Salute!",
+    "description": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
+    "shortPlot": "In un bizzarro ospedale di provincia, medici e pazienti affrontano la vita tra caos e umanità.",
+    "originalTitle": "Salute!",
+    "year": 2026,
+    "runtime": 97,
+    "genres": [
+      "Commedia"
+    ],
+    "tmdb": {
+      "id": 1698043,
+      "imdbID": "tt42697958",
+      "rating": null
+    },
+    "wikipedia": {
+      "title": "Salute! (film)",
+      "url": "https://it.wikipedia.org/wiki/Salute!_(film)"
+    }
+  },
+  {
+    "id": "bentornatisud",
+    "url": "https://cinemabristol.it/bentornatisud.htm",
+    "title": "BENTORNATI AL SUD",
+    "director": "Luca Miniero",
+    "schedule": {
+      "Mar.": [
+        "16,40",
+        "18,45",
+        "21,15",
+        "16,30",
+        "21,00"
+      ],
+      "Mer.": [
+        "16,40",
+        "18,45",
+        "21,15"
+      ],
+      "Gio.": [
+        "18,40",
+        "20,30",
+        "22,10"
+      ],
+      "Ven.": [
+        "16,15",
+        "18,00",
+        "19,50"
+      ],
+      "Sab.": [
+        "16,15",
+        "18,00",
+        "19,50"
+      ],
+      "Dom": [
+        "16,15",
+        "18,00",
+        "19,50"
+      ],
+      "Lun.": [
+        "16,30",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Mar.": 5,
+      "Mer.": 30,
+      "Gio.": 31,
+      "Ven.": 1,
+      "Sab.": 2,
+      "Dom": 3,
+      "Lun.": 4
+    },
+    "poster": "image8641.png",
+    "titleIt": "Bentornati al Sud",
+    "description": "Alberto Colombo (Claudio Bisio), ora in pensione, torna a Castellabate per aiutare l'amico Mattia Volpe (Alessandro Siani) ad aprire un B&B in un vecchio edificio storico, sfidando un gruppo di agguerriti investitori svedesi.",
+    "shortPlot": "Un pensionato aiuta un amico ad aprire un B&B sfidando spietati investitori stranieri.",
+    "originalTitle": "Bentornati al Sud",
+    "year": 2026,
+    "runtime": 105,
+    "genres": [
+      "Commedia"
+    ],
+    "tmdb": {
+      "id": 1493004,
+      "imdbID": "tt40073520",
+      "rating": null
+    },
+    "wikipedia": {
+      "title": "Bentornati al Sud",
+      "url": "https://it.wikipedia.org/wiki/Bentornati_al_Sud"
+    }
+  },
+  {
+    "id": "werwulf",
+    "url": "https://cinemabristol.it/werwulf.htm",
+    "title": "WERWULF",
+    "director": "Robert Eggers",
+    "schedule": {
+      "Mar.": [
+        "18,40",
+        "21,00"
+      ],
+      "Mer.": [],
+      "Gio.": [],
+      "Ven.": [
+        "18,45",
+        "21,30"
+      ],
+      "Sab.": [
+        "18,45",
+        "21,30"
+      ],
+      "Dom": [
+        "18,45",
+        "21,30"
+      ],
+      "Lun.": [
+        "18,40",
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Mar.": 5,
+      "Mer.": 30,
+      "Gio.": 31,
+      "Ven.": 1,
+      "Sab.": 2,
+      "Dom": 3,
+      "Lun.": 4
+    },
+    "poster": "image8751.png",
+    "titleIt": "Werwulf",
+    "description": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
+    "originalTitle": "Werwulf",
+    "year": 2026,
+    "runtime": 120,
+    "genres": [
+      "Horror"
+    ],
+    "tmdb": {
+      "id": 1421903,
+      "imdbID": "tt35514120",
+      "rating": 7.7
+    },
+    "wikipedia": {
+      "title": "Werwulf",
+      "url": "https://it.wikipedia.org/wiki/Werwulf"
+    },
+    "shortPlot": "Nella Gran Bretagna medievale, un villaggio affronta una terrificante e misteriosa minaccia soprannaturale."
+  },
+  {
+    "id": "rockysonoio",
+    "url": "https://cinemabristol.it/rockysonoio.htm",
+    "title": "ROCKY SONO IO",
+    "director": "Peter Farrelly",
+    "schedule": {
+      "Mar.": [
+        "21,00"
+      ],
+      "Mer.": [],
+      "Gio.": [
+        "18,50",
+        "21,40"
+      ],
+      "Ven.": [
+        "16,20",
+        "21,00"
+      ],
+      "Sab.": [
+        "16,20",
+        "21,00"
+      ],
+      "Dom": [
+        "16,20",
+        "21,00"
+      ],
+      "Lun.": [
+        "21,00"
+      ]
+    },
+    "dates": {
+      "Mar.": 5,
+      "Mer.": 30,
+      "Gio.": 31,
+      "Ven.": 1,
+      "Sab.": 2,
+      "Dom": 3,
+      "Lun.": 4
+    },
+    "poster": "image9421.png",
+    "titleIt": "Rocky sono io",
+    "description": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
+    "originalTitle": "I Play Rocky",
+    "year": 2026,
+    "runtime": 128,
+    "genres": [
+      "Dramma",
+      "Storia"
+    ],
+    "tmdb": {
+      "id": 1286656,
+      "imdbID": "tt11995650",
+      "rating": 8.2
+    },
+    "wikipedia": {
+      "title": "Rocky sono io",
+      "url": "https://it.wikipedia.org/wiki/Rocky_sono_io"
+    },
+    "shortPlot": "Un attore sconosciuto lotta contro tutto per interpretare il proprio capolavoro cinematografico."
+  },
+  {
     "id": "jumanji",
     "url": "https://cinemabristol.it/jumanji.htm",
     "title": "JUMANJI: OPEN WORLD",
     "director": "Jake Kasdan",
     "schedule": {
-      "Lun.": [
-        "9,45",
-        "14,30"
-      ],
       "Mar.": [
         "9,45",
-        "14,30"
+        "14,30",
+        "16,45"
       ],
       "Mer.": [
         "9,45",
         "14,30"
       ],
-      "Gio.": [],
+      "Gio.": [
+        "16,20"
+      ],
       "Ven.": [
         "14,30"
       ],
       "Sab.": [
-        "9,45",
         "14,30"
       ],
       "Dom": [
-        "9,45",
         "14,30"
+      ],
+      "Lun.": [
+        "14,30",
+        "16,45"
       ]
     },
     "dates": {
-      "Lun.": 28,
-      "Mar.": 29,
+      "Mar.": 5,
       "Mer.": 30,
-      "Gio.": 24,
-      "Ven.": 25,
-      "Sab.": 26,
-      "Dom": 27
+      "Gio.": 31,
+      "Ven.": 1,
+      "Sab.": 2,
+      "Dom": 3,
+      "Lun.": 4
     },
-    "poster": "image6361.png",
+    "poster": "image13241.png",
     "titleIt": "Jumanji: Open World",
     "description": "I nostri eroi sono già riusciti a fuggire dalle giungle in continua evoluzione di Jumanji, ma questa volta il gioco arriva nelle loro case: Jumanji evade dalla console e scatena il suo caos nel nostro mondo.",
     "shortPlot": "Il vide",
@@ -333,78 +543,6 @@
     "wikipedia": {
       "title": "Jumanji: Open World",
       "url": "https://it.wikipedia.org/wiki/Jumanji:_Open_World"
-    }
-  },
-  {
-    "id": "salute",
-    "url": "https://cinemabristol.it/salute.htm",
-    "title": "SALUTE!",
-    "director": "Riccardo Milani",
-    "schedule": {
-      "Lun.": [
-        "10,00",
-        "14,30",
-        "17,15",
-        "19,00"
-      ],
-      "Mar.": [
-        "10,00",
-        "14,30",
-        "17,15",
-        "19,00"
-      ],
-      "Mer.": [
-        "10,00",
-        "14,30",
-        "17,15",
-        "19,00"
-      ],
-      "Gio.": [],
-      "Ven.": [
-        "14,30",
-        "17,15",
-        "19,00"
-      ],
-      "Sab.": [
-        "10,00",
-        "14,30",
-        "17,15",
-        "19,00"
-      ],
-      "Dom": [
-        "10,00",
-        "14,30",
-        "17,15",
-        "19,00"
-      ]
-    },
-    "dates": {
-      "Lun.": 28,
-      "Mar.": 29,
-      "Mer.": 30,
-      "Gio.": 24,
-      "Ven.": 25,
-      "Sab.": 26,
-      "Dom": 27
-    },
-    "poster": "image5321.png",
-    "titleIt": "Salute!",
-    "description": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’ospedale più pazzo e umano del mondo. Il Sant’Onofrio Martire non è solo un policlinico ma un microcosmo coloratissimo popolato da infermieri che ballano lo Joropo, pazienti che fanno i medici, corsie dove si mangiano cotolette e pallotte cacio e ova.",
-    "shortPlot": "In un bizzarro ospedale di provincia, medici e pazienti affrontano la vita tra caos e umanità.",
-    "originalTitle": "Salute!",
-    "year": 2026,
-    "runtime": 97,
-    "genres": [
-      "Commedia"
-    ],
-    "tmdb": {
-      "id": 1698043,
-      "imdbID": "tt42697958",
-      "rating": null
-    },
-    "wikipedia": {
-      "title": "Salute! (film)",
-      "url": "https://it.wikipedia.org/wiki/Salute!_(film)"
     }
   }
 ]
