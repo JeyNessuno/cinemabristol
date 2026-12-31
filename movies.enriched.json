@@ -99,6 +99,7 @@
     "poster": "image7721.png",
     "titleIt": "Angry Birds 3 - Terremoto in famiglia",
     "description": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
+    "shortPlot": "Un agente affronta la paternità e salva il mondo in una missione impossibile.",
     "originalTitle": "The Angry Birds Movie 3",
     "year": 2026,
     "runtime": 96,
@@ -117,8 +118,7 @@
     "wikipedia": {
       "title": "Angry Birds 3 - Terremoto in famiglia",
       "url": "https://it.wikipedia.org/wiki/Angry_Birds_3_-_Terremoto_in_famiglia"
-    },
-    "shortPlot": "Un agente affronta la paternità e salva il mondo in una missione impossibile."
+    }
   },
   {
     "id": "avengers",
@@ -404,6 +404,7 @@
     "poster": "image8751.png",
     "titleIt": "Werwulf",
     "description": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
+    "shortPlot": "Nella Gran Bretagna medievale, un villaggio affronta una terrificante e misteriosa minaccia soprannaturale.",
     "originalTitle": "Werwulf",
     "year": 2026,
     "runtime": 120,
@@ -418,8 +419,7 @@
     "wikipedia": {
       "title": "Werwulf",
       "url": "https://it.wikipedia.org/wiki/Werwulf"
-    },
-    "shortPlot": "Nella Gran Bretagna medievale, un villaggio affronta una terrificante e misteriosa minaccia soprannaturale."
+    }
   },
   {
     "id": "rockysonoio",
@@ -463,6 +463,7 @@
     "poster": "image9421.png",
     "titleIt": "Rocky sono io",
     "description": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
+    "shortPlot": "Un attore sconosciuto lotta contro tutto per interpretare il proprio capolavoro cinematografico.",
     "originalTitle": "I Play Rocky",
     "year": 2026,
     "runtime": 128,
@@ -478,8 +479,7 @@
     "wikipedia": {
       "title": "Rocky sono io",
       "url": "https://it.wikipedia.org/wiki/Rocky_sono_io"
-    },
-    "shortPlot": "Un attore sconosciuto lotta contro tutto per interpretare il proprio capolavoro cinematografico."
+    }
   },
   {
     "id": "jumanji",
