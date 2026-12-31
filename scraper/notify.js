@@ -36,14 +36,21 @@ const daysApart = (a, b) => Math.round((b - a) / DAY_MS);
 // A film's screening days in date order, e.g. [{ name: "venerdì", date }, ...].
 // Weeks don't always run Thursday→Wednesday (Christmas week ran Friday→Thursday), so sort by date.
 function screeningDays(m) {
-  return DAYS.filter((day) => (m.schedule?.[day] || []).some((t) => t !== "closed"))
-    .map((day) => ({ name: DAY_NAMES[DAYS.indexOf(day)], date: m.dates?.[day] ? resolveDate(m.dates[day]) : null }))
+  // Schedule keys are weekday + date ("Mar. 29") so an 8-day programme's repeated
+  // weekday stays two days; old weekday-only keys still parse via the split.
+  return Object.entries(m.schedule || {})
+    .filter(([, times]) => times.some((t) => t !== "closed"))
+    .map(([key]) => ({
+      name: DAY_NAMES[DAYS.indexOf(key.split(" ")[0])],
+      date: m.dates?.[key] ? resolveDate(m.dates[key]) : null,
+    }))
     .sort((a, b) => (a.date && b.date ? a.date - b.date : 0));
 }
 
 // Runs of 3+ consecutive dates become "da X a Y": "da venerdì a lunedì e mercoledì"
 function describeDays(days) {
-  if (days.length === 7) return "tutti i giorni";
+  // Every day of a 7- or 8-day programme (8-day holiday weeks repeat one weekday)
+  if (days.length >= 7 && days.every((d, i) => i === 0 || (d.date && days[i - 1].date && daysApart(days[i - 1].date, d.date) === 1))) return "tutti i giorni";
   const next = (i) => days[i + 1]?.date && days[i].date && daysApart(days[i].date, days[i + 1].date) === 1;
   const parts = [];
   for (let i = 0; i < days.length; ) {
@@ -102,8 +109,9 @@ async function main() {
   const message = buildMessage(movies, first, last);
 
   if (DRY_RUN) return console.log(`Last posted: ${lastPosted || "never"} · this week: ${isoDate(first)} → ${isoDate(last)}\n\n${message}`);
-  // More than a week of dates = some film pages still show last week: the cinema is mid-update
-  if (daysApart(first, last) > 6) return console.log(`Dates span ${isoDate(first)} → ${isoDate(last)}: cinema still updating, waiting.`);
+  // More than 8 days of dates = some film pages still show last week: the cinema is mid-update
+  // (a legitimate holiday programme can span 8 days, e.g. Tue 29 Dec → Tue 5 Jan)
+  if (daysApart(first, last) > 7) return console.log(`Dates span ${isoDate(first)} → ${isoDate(last)}: cinema still updating, waiting.`);
   if (lastPosted && isoDate(first) <= lastPosted) return console.log(`Week of ${isoDate(first)} already posted (last: ${lastPosted}).`);
 
   // The cinema finishes updating by Thursday 04:00 Italian time. Before that a new week can be
