@@ -124,7 +124,10 @@ const extractTimes = (text) =>
       return h <= 23 && m <= 59;
     });
 
-// Also fills `dates` with the day-of-month printed next to each day (e.g. { "Gio.": 3 })
+// Also fills `dates` with the day-of-month printed next to each day (e.g. { "Gio. 3": 3 }).
+// Schedule/dates are keyed by weekday AND date ("Mar. 29"), not weekday alone: holiday
+// programmes can run 8 days with the same weekday twice (Tue 29 Dec and Tue 5 Jan), and
+// weekday-only keys merged the two Tuesdays' times into one wrong day.
 function parseScheduleFromVML($, dates = {}) {
   const schedule = {};
   const rowsByTop = new Map();
@@ -164,10 +167,11 @@ function parseScheduleFromVML($, dates = {}) {
     if (!dayCell) continue;
 
     const day = dayCell.text.trim();
-    if (!schedule[day]) schedule[day] = [];
-
     const dateCell = cells.find((c) => /^\d{1,2}$/.test(c.text));
-    if (dateCell) dates[day] = parseInt(dateCell.text, 10);
+    const date = dateCell ? parseInt(dateCell.text, 10) : null;
+    const key = date ? `${day} ${date}` : day;
+    if (!schedule[key]) schedule[key] = [];
+    if (date) dates[key] = date;
 
     const timesCell = cells.find(
       (c) => c.width === 645 || /\d{1,2}[.,]\d{2}/.test(c.text)
@@ -177,13 +181,13 @@ function parseScheduleFromVML($, dates = {}) {
       const text = timesCell.text.trim();
 
       if (text.toLowerCase().includes("riposo")) {
-        schedule[day] = ["closed"];
+        schedule[key] = ["closed"];
         continue;
       }
 
       const times = extractTimes(text);
 
-      schedule[day].push(...times);
+      schedule[key].push(...times);
     }
   }
 
@@ -191,13 +195,15 @@ function parseScheduleFromVML($, dates = {}) {
     if (schedule[day].includes("closed")) {
       schedule[day] = ["closed"];
     } else {
-      schedule[day] = [...new Set(schedule[day])];
+      schedule[day] = [...new Set(schedule[day])].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
     }
   }
 
   return schedule;
 }
 
+// Fallback when there is no VML table: paragraphs carry no dates, so keys stay
+// weekday-only here and an 8-day programme would still merge its repeated weekday.
 function parseScheduleFromParagraphs($) {
   const days = ["Mer.", "Gio.", "Ven.", "Sab.", "Dom", "Lun.", "Mar."];
   const schedule = {};
@@ -230,7 +236,7 @@ function parseScheduleFromParagraphs($) {
     if (schedule[day].includes("closed")) {
       schedule[day] = ["closed"];
     } else {
-      schedule[day] = [...new Set(schedule[day])];
+      schedule[day] = [...new Set(schedule[day])].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
     }
   }
 

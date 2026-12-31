@@ -5,44 +5,47 @@
     "title": "NELLA GIOIA E NEL DOLORE",
     "director": "Ferzan Ozpetek",
     "schedule": {
-      "Mar.": [
-        "9,30",
-        "16,15",
-        "18,40",
-        "18,30"
-      ],
-      "Mer.": [
+      "Mar. 29": [
         "9,30",
         "16,15",
         "18,40"
       ],
-      "Gio.": [
+      "Mer. 30": [
+        "9,30",
+        "16,15",
+        "18,40"
+      ],
+      "Gio. 31": [
         "16,30"
       ],
-      "Ven.": [
+      "Ven. 1": [
         "16,45",
         "21,15"
       ],
-      "Sab.": [
+      "Sab. 2": [
         "16,45",
         "21,15"
       ],
-      "Dom": [
+      "Dom 3": [
         "16,45",
         "21,15"
       ],
-      "Lun.": [
+      "Lun. 4": [
+        "18,30"
+      ],
+      "Mar. 5": [
         "18,30"
       ]
     },
     "dates": {
-      "Mar.": 5,
-      "Mer.": 30,
-      "Gio.": 31,
-      "Ven.": 1,
-      "Sab.": 2,
-      "Dom": 3,
-      "Lun.": 4
+      "Mar. 29": 29,
+      "Mer. 30": 30,
+      "Gio. 31": 31,
+      "Ven. 1": 1,
+      "Sab. 2": 2,
+      "Dom 3": 3,
+      "Lun. 4": 4,
+      "Mar. 5": 5
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image8941.png"
   },
@@ -52,34 +55,36 @@
     "title": "ANGRY BIRDS - TERREMOTO IN FAMIGLIA",
     "director": "John Rice",
     "schedule": {
-      "Mar.": [
+      "Mar. 29": [],
+      "Mer. 30": [],
+      "Gio. 31": [],
+      "Ven. 1": [
+        "14,30"
+      ],
+      "Sab. 2": [
+        "14,30"
+      ],
+      "Dom 3": [
+        "14,30"
+      ],
+      "Lun. 4": [
         "14,45",
         "16,45"
       ],
-      "Mer.": [],
-      "Gio.": [],
-      "Ven.": [
-        "14,30"
-      ],
-      "Sab.": [
-        "14,30"
-      ],
-      "Dom": [
-        "14,30"
-      ],
-      "Lun.": [
+      "Mar. 5": [
         "14,45",
         "16,45"
       ]
     },
     "dates": {
-      "Mar.": 5,
-      "Mer.": 30,
-      "Gio.": 31,
-      "Ven.": 1,
-      "Sab.": 2,
-      "Dom": 3,
-      "Lun.": 4
+      "Mar. 29": 29,
+      "Mer. 30": 30,
+      "Gio. 31": 31,
+      "Ven. 1": 1,
+      "Sab. 2": 2,
+      "Dom 3": 3,
+      "Lun. 4": 4,
+      "Mar. 5": 5
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image7721.png"
   },
@@ -89,30 +94,32 @@
     "title": "AVENGERS - DOOMSDAY",
     "director": "Anthony e Joe Russo",
     "schedule": {
-      "Mar.": [
+      "Mar. 29": [
         "14,30",
         "21,15"
       ],
-      "Mer.": [
+      "Mer. 30": [
         "14,30",
         "21,15"
       ],
-      "Gio.": [
+      "Gio. 31": [
         "16,00"
       ],
-      "Ven.": [],
-      "Sab.": [],
-      "Dom": [],
-      "Lun.": []
+      "Ven. 1": [],
+      "Sab. 2": [],
+      "Dom 3": [],
+      "Lun. 4": [],
+      "Mar. 5": []
     },
     "dates": {
-      "Mar.": 5,
-      "Mer.": 30,
-      "Gio.": 31,
-      "Ven.": 1,
-      "Sab.": 2,
-      "Dom": 3,
-      "Lun.": 4
+      "Mar. 29": 29,
+      "Mer. 30": 30,
+      "Gio. 31": 31,
+      "Ven. 1": 1,
+      "Sab. 2": 2,
+      "Dom 3": 3,
+      "Lun. 4": 4,
+      "Mar. 5": 5
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image6811.png"
   },
@@ -122,26 +129,28 @@
     "title": "DUNE - PARTE TRE",
     "director": "Denis Villeneuve",
     "schedule": {
-      "Mar.": [
+      "Mar. 29": [
         "21,15"
       ],
-      "Mer.": [
+      "Mer. 30": [
         "21,15"
       ],
-      "Gio.": [],
-      "Ven.": [],
-      "Sab.": [],
-      "Dom": [],
-      "Lun.": []
+      "Gio. 31": [],
+      "Ven. 1": [],
+      "Sab. 2": [],
+      "Dom 3": [],
+      "Lun. 4": [],
+      "Mar. 5": []
     },
     "dates": {
-      "Mar.": 5,
-      "Mer.": 30,
-      "Gio.": 31,
-      "Ven.": 1,
-      "Sab.": 2,
-      "Dom": 3,
-      "Lun.": 4
+      "Mar. 29": 29,
+      "Mer. 30": 30,
+      "Gio. 31": 31,
+      "Ven. 1": 1,
+      "Sab. 2": 2,
+      "Dom 3": 3,
+      "Lun. 4": 4,
+      "Mar. 5": 5
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image9861.png"
   },
@@ -151,49 +160,53 @@
     "title": "SALUTE!",
     "director": "Riccardo Milani",
     "schedule": {
-      "Mar.": [
-        "10,00",
-        "14,30",
-        "17,15",
-        "19,00",
-        "14,45"
-      ],
-      "Mer.": [
+      "Mar. 29": [
         "10,00",
         "14,30",
         "17,15",
         "19,00"
       ],
-      "Gio.": [
+      "Mer. 30": [
+        "10,00",
+        "14,30",
+        "17,15",
+        "19,00"
+      ],
+      "Gio. 31": [
         "18,40",
         "20,30",
         "22,10"
       ],
-      "Ven.": [
+      "Ven. 1": [
         "14,30",
         "19,15"
       ],
-      "Sab.": [
+      "Sab. 2": [
         "14,30",
         "19,15"
       ],
-      "Dom": [
+      "Dom 3": [
         "14,30",
         "19,15"
       ],
-      "Lun.": [
+      "Lun. 4": [
+        "14,45",
+        "19,00"
+      ],
+      "Mar. 5": [
         "14,45",
         "19,00"
       ]
     },
     "dates": {
-      "Mar.": 5,
-      "Mer.": 30,
-      "Gio.": 31,
-      "Ven.": 1,
-      "Sab.": 2,
-      "Dom": 3,
-      "Lun.": 4
+      "Mar. 29": 29,
+      "Mer. 30": 30,
+      "Gio. 31": 31,
+      "Ven. 1": 1,
+      "Sab. 2": 2,
+      "Dom 3": 3,
+      "Lun. 4": 4,
+      "Mar. 5": 5
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image7971.png"
   },
@@ -203,51 +216,54 @@
     "title": "BENTORNATI AL SUD",
     "director": "Luca Miniero",
     "schedule": {
-      "Mar.": [
-        "16,40",
-        "18,45",
-        "21,15",
-        "16,30",
-        "21,00"
-      ],
-      "Mer.": [
+      "Mar. 29": [
         "16,40",
         "18,45",
         "21,15"
       ],
-      "Gio.": [
+      "Mer. 30": [
+        "16,40",
+        "18,45",
+        "21,15"
+      ],
+      "Gio. 31": [
         "18,40",
         "20,30",
         "22,10"
       ],
-      "Ven.": [
+      "Ven. 1": [
         "16,15",
         "18,00",
         "19,50"
       ],
-      "Sab.": [
+      "Sab. 2": [
         "16,15",
         "18,00",
         "19,50"
       ],
-      "Dom": [
+      "Dom 3": [
         "16,15",
         "18,00",
         "19,50"
       ],
-      "Lun.": [
+      "Lun. 4": [
+        "16,30",
+        "21,00"
+      ],
+      "Mar. 5": [
         "16,30",
         "21,00"
       ]
     },
     "dates": {
-      "Mar.": 5,
-      "Mer.": 30,
-      "Gio.": 31,
-      "Ven.": 1,
-      "Sab.": 2,
-      "Dom": 3,
-      "Lun.": 4
+      "Mar. 29": 29,
+      "Mer. 30": 30,
+      "Gio. 31": 31,
+      "Ven. 1": 1,
+      "Sab. 2": 2,
+      "Dom 3": 3,
+      "Lun. 4": 4,
+      "Mar. 5": 5
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image8641.png"
   },
@@ -257,37 +273,39 @@
     "title": "WERWULF",
     "director": "Robert Eggers",
     "schedule": {
-      "Mar.": [
+      "Mar. 29": [],
+      "Mer. 30": [],
+      "Gio. 31": [],
+      "Ven. 1": [
+        "18,45",
+        "21,30"
+      ],
+      "Sab. 2": [
+        "18,45",
+        "21,30"
+      ],
+      "Dom 3": [
+        "18,45",
+        "21,30"
+      ],
+      "Lun. 4": [
         "18,40",
         "21,00"
       ],
-      "Mer.": [],
-      "Gio.": [],
-      "Ven.": [
-        "18,45",
-        "21,30"
-      ],
-      "Sab.": [
-        "18,45",
-        "21,30"
-      ],
-      "Dom": [
-        "18,45",
-        "21,30"
-      ],
-      "Lun.": [
+      "Mar. 5": [
         "18,40",
         "21,00"
       ]
     },
     "dates": {
-      "Mar.": 5,
-      "Mer.": 30,
-      "Gio.": 31,
-      "Ven.": 1,
-      "Sab.": 2,
-      "Dom": 3,
-      "Lun.": 4
+      "Mar. 29": 29,
+      "Mer. 30": 30,
+      "Gio. 31": 31,
+      "Ven. 1": 1,
+      "Sab. 2": 2,
+      "Dom 3": 3,
+      "Lun. 4": 4,
+      "Mar. 5": 5
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image8751.png"
   },
@@ -297,38 +315,40 @@
     "title": "ROCKY SONO IO",
     "director": "Peter Farrelly",
     "schedule": {
-      "Mar.": [
-        "21,00"
-      ],
-      "Mer.": [],
-      "Gio.": [
+      "Mar. 29": [],
+      "Mer. 30": [],
+      "Gio. 31": [
         "18,50",
         "21,40"
       ],
-      "Ven.": [
+      "Ven. 1": [
         "16,20",
         "21,00"
       ],
-      "Sab.": [
+      "Sab. 2": [
         "16,20",
         "21,00"
       ],
-      "Dom": [
+      "Dom 3": [
         "16,20",
         "21,00"
       ],
-      "Lun.": [
+      "Lun. 4": [
+        "21,00"
+      ],
+      "Mar. 5": [
         "21,00"
       ]
     },
     "dates": {
-      "Mar.": 5,
-      "Mer.": 30,
-      "Gio.": 31,
-      "Ven.": 1,
-      "Sab.": 2,
-      "Dom": 3,
-      "Lun.": 4
+      "Mar. 29": 29,
+      "Mer. 30": 30,
+      "Gio. 31": 31,
+      "Ven. 1": 1,
+      "Sab. 2": 2,
+      "Dom 3": 3,
+      "Lun. 4": 4,
+      "Mar. 5": 5
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image9421.png"
   },
@@ -338,40 +358,44 @@
     "title": "JUMANJI: OPEN WORLD",
     "director": "Jake Kasdan",
     "schedule": {
-      "Mar.": [
+      "Mar. 29": [
         "9,45",
+        "14,30"
+      ],
+      "Mer. 30": [
+        "9,45",
+        "14,30"
+      ],
+      "Gio. 31": [
+        "16,20"
+      ],
+      "Ven. 1": [
+        "14,30"
+      ],
+      "Sab. 2": [
+        "14,30"
+      ],
+      "Dom 3": [
+        "14,30"
+      ],
+      "Lun. 4": [
         "14,30",
         "16,45"
       ],
-      "Mer.": [
-        "9,45",
-        "14,30"
-      ],
-      "Gio.": [
-        "16,20"
-      ],
-      "Ven.": [
-        "14,30"
-      ],
-      "Sab.": [
-        "14,30"
-      ],
-      "Dom": [
-        "14,30"
-      ],
-      "Lun.": [
+      "Mar. 5": [
         "14,30",
         "16,45"
       ]
     },
     "dates": {
-      "Mar.": 5,
-      "Mer.": 30,
-      "Gio.": 31,
-      "Ven.": 1,
-      "Sab.": 2,
-      "Dom": 3,
-      "Lun.": 4
+      "Mar. 29": 29,
+      "Mer. 30": 30,
+      "Gio. 31": 31,
+      "Ven. 1": 1,
+      "Sab. 2": 2,
+      "Dom 3": 3,
+      "Lun. 4": 4,
+      "Mar. 5": 5
     },
     "poster": "http://www.cinemabristol.it/inproiezione_file/image13241.png"
   }

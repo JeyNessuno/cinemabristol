@@ -117,13 +117,17 @@ async function loadMovies() {
         return;
     }
 
-    // One date per weekday for the whole week (some films don't list every day)
+    // Schedule keys are weekday + date ("Mar. 29"): holiday programmes can run 8 days
+    // with the same weekday twice. Old data used weekday-only keys; both work here.
     const weekDates = {};
     for (const m of movies) {
         for (const [day, n] of Object.entries(m.dates || {})) weekDates[day] ??= resolveDate(n);
+        for (const day of Object.keys(m.schedule || {})) weekDates[day] ??= null;
     }
     // Weeks usually run Thursday→Wednesday but not always (Christmas: Friday→Thursday): order by date
-    const order = [...DAYS].sort((a, b) => (weekDates[a] && weekDates[b] ? weekDates[a] - weekDates[b] : 0));
+    const order = Object.keys(weekDates).sort((a, b) =>
+        (weekDates[a] && weekDates[b] ? weekDates[a] - weekDates[b] : 0) ||
+        DAYS.indexOf(a.split(" ")[0]) - DAYS.indexOf(b.split(" ")[0]));
     const known = order.filter(d => weekDates[d]);
     if (known.length) {
         document.querySelector(".week-range").textContent =
@@ -192,9 +196,11 @@ function renderSchedule(schedule, weekDates, order) {
                            : (day === todayName ? "today" : "");
         // "closed" = riposo settimanale; shown as an empty day like "non disponibile"
         const times = (schedule[day] || []).filter(t => t !== "closed");
+        // New keys already carry the date ("Mar. 29"); old weekday-only keys get it appended
+        const label = day.includes(" ") ? day : `${day}${date ? ` ${date.getDate()}` : ""}`;
         return `
         <div class="day ${state}">
-            <div class="day-name">${day}${date ? ` ${date.getDate()}` : ""}</div>
+            <div class="day-name">${label}</div>
             ${times.map(t => `<span class="time">${esc(t)}</span>`).join("")}
         </div>`;
     }).join("");
